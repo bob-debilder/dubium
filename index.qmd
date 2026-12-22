@@ -1,6 +1,4 @@
 ---
-title: "Dubium"
-title-block-style: none
 pagetitle: "Dubium | Satirical research"
 ---
 
