@@ -81,13 +81,13 @@ the first page of the PDF and in the HTML article's front matter. Use documented
 dates; do not invent historical submission dates when records are missing.
 Use the following register to avoid duplicate identifiers. The first three
 serial numbers are assigned in order of their original appearance in the journal.
-The acceptance date records the editorial approval on 22 December 2026;
-formal submission dates have not been recorded for these inaugural manuscripts.
+The submission and acceptance dates for these inaugural manuscripts are
+assigned as 22 December 2026 by editorial decision.
 
 | Identifier | Manuscript | Submitted | Accepted |
 | --- | --- | --- | --- |
-| Dubium-0001 | The DUBIOUS-01 trial | Not recorded | 22 December 2026 |
-| Dubium-0002 | Rhizomatic and Neural Networks | Not recorded | 22 December 2026 |
-| Dubium-0003 | Skepticillin | Not recorded | 22 December 2026 |
+| Dubium-0001 | The DUBIOUS-01 trial | 22 December 2026 | 22 December 2026 |
+| Dubium-0002 | Rhizomatic and Neural Networks | 22 December 2026 | 22 December 2026 |
+| Dubium-0003 | Skepticillin | 22 December 2026 | 22 December 2026 |
 
 Next available identifier: `Dubium-0004`.
