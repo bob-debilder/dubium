@@ -1,0 +1,390 @@
+---
+title: "Skepticillin™: A Broad-Spectrum Epistemopharmaceutical for the Relief of Premature Epistemic Closure"
+subtitle: "A preliminary investigation of conviction, the pharmacodynamics of methodological doubt, and the therapeutic value of being wrong"
+author: "Robbert de Bilder and Igor von Grindstein"
+format-links:
+  - html
+  - text: PDF
+    href: skepticillin.pdf
+    icon: file-pdf
+    attr:
+      download: "skepticillin.pdf"
+      title: "Download PDF"
+format:
+  html:
+    toc: true
+  typst:
+    template-partials:
+      - typst-template.typ
+    toc: false
+    papersize: us-letter
+    margin:
+      top: 1in
+      bottom: 1in
+      left: 1in
+      right: 2in
+    fontsize: 12pt
+    linestretch: 0.98
+    mainfont: Libertinus Serif
+---
+
+::: {.satire-notice}
+**Accepted for publication by Dubium™.** Fictional pharmacology and clinical claims are satire, not medical advice or research evidence.
+:::
+
+Occam’s Café Laboratory, Department of Therapeutic Epistemology, Dubium Pharmaceuticals™\
+12 Parsimony Lane, Edmonton, Alberta, Canada *(fictional institutional address)*
+
+**Correspondence:** Robbert de Bilder — [robbert@dubium.ca](mailto:robbert@dubium.ca)
+
+Prepared for *Dubium™ — Philosophy, properly filtered.*
+
+22 December 2026
+
+*Editorial note: This paper is scientific and philosophical satire. Skepticillin™, its formulations, proposed receptors, diagnostic categories, clinical trial, regulatory affairs, and pharmaceutical claims are entirely fictional. No medicinal substance exists, and no participants, interventions, or experimental observations are represented. Genuine scholarly references are identified separately. This paper is not medical advice.*
+
+## Abstract
+
+We describe the conceptual development of Skepticillin™, a broad-spectrum epistemopharmaceutical proposed for the symptomatic relief of premature epistemic closure. The condition is distinguished from ordinary belief by the unnecessary acquisition of protection against competing explanations and inconvenient observations. Conventional therapies, including argument, explanation, and the provision of further information, have exhibited an unfortunate dependence on the willingness of the intended recipient to consider them. Skepticillin™ is intended to circumvent this difficulty by interfering with the attachment of unexamined conclusions to the apparatus that would otherwise be employed in examining them.
+
+The proposed active ingredient is methodological doubt; excipients include curiosity and intellectual humility. Regular Strength and Extra Strength formulations have been developed on paper. A third formulation, intended for particularly entrenched positions, is discussed but has presented difficulties in the preparation of an appropriately dignified product monograph. All formulations are non-material.
+
+A framework for assessing therapeutic performance is proposed that distinguishes confidence, correctness, and responsiveness to evidence. Particular attention is paid to the possibility that a treatment reducing confidence may simultaneously reduce the quality of judgement. The inaugural DUBIOUS-01 research bulletin reported imaginary improvements in several surrogate endpoints; the evidentiary consequences of having made these improvements up are examined. No efficacy, adverse-event frequency, or causal effect can be estimated from the available material.
+
+We conclude that the appropriate therapeutic endpoint is not a world in which nobody believes anything, but one in which beliefs enjoy no exemption from the standards by which they were originally justified.
+
+**Keywords:** epistemic closure; confirmation bias; therapeutic epistemology; conviction; falsifiability; calibration; placebo; intellectual humility; satire.
+
+## 1. Introduction: the therapeutic problem
+
+The development of Skepticillin™ began with the identification of an unusually common condition for which the affected individuals expressed remarkably little demand for treatment. Its most characteristic manifestation was the conviction that treatment was unnecessary, although the subject was frequently able to identify several acquaintances who would benefit from it.
+
+This peculiar distribution of perceived need suggested a potentially substantial market and a particularly difficult problem in advertising. If the patient was unconvinced of the desirability of treatment, the company could hardly persuade the patient without attempting the very intervention for which it proposed to charge. If, on the other hand, the patient immediately accepted the company's promotional claims, the patient appeared to have a stronger indication for treatment than had initially been suspected.
+
+The initial response of the pharmaceutical division was to develop the slogan *Because you could be wrong.* It was subsequently observed that this was a condition of the company's own argument. We considered adding an exception to the slogan in cases involving information supplied by Dubium Pharmaceuticals™. The Department of Therapeutic Epistemology advised that such an exception would be commercially attractive and philosophically inconvenient.
+
+The distinction between knowledge and conviction is important to the programme. Conviction is a property of an individual's relationship to a proposition; truth is, at least in the ordinary empirical cases considered here, a property we attribute to a proposition in relation to what is the case. It is entirely possible for these two properties to vary independently. A person announcing a false proposition with extraordinary confidence has provided some information concerning the person and rather less information concerning the proposition.
+
+Nor does lack of conviction establish truth. If it did, the investigators could achieve considerable scientific distinction simply by declining to investigate anything. The present therapeutic proposal therefore concerns the connection between evidence and confidence rather than the independent magnitude of either.
+
+The corporate objective is to render our customers less susceptible to unsupported claims, including the claims of our corporation. The marketing implications of this objective have not yet been adequately resolved.
+
+## 2. Historical and theoretical considerations
+
+### 2.1. Pre-pharmaceutical treatments for conviction
+
+In an important essay published in 1877, Charles Sanders Peirce examined four methods by which belief might be established or stabilized: tenacity, authority, an approach grounded in what appears intellectually agreeable, and scientific inquiry. The differences between these methods concern, among other things, whether a belief is allowed to encounter something independent of the disposition of the person holding it (Peirce 1877).
+
+The method of tenacity has several properties of interest to a manufacturer of epistemopharmaceuticals. It is inexpensive, portable, and compatible with an almost unlimited number of beliefs. It may be employed without a subscription to a scientific journal, although access to such a journal need not interfere with its operation, provided that the subscription is used selectively.
+
+The method of authority has the considerable advantage that the effort of maintaining conviction may be distributed among a number of individuals. Its chief disadvantage is that the selection of an authority introduces an additional proposition about which the subject may become convinced. It is sometimes difficult to distinguish the merits of the proposition from the merits attributed to the individual or institution expressing it.
+
+We need not infer from this difficulty that reliance on expertise is unreasonable. Few of us are in a position to verify independently every proposition on which we depend in the conduct of our lives. A bibliographic citation is itself an invitation to rely, to a qualified extent, on work undertaken by other people. What is of concern is not reliance but the absence of any conceivable circumstance under which that reliance would be reconsidered.
+
+### 2.2. Confirmation as a selective process
+
+Nickerson (1998) reviewed several ways in which the acquisition and interpretation of evidence may favour existing views. Earlier, Wason (1960) had investigated the difficulty people encounter in eliminating alternative hypotheses in a deceptively simple conceptual task. In the latter case, examples compatible with a person's proposed rule could also be compatible with a more general rule.
+
+This is a particularly instructive predicament for an experimental scientist. Suppose that we hypothesize that coffee prepared in a blue mug tastes better than coffee prepared in a white one. We prepare coffee in the blue mug and discover that it is rather good. This observation is compatible with our hypothesis. It is also compatible with the hypothesis that the coffee was rather good.
+
+A substantial number of additional compatible observations might be obtained at very little intellectual expense. We could prepare another cup, find it equally agreeable, and add a second observation to our growing mythology of blue ceramic vessels. We could even employ different kinds of coffee to demonstrate the broad applicability of the phenomenon. What we would have considerable difficulty establishing, without introducing a relevant comparison, is the causal contribution of blueness.
+
+A scientific investigation need not be wholly devoid of confirmation. Evidence may distinguish between explanations by being more probable under one than under another. The fault in an investigation of blue mugs is not that favourable observations were recorded; it is that the character of the evidence was insufficient to make the desired distinction. A badly chosen observation does not acquire discriminatory power simply by being repeated.
+
+The idea that a favourable example is not necessarily a severe test is unfortunately applicable to our own product.
+
+### 2.3. Definitions and boundaries
+
+Premature epistemic closure, as used in this paper, is a fictional diagnostic category rather than an established disorder. It denotes the termination of inquiry for reasons insufficient to the question under consideration, particularly where a plausible alternative remains unevaluated. This definition requires knowledge of the question, the available evidence, the possible alternatives, and the practical costs of continuing the inquiry.
+
+The fact that inquiry has terminated is not itself evidence of pathology. The investigators have, during the preparation of this paper, terminated inquiry into several subjects in order to eat. We believe the decision was justified, but we have not submitted the matter to statistical analysis.
+
+The term *epistemic closure* also has technical meanings in philosophy that concern what follows from knowledge and relations of entailment. The Dubium™ usage should not be confused with these. A request from the relevant working group to discontinue the medication until the terminology had been settled was rejected on the grounds that its consequences for both activities would be indefinite.
+
+## 3. The hypothetical pharmacopoeia
+
+### 3.1. Active and inactive ingredients
+
+The active ingredient of Skepticillin™ is methodological doubt. Its purpose is to maintain a sufficiently permeable boundary between an adopted conclusion and the procedures employed to evaluate it.
+
+The excipients are curiosity and intellectual humility. Curiosity is included to encourage consideration of propositions that would otherwise be excluded from a person's immediate intellectual environment. Humility is intended to reduce the social and personal costs associated with discovering that one of those propositions is more defensible than an opinion already publicized.
+
+An attempt to allocate fractions of the total therapeutic effect to the three components was abandoned when the authors discovered that their equations contained an unspecified interaction term. It appears that the recovery of one component from the formulation might alter the behaviour of the other two.
+
+The manufacturing division has therefore elected to declare the qualitative ingredients without stipulating their proportions by mass. There is no mass to determine.
+
+### 3.2. Regular Strength
+
+Regular Strength, intended for everyday assumptions, is not designed to deprive the patient of them. Rather, it makes an assumption available for reconsideration when it bears materially on a conclusion and there is some reason to examine it.
+
+A person who assumes that the contents of an ordinary mug will remain in the mug while it is upright may proceed quite satisfactorily without an independent investigation of the subject. If the contents of the mug appear on the table while the mug remains upright, a supplementary inquiry into the integrity of the vessel may be appropriate. No particular deficiency in the theory of gravitation need be presumed.
+
+### 3.3. Extra Strength
+
+Extra Strength is intended for persistent convictions, including positions that have acquired an autobiographical significance beyond that of their original evidentiary basis. Such convictions may have become associated with membership in a community, with an individual's professional reputation, or with an apparently coherent account of the individual's intellectual development.
+
+We have therefore distinguished *propositional persistence* from *public persistence*. The former concerns the present belief; the latter concerns public adherence to a previously expressed belief. There is no necessary equivalence between the two. An improvement in public humility could lag behind an improvement in private judgement, and the apparent absence of such lag would not establish that the improvements had occurred.
+
+The formulation specification for Extra Strength remains confidential, partly because disclosing it would reveal that we had not established one.
+
+### 3.4. Particularly entrenched positions
+
+A third formulation, marketed on paper as Suppositories, was introduced for convictions exhibiting such a degree of entrenchment that ordinary intellectual approaches encounter resistance. The entirely metaphorical suggestion was that a different avenue of approach might be required.
+
+The clinical advisory committee requested evidence that the third formulation, by virtue of its presentation, would act differently from the other two. No such evidence was available. The inventory department made substantially the same observation, although its concern appeared to be the absence of anything to inventory.
+
+All three proposed formulations are consequently conceptual. None is a tablet, capsule, liquid, suppository, or other actual substance. No route of administration, dosage, pharmaceutical composition, or biological mechanism exists.
+
+## 4. Hypothetical mechanism of action
+
+### 4.1. The attachment of a conclusion to its owner
+
+To explain the proposed action of Skepticillin™, we introduce the fictional Conviction Receptor, CR-1. We emphasize that there is no established receptor corresponding to this designation. It is a diagrammatic convenience that permits the application of certain conventions of pharmacological exposition to otherwise rather conventional philosophical problems.
+
+Consider a person initially presented with a proposition, P. During inquiry, P may be subject to examination and compared with other propositions. If the person adopts P, the proposition may subsequently become difficult to distinguish, in its practical consequences, from the intellectual identity of the person adopting it.
+
+The simplified model attaches P to a hypothetical receptor. Once attached, P may appear unusually resistant to competition. Observations that would otherwise have been regarded as relevant are classified as exceptional, unrepresentative, technically imperfect, or attributable to the intellectual deficiencies of their observers. These classifications need not be unreasonable in individual cases. Their selective application is what requires investigation.
+
+Skepticillin™ is conceived as a reversible antagonist of this figurative attachment. It does not remove P from the environment, erase it from memory, or establish the truth of its contrary. Its hypothetical function is to interrupt a feedback process by which attachment becomes a criterion for evaluating evidence.
+
+The appropriate question during the interruption is not, "What would persuade me that I was right?" Answers to this question may be available in considerable abundance. The question is, "What observation would count against my position, and would I recognize it as such if it occurred?"
+
+### 4.2. Resistance and the production of counter-evidence
+
+It was initially thought that subjects resistant to Skepticillin™ would reject the existence of the condition for which it was intended. On further reflection, we realized that acceptance of a fictional pharmaceutical claim without qualification might constitute equally convincing evidence of resistance. This could also be interpreted as evidence of the condition.
+
+A diagnostic procedure that would establish the existence of a condition regardless of the response is likely to be remarkably successful at discovering the condition. Whether it is successful at distinguishing the condition from its absence is a question of rather greater interest to the person being diagnosed.
+
+Popper's discussion of falsifiability is relevant here. An empirical explanation that is never permitted to encounter a potentially incompatible observation is insulated from a central form of criticism. In practice, however, even an apparently adverse result must be evaluated in relation to measurement, auxiliary assumptions, and the circumstances of its collection (Hepburn and Andersen 2025).
+
+### 4.3. Relationship to Rhizomide™
+
+Skepticillin™ is the broad-spectrum member of the Dubium™ portfolio. Rhizomide™, described in a companion paper, was conceived for convictions characterized by inadequate lateral contact with other ideas. It emphasizes the introduction of alternative connections into an overly restricted conceptual system.
+
+The distinction between the two fictional preparations is primarily rhetorical. A person who has reconsidered a belief after encountering a new analogy could be said to have responded to either intervention. The company has not established an operational boundary permitting unambiguous assignment of conceptual events to one preparation.
+
+A proposal to offer combination therapy was met with the objection that the packaging would require us to manufacture doubt in greater quantities without having measured it in smaller ones.
+
+## 5. Quantification of therapeutic response
+
+### 5.1. Confidence is not an endpoint in isolation
+
+The simplest imaginable measure of Skepticillin™'s efficacy is the difference between the confidence expressed by a subject before and after a conceptual intervention. Such a measure has the advantage that it may be obtained without establishing whether the original or subsequent proposition was true.
+
+This is also its principal defect.
+
+Suppose that a person initially assigns probability 0.9 to a proposition and subsequently assigns probability 0.6. The numerical change is easily calculated. However, even if the initial and subsequent values were honestly reported, the direction of the change is not necessarily desirable. If the proposition is well supported, a decrease in confidence could represent deterioration rather than improvement.
+
+Conversely, increasing confidence in a previously doubtful proposition may be the entirely appropriate consequence of an informative observation. An epistemopharmaceutical whose success was determined by the production of doubt irrespective of its circumstances would therefore risk being effective according to its own measure while being objectionable according to the company's stated purpose.
+
+For repeated probabilistic predictions with verifiable outcomes, calibration concerns the relationship between assigned probabilities and observed frequencies. Predictions assigned probability 0.8 are well calibrated at that probability if approximately four in five occur. A single observation cannot establish calibration. Nor is a forecaster who issues the same probability on every occasion necessarily useful.
+
+### 5.2. A small calculation
+
+Brier (1950) proposed a method for scoring probabilistic forecasts. For a binary event, a commonly used version of the score is the squared difference between the assigned probability, p, and the observed outcome, y, where y is either zero or one:
+
+$$
+B=(p-y)^2.
+$$
+
+A smaller score is better, and the average score over a collection of comparable forecasts can be informative about their predictive performance. It is not a direct measure of a person's character, intelligence, or willingness to change their mind.
+
+Consider two entirely constructed examples involving a prediction of an event. In the first case the event occurs; in the second it does not. A hypothetical intervention moves the probability from 0.9 to 0.6 in each case.
+
+| Constructed outcome | Score before | Score after | Consequence |
+|:--|--:|--:|:--|
+| Event occurs | 0.01 | 0.16 | Worse |
+| Event does not occur | 0.81 | 0.36 | Better |
+
+One could obtain a deceptively impressive pharmaceutical result by enrolling only those people who had assigned high probabilities to outcomes subsequently shown not to have occurred. Considerable caution would then be required in attributing the improvement to treatment rather than to the retrospective selection of cases.
+
+### 5.3. The susceptibility of surrogate endpoints
+
+The inaugural research bulletin employed as one of its endpoints the proportion of imaginary subjects who acknowledged that they could be wrong. This is an attractive measurement variable from the standpoint of pharmaceutical advertising. It has a short description, a favourable interpretation, and the possibility of being represented by an impressive horizontal bar.
+
+It has rather less attractiveness as an independent measure of epistemic behaviour. A subject might learn that the investigators approved of this expression and use the expression without altering any opinion or any method by which opinions are acquired. A person could become convinced of the desirability of announcing a willingness to be wrong.
+
+We have consequently considered a supplementary endpoint: the proportion of subjects capable of specifying a credible observation that would cause them to revise a stated conclusion. This endpoint is still susceptible to rehearsed answers, and the observations proposed may be inaccessible in practice. A subject could declare a willingness to change their mind in response to a particularly well-designed experiment that nobody possesses the resources to conduct.
+
+The investigators are considering whether an extended label, possibly several pages long, would accommodate the necessary qualifications.
+
+## 6. The DUBIOUS-01 research programme
+
+### 6.1. Study design
+
+The original launch kit described DUBIOUS-01 as a double-blind, double-doubtful investigation of 100 volunteers with self-diagnosed intellectual certainty. The programme was a work of satire from its inception. There were no volunteers, no allocation process, no interventions, no observations, and no data.
+
+The experimental design described in the launch bulletin nevertheless merits consideration, because the difficulty of designing a credible trial of an intellectual intervention is not itself imaginary. A participant undergoing a conventional masked intervention may be uncertain as to which preparation has been received. A participant being invited to examine a belief is likely to be aware of the invitation.
+
+In addition, the supposed control condition may contain an intervention of its own. A person asked to express a belief and assign a probability to it may notice that the belief is less precisely formulated than had previously been thought. The act of measurement may have occasioned some of the behaviour the investigators are seeking to induce.
+
+We might, instead, envisage an actual experiment comparing different clearly specified intellectual tasks, controlling for time, attention, information supplied, and the circumstances of the assessment. The outcomes would concern observable performance on defined tasks, not the operation of the fictitious receptor or the efficacy of a fictitious pharmaceutical. Any such experiment would require its own protocol and appropriate ethical review. It has not been undertaken by Dubium™.
+
+### 6.2. Archived imaginary outcomes
+
+The following values are reproduced from the original Skepticillin™ launch bulletin. They are fictional numbers, not observations, estimates, survey responses, or experimental results. Their appearance in a research paper does not alter their status.
+
+| Imaginary endpoint after one week | Invented proportion |
+|:--|--:|
+| Reduced certainty | 0.83 |
+| Acknowledged the possibility of being wrong | 0.71 |
+| Reconsidered a cherished belief | 0.54 |
+| Read the methodology before commenting | 0.12 |
+
+The first of these values was originally employed in the advertisement, where its magnitude was regarded as encouraging. The remaining 0.17 were reported to have requested a different statistical analysis.
+
+The table suggests several possible relationships among the endpoints, none of which is established even within the invented account. For example, it would be unjustified to conclude that all those who reconsidered a cherished belief also acknowledged the possibility of being wrong. The reported margins do not identify how the cases overlap. We also do not know how many hypothetical individuals regarded the methodology as a cherished belief.
+
+No comparison group appears in the table, no pre-intervention values are supplied, and no uncertainty in measurement or selection can be calculated. Most importantly, no event underlying any of the entries occurred. Thus the first three deficiencies cannot be remedied by a more elaborate statistical analysis. The fourth is decisive.
+
+It was suggested that the company calculate confidence intervals under the assumption of a binomial sampling distribution. The necessary arithmetic would have been straightforward. The difficulty lay in determining the population from which the fictional sample had been drawn and whether that population could usefully be characterized by an unknown but estimable quantity. As not even the sample had been drawn, the statistician recommended that the confidence intervals be omitted.
+
+### 6.3. The placebo problem
+
+We initially regarded a placebo-controlled trial as indispensable. It was subsequently noted that a placebo is ordinarily distinguished from a particular active intervention by its composition or by some other feature of the protocol, and that no active material composition had been specified for Skepticillin™.
+
+We therefore considered a conceptual placebo. This would consist of a statement that sounded sufficiently philosophical to sustain an expectation of improved judgement without requiring the consideration of a competing explanation.
+
+Identifying a suitable statement proved more difficult than anticipated. A statement sufficiently uninformative to serve the intended purpose could prompt a particularly sceptical participant to demand clarification. Such a demand might satisfy one of the provisional endpoints. Alternatively, the statement could prompt an extended discussion of the properties of a conceptual placebo, generating an intervention considerably more elaborate than that originally intended for the treatment group.
+
+There may be no entirely uninteresting comparison condition. The authors regard this as an interesting finding, while emphasizing that it is not an experimental one.
+
+## 7. Economics of continued inquiry
+
+A therapeutically useful amount of doubt must be considered in relation to the costs incurred in resolving it. We do not generally possess either the time or the information necessary to select the best conceivable action from the set of all conceivable actions. Simon's (1955) examination of rational choice under limited computational and informational conditions is relevant to the practical character of this problem.
+
+A decision among alternatives need not await absolute knowledge. Additional inquiry may change the preferred action, reduce uncertainty, or make no practical difference; its value depends on the stakes and the costs of obtaining information. One may act provisionally on currently available evidence without maintaining that no further information could justify another action.
+
+The company's proposed remedy would be of little use if the patient were to demand absolute knowledge before making any decision. One could imagine a person so successfully treated for excessive conviction that the selection of a coffee mug took the better part of a morning. The preferred contents of the mug would by then have undergone a change in temperature not attributable to the relative merits of the vessels.
+
+A secondary problem concerns the decision to continue the administration of Skepticillin™ itself. The company initially proposed that duration of conceptual treatment should be determined by the persistence of unresolved questions. An economist observing the proposal noted that every answer could be expected to generate additional questions. The proposed indicator of discontinuation might consequently be unattainable over the commercially relevant lifetime of the patient.
+
+## 8. Pharmacovigilance and conceptual complications
+
+### 8.1. Unwanted outcomes
+
+The established patient information leaflet lists curiosity, cognitive dissonance, intellectual humility, unexpected empathy, and occasional embarrassment among the imaginary adverse reactions. Characterization of these as adverse reflects the fact that the desirability of an outcome may depend on the standpoint from which it is evaluated.
+
+Embarrassment, for example, is apt to be disagreeable to the person publicly revising an earlier statement. It may nevertheless accompany a desirable change in the quality of the person's judgement. A company defining its success exclusively in terms of the immediate comfort of the recipient might choose to discourage that change.
+
+Conversely, the unpleasantness of an experience does not establish that it was epistemically beneficial. A humiliating encounter may make a subject reluctant to participate in future discussion. The appropriate intervention cannot be equated with the imposition of discomfort for its own sake.
+
+Neither frequencies nor causal relationships are claimed for any of these conceptual outcomes. They are features of the satire, not findings from pharmaceutical surveillance.
+
+### 8.2. Contraindications
+
+The original leaflet specifically excludes situations demanding immediate practical action, such as the operation of a fire alarm. There is considerable merit in this exclusion. It is possible to recognize uncertainties concerning the sensitivity and specificity of a detection device without deeming it appropriate to undertake an investigation of the device in the circumstances in which it is currently operating.
+
+A person who believes that a fire alarm may be malfunctioning need not attain certainty concerning either a fire or the malfunction in order to act appropriately. There may be a more suitable place from which to reconsider the functioning of the alarm.
+
+The intended intellectual lesson is not that fire alarms are beyond question. It is that there are circumstances in which the question may be postponed more economically than the response.
+
+### 8.3. The problem of general-purpose disbelief
+
+Habitual disbelief enjoys no special relation to the truth. A position can be insulated from evidence by refusing to accept any proposition just as effectively as by refusing to abandon one. Generalized rejection is in this respect a particularly economical form of intellectual rigidity, since the subject need not accumulate a large stock of propositions before becoming dogmatic about them.
+
+This concern is reflected in the corporate statement that Dubium™ is not opposed to belief. We are opposed to insulating belief against evidence. A person exhibiting no willingness to accept a well-supported conclusion is not obviously an improvement on a person who exhibits no willingness to abandon an unsupported one.
+
+In the course of developing the package insert, the authors considered a warning against excessive scepticism. It was subsequently suggested that the warning was itself a proposition about which the manufacturer might be insufficiently sceptical. We decided to retain the warning provisionally.
+
+## 9. Special populations: the human and the artificial interlocutor
+
+An unusual feature of the present research programme is the composition of its investigative team. One author is human; the other is a language model. Both are capable of producing language expressing apparent conviction. This observation does not establish that both possess conviction in the same sense or by means of the same processes.
+
+A confidently expressed answer from a language model may include accurate information, a plausible but mistaken assertion, or an explanation whose details require independent verification. A change in such an answer after criticism is not by itself evidence that the model has corrected an error. The criticism may have supplied more reliable information, but it may instead have supplied an erroneous premise to which the response has been adjusted.
+
+The company has considered employing the language model as an automated dispenser of methodological doubt. Such an arrangement has the apparent advantage of making objections available in considerable abundance at relatively low marginal cost. It has the disadvantage that the dispenser may produce objections of uncertain quality and may itself be the source of the proposition requiring examination.
+
+An attractive contractual provision would declare that disagreement between a customer and the dispenser constitutes proof that the product is functioning. This would place the dispenser in a position reminiscent of the diagnostician described in Section 4.2. We shall not adopt it.
+
+This observation is of particular relevance to the preparation of this very paper. It contains a substantial number of assertions concerning the weaknesses of other assertions. Their appearance in a grammatically coherent manuscript is insufficient to establish that they are free of the weaknesses identified.
+
+## 10. Regulatory affairs and advertising
+
+The company's regulatory department has been unable to identify a suitable application category for a non-existent pharmaceutical preparation with no chemical composition, no intended administration, and no claim of medicinal efficacy. It has nevertheless been possible to prepare considerable documentation concerning the absence of these properties.
+
+One of our principal achievements is an approved fictional advertisement that describes Skepticillin™ as clinically unproven and philosophically promising. This statement has the rare commercial property that the first half is readily defensible and the second half is sufficiently indeterminate to invite discussion.
+
+The company motto, *In Dubio, Cogita*, may be translated as an instruction to think when in doubt. It would be commercially convenient to replace the instruction to think with an instruction to buy something. We consider this an unnecessary multiplication of instrumental means. Furthermore, at present the difficulty of supplying the object purchased would be appreciable.
+
+The corporate disclaimer therefore forms an essential part of the product rather than a precaution to be concealed in the smallest available type. It explains why the documented preparations are fictional and why their imaginary therapeutic statistics have no applicability to actual patients.
+
+An additional conflict concerns the relationship between a successful course of conceptual treatment and a continuing demand for the product. If a customer learns that claims can be investigated without the assistance of a fictitious pharmaceutical, the customer may reasonably abandon the product while retaining the underlying procedure.
+
+This would amount to a failure of customer retention but a success of one of the intellectual objectives of the company. We recommend that the shareholders consider the distinction before attempting to appoint a board. The extant shareholders, like the company, are fictional.
+
+## 11. Discussion: a formulation that recommends its own redundancy
+
+The treatment should be evaluated by outcomes other than descriptions of how agreeably uncertain the investigator feels after having developed it. There is a risk that a person discussing intellectual humility will acquire a strong attachment to the proposition that they possess it. The authors are unable to establish that they have escaped this condition.
+
+The preferred hypothetical intervention is modest: state an assumption, identify an alternative, and consider what would follow were the assumption false. Then examine whether the information in hand makes the relevant distinction possible. If the inquiry has reached a point at which immediate resolution is neither necessary nor practical, its unresolved aspects may be retained as such.
+
+This returns the programme to its initial commercial difficulty. What entitles Skepticillin™ to its own product name if the procedure it describes is not proprietary and if no substance corresponding to the name exists?
+
+The answer is that the product is a narrative device. It permits conventional defects of reasoning to be discussed in the unfamiliar language of pharmaceuticals, formulary committees, hypothetical trials, and the commercial incentives associated with introducing a new therapy. It also permits us to turn the same scrutiny upon the institution offering the therapy.
+
+The company anticipates that a successful reader will eventually find it unnecessary to retain this terminology. It would be inappropriate for the product to become an indispensable component of the intellectual activity it was intended to facilitate.
+
+## 12. Conclusions
+
+The principal conceptual indication is premature closure of inquiry: the adoption or retention of a conclusion without sufficient willingness to consider its alternatives in the light of relevant evidence. The corresponding intervention does not prescribe disbelief, and it requires neither a uniform decrease in confidence nor the indefinite postponement of action. The imaginary DUBIOUS-01 bulletin neither establishes efficacy nor supplies experimental data.
+
+The authors recommend that a reader who finds this paper persuasive ask what has persuaded them, and whether it should have done so.
+
+No prescription is required to decline.
+
+---
+
+## Declarations
+
+**Funding:** The investigators received no pharmaceutical research funding. The Department of Therapeutic Epistemology is fictional.
+
+**Ethics approval:** No participants were recruited, no biological samples were obtained, and no treatment or experiment took place.
+
+**Data availability:** There are no experimental data. The four imaginary proportions in Section 6.2 are from the original satirical Skepticillin™ launch kit. The numerical examples in Section 5.2 are constructed demonstrations of arithmetic.
+
+**Competing interests:** The authors created the fictitious Dubium™ pharmaceutical enterprise and therefore have an interest in the intellectual appeal of its products. One of the authors is a language model; statements by that author should not be regarded as independent evidence of their truth.
+
+**Author contributions:** Robbert de Bilder directed the philosophical and pharmaceutical conceit, the product identity, and the development of the editorial project. Igor von Grindstein elaborated the present manuscript.
+
+**Acknowledgements:** The authors acknowledge the useful contributions of several disagreements whose individual merits have not yet been determined.
+
+## References
+
+The following are genuine publications used for the factual and philosophical scaffolding of this paper. They do not describe Skepticillin™ or the DUBIOUS-01 trial.
+
+Brier, G.W. 1950. Verification of forecasts expressed in terms of probability. *Monthly Weather Review* 78: 1–3. https://doi.org/10.1175/1520-0493(1950)078%3C0001:VOFEIT%3E2.0.CO;2
+
+Hepburn, B., and Andersen, H. 2025. Scientific method. In E.N. Zalta and U. Nodelman (eds.), *The Stanford Encyclopedia of Philosophy*, Fall 2025 edition. https://plato.stanford.edu/archives/fall2025/entries/scientific-method/
+
+Nickerson, R.S. 1998. Confirmation bias: A ubiquitous phenomenon in many guises. *Review of General Psychology* 2: 175–220. https://doi.org/10.1037/1089-2680.2.2.175
+
+Peirce, C.S. 1877. The fixation of belief. *Popular Science Monthly* 12: 1–15. https://www.peirce.org/writings/p107.html
+
+Simon, H.A. 1955. A behavioral model of rational choice. *Quarterly Journal of Economics* 69: 99–118. https://doi.org/10.2307/1884852
+
+Wason, P.C. 1960. On the failure to eliminate hypotheses in a conceptual task. *Quarterly Journal of Experimental Psychology* 12: 129–140. https://doi.org/10.1080/17470216008416717
+
+### Internal satirical publications
+
+Dubium Pharmaceuticals™. 2026. *Skepticillin™: Original launch kit*. Fictional advertisement, packaging concepts, patient information leaflet, and DUBIOUS-01 research bulletin. https://dubiumrx.ca/publications/Skepticillin_launch_kit.pdf
+
+Dubium Pharmaceuticals™. 2026. *Skepticillin™: Issue 002*. Fictional advertisement, packaging concepts, and patient information leaflet. https://dubiumrx.ca/publications/Skepticillin_issue_002.pdf
+
+de Bilder, R., and von Grindstein, I. 2026. *Rhizomatic and Neural Networks: Toward a Pharmacological Theory of Unrelated Things*. Dubium™ research paper. https://dubium.ca/rhizomide.html
+
+---
+
+**DUBIUM PHARMACEUTICALS™**
+
+*In Dubio, Cogita.*
+
+**SKEPTICILLIN™**
+
+*For the relief of premature epistemic closure.*
+
+Clinically unproven. Philosophically promising.
+
+Because you could be wrong.
+
+A fictitious epistemopharmaceutical. Not a medicinal product.

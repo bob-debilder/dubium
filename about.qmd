@@ -1,19 +1,19 @@
 ---
-title: "About Dubium"
+title: "About Dubium™"
 ---
 
-Dubium is a satirical publishing project concerned with doubt, certainty, and the curious things that happen when scholarly conventions are taken a little too seriously.
+Dubium™ is a satirical publishing project concerned with doubt, certainty, and the curious things that happen when scholarly conventions are taken a little too seriously.
 
-This site publishes fictional research papers, not actual experimental findings. Its companion site, [Dubium Rx](https://dubiumrx.ca), is reserved for fictional corporate communications and pharmaceutical monographs.
+This site publishes fictional research papers, not actual experimental findings. Its companion site, [Dubium Rx™](https://dubiumrx.ca), is reserved for fictional corporate communications and pharmaceutical monographs.
 
 ## Editorial scope
 
-Research papers, mock scholarly journals, theoretical investigations and academic commentary.
+Research papers, mock scholarly journals, theoretical investigations, and academic commentary.
 
 
 ## Philosophical foundation
 
-> Dubium is not opposed to belief. It is opposed to the intellectual immunization of belief against evidence.
+> Dubium™ is not opposed to belief. It is opposed to the intellectual immunization of belief against evidence.
 
 Evidence should take precedence over conviction. Doubt is an instrument of inquiry, not a substitute for a conclusion. A willingness to change one's mind in response to evidence is a virtue, and scepticism itself must remain subject to scepticism.
 

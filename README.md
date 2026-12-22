@@ -46,3 +46,23 @@ records. Do not publish drafts, private source material, or sensitive data.
 The starter build renders static Quarto Markdown. Before adding executable
 R or Python analysis, configure its runtime and dependencies in the workflow,
 or use appropriately verified frozen results.
+
+
+## Corresponding authors
+
+For each new publication, select one corresponding author uniformly from its
+actual author list with R:
+
+```r
+corresponding_author <- sample(authors, size = 1)
+```
+
+Record the selected name and its agreed firstname@dubium.ca address in the
+paper's source. Do not repeat the draw when revising or rendering that paper.
+The author roster is Robbert de Bilder, Igor von Grindstein, Gerald Peck,
+Ella Longley, Desmond Doubleday, and Callie Katt. Include only actual
+contributors to each satirical paper in its author list.
+
+The institutional affiliation is Occam’s Café Laboratory, 12 Parsimony Lane,
+Edmonton, Alberta, Canada (fictional institutional address).
+Correspondence aliases are proposed; configure forwarding separately.

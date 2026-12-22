@@ -29,3 +29,28 @@ body { font-family: Georgia, "Times New Roman", serif; font-size: 1.12rem; }
 .navbar, .nav-footer { font-family: system-ui, sans-serif; font-size: .9rem; }
 h1,h2,h3 { font-family: Georgia, "Times New Roman", serif; font-weight: 600; }
 :root { --paper: #fffefa; --accent: #353d45; }
+
+/* Editorial house style: wrap titles and headings only between words. */
+h1, h2, h3, h4, h5, h6, .title, .subtitle {
+  hyphens: none;
+  word-break: normal;
+  overflow-wrap: normal;
+}
+
+/* Put the document's native format link above its table of contents. */
+#quarto-margin-sidebar nav[role="doc-toc"]:has(> .quarto-alternate-formats) {
+  display: flex;
+  flex-direction: column;
+}
+#quarto-margin-sidebar nav[role="doc-toc"] > .quarto-alternate-formats {
+  order: -1;
+  margin: 0 0 1rem;
+}
+.quarto-alternate-formats > h2 { display: none; }
+.quarto-alternate-formats > ul { margin: 0; padding: 0; }
+.quarto-alternate-formats a {
+  display: inline-flex;
+  gap: .4rem;
+  align-items: center;
+  font-weight: 600;
+}

@@ -1,9 +1,9 @@
 ---
-pagetitle: "Dubium | Satirical research"
+pagetitle: "Dubium™ | Satirical research"
 ---
 
 ::: {.masthead}
-# Dubium
+# Dubium™
 
 Research in the advancement of doubt.
 :::
@@ -14,12 +14,12 @@ An independent publishing project for mock research papers and scholarly satire.
 ::: {}
 ## [Research papers](papers.qmd)
 
-Read the Rhizomide working paper and the inaugural DUBIOUS-01 research bulletin.
+Read the [Rhizomide™](rhizomide.qmd) and [Skepticillin™](skepticillin.qmd) research papers, and the inaugural [DUBIOUS-01 research bulletin](dubious-01.qmd).
 :::
 ::: {}
-## [About Dubium](about.qmd)
+## [About Dubium™](about.qmd)
 
-Read about the project, its editorial scope and its relationship to Dubium Rx.
+Read about the project, its editorial scope, and its relationship to Dubium Rx™.
 :::
 :::
 

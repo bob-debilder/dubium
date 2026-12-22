@@ -4,10 +4,13 @@ subtitle: "Clinical research bulletin"
 ---
 
 **Robbert de Bilder / Igor von Grindstein**  
-Department of Therapeutic Epistemology
+Occam’s Café Laboratory, Department of Therapeutic Epistemology\
+12 Parsimony Lane, Edmonton, Alberta, Canada *(fictional institutional address)*
+
+**Correspondence:** Robbert de Bilder — [robbert@dubium.ca](mailto:robbert@dubium.ca)
 
 ::: {.satire-notice}
-**Fictional product / parody / not a medication.** No study or intervention took place. All reported outcomes below are invented and do not represent evidence.
+**Accepted for publication by Dubium™. Fictional product / parody / not a medication.** No study or intervention took place. All reported outcomes below are invented and do not represent evidence.
 :::
 
 Double-blind, double-doubtful, entirely imaginary study of 100 volunteers with self-diagnosed intellectual certainty.
@@ -31,10 +34,10 @@ No participants existed. No intervention was administered. No data were collecte
 
 ## Conflict of interest
 
-The investigators are founders of Dubium Pharmaceuticals and may be biased in favour of doubt.
+The investigators are founders of Dubium Pharmaceuticals™ and may be biased in favour of doubt.
 
 We reserve the right to change our minds without prior notice.
 
 ---
 
-Adapted from page 4 of the [original Skepticillin launch kit](https://dubiumrx.ca/publications/Skepticillin_launch_kit.pdf). The archived launch kit preserves the original presentation.
+Adapted from page 4 of the [original Skepticillin™ launch kit](https://dubiumrx.ca/publications/Skepticillin_launch_kit.pdf). The archived launch kit preserves the original presentation.

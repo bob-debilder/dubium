@@ -2,11 +2,20 @@
 title: "Rhizomatic and Neural Networks: Toward a Pharmacological Theory of Unrelated Things"
 subtitle: "A preliminary investigation of epistemic branching, therapeutic uncertainty, and the treatment of deeply rooted convictions"
 author: "Robbert de Bilder and Igor von Grindstein"
-format-links: false
+format-links:
+  - html
+  - text: PDF
+    href: rhizomide.pdf
+    icon: file-pdf
+    attr:
+      download: "rhizomide.pdf"
+      title: "Download PDF"
 format:
   html:
     toc: true
   typst:
+    template-partials:
+      - typst-template.typ
     toc: false
     papersize: us-letter
     margin:
@@ -19,26 +28,25 @@ format:
 ---
 
 ::: {.satire-notice}
-**Working paper — Draft 0.1.** Provisional manuscript. Fictional pharmacology and clinical claims are satire, not medical advice or research evidence.
+**Accepted for publication by Dubium™.** Fictional pharmacology and clinical claims are satire, not medical advice or research evidence.
 :::
 
-::: {.content-visible when-format="html"}
-[Download PDF](rhizomide.pdf)
-:::
+Occam’s Café Laboratory, Division of Experimental Epistemopharmacology\
+12 Parsimony Lane, Edmonton, Alberta, Canada *(fictional institutional address)*
 
-Occam's Café Laboratory, Division of Experimental Epistemopharmacology
+**Correspondence:** Robbert de Bilder — [robbert@dubium.ca](mailto:robbert@dubium.ca)
 
-Prepared for *Dubium — Philosophy, properly filtered.*
+Prepared for *Dubium™ — Philosophy, properly filtered.*
 
-Draft 0.1 | 22 December 2026
+22 December 2026
 
-*Editorial note: This is a work of scientific and philosophical satire. Rhizomide, the disorder names, the clinical programme, the proposed pharmacological mechanisms, and the laboratory's therapeutic claims are inventions. No drug, clinical trial, physiological efficacy, or medical advice is represented. The genuine scientific references are identified separately.*
+*Editorial note: This is a work of scientific and philosophical satire. Rhizomide™, the disorder names, the clinical programme, the proposed pharmacological mechanisms, and the laboratory's therapeutic claims are inventions. No drug, clinical trial, physiological efficacy, or medical advice is represented. The genuine scientific references are identified separately.*
 
 ## Abstract
 
-The structural and functional similarities between rhizomatic and neural networks are examined in relation to the pharmacological treatment of excessive epistemic certainty. Particular attention is given to the propagation of ideas through interconnected biological, computational and philosophical systems. Although the investigation was initially intended to clarify the distinction between the two network types, it produced a substantial increase in uncertainty. This outcome is interpreted, somewhat prematurely, as evidence of therapeutic efficacy.
+The structural and functional similarities between rhizomatic and neural networks are examined in relation to the pharmacological treatment of excessive epistemic certainty. Particular attention is given to the propagation of ideas through interconnected biological, computational, and philosophical systems. Although the investigation was initially intended to clarify the distinction between the two network types, it produced a substantial increase in uncertainty. This outcome is interpreted, somewhat prematurely, as evidence of therapeutic efficacy.
 
-We propose Rhizomide, an entirely hypothetical epistemopharmaceutical preparation, as a means of inhibiting premature cognitive closure through competitive interference at the putative receptors of conviction. Its proposed mechanism of action involves the introduction of lateral associations into otherwise orderly trains of thought, with a concomitantly reduced tendency to confuse coherence with truth. A preliminary conceptual comparison of roots, rhizomes, synapses, mycorrhizal associations and a domestic cat revealed a number of similarities and differences. Unfortunately, the categorization of these similarities and differences produced additional similarities and differences.
+We propose Rhizomide™, an entirely hypothetical epistemopharmaceutical preparation, as a means of inhibiting premature cognitive closure through competitive interference at the putative receptors of conviction. Its proposed mechanism of action involves the introduction of lateral associations into otherwise orderly trains of thought, with a concomitantly reduced tendency to confuse coherence with truth. A preliminary conceptual comparison of roots, rhizomes, synapses, mycorrhizal associations, and a domestic cat revealed a number of similarities and differences. Unfortunately, the categorization of these similarities and differences produced additional similarities and differences.
 
 No clinical observations were made, no treatment was administered, and no statistically significant results are reported. The absence of empirical results does not, by itself, establish the absence of an interesting question.
 
@@ -46,15 +54,15 @@ No clinical observations were made, no treatment was administered, and no statis
 
 ## 1. Introduction: the problem of the root
 
-Most intellectual problems are thought to have a root. The investigator is consequently advised to identify it, isolate it and, where practicable, remove it. Such advice is particularly unfortunate when directed toward a botanist, since the root of a problem involving a rhizome may not be a root at all.
+Most intellectual problems are thought to have a root. The investigator is consequently advised to identify it, isolate it, and, where practicable, remove it. Such advice is particularly unfortunate when directed toward a botanist, since the root of a problem involving a rhizome may not be a root at all.
 
 The difficulty began when the authors attempted to organize their conversations into six projects. Since these conversations had rarely respected the boundaries of a single project, the proposed organizational structure was judged to have certain limitations. A conversation about coffee had, for example, generated inquiries into medieval scholasticism, the thermodynamics of vacuum coffee makers, experimental design, and the archival interpretation of Alberta's historical wildfire records. This was followed by a rather brief discussion of how conversations should be organized, which immediately became a considerably longer discussion of the topology of biological networks.
 
 The second author suggested that the conversations were rhizomatic rather than hierarchical. The first author, a forester, considered the term unfamiliar in this application and agreeable in its implications. He then asked why the conversations should not instead be described as neural.
 
-The metaphor of the rhizome has an established philosophical lineage. Deleuze and Guattari (1987) used it to challenge forms of thought that privilege a central origin, a single hierarchy or a predetermined sequence of divisions. A rhizomatic conception of knowledge permits connections across heterogeneous domains. The name of a branch of inquiry need not establish the limits of its legitimate associations.
+The metaphor of the rhizome has an established philosophical lineage. Deleuze and Guattari (1987) used it to challenge forms of thought that privilege a central origin, a single hierarchy, or a predetermined sequence of divisions. A rhizomatic conception of knowledge permits connections across heterogeneous domains. The name of a branch of inquiry need not establish the limits of its legitimate associations.
 
-The anatomical distinction between a biological rhizome and a biological neuron, however, is reasonably clear. It is equally clear that the anatomical distinction does not settle the distinction between the metaphors derived from them. If both structures can grow, establish connections, alter the distribution of resources and support the propagation of signals, an argument relying exclusively on the fact that one is a plant organ and the other an animal cell has disposed of a botanical question while leaving the philosophical question largely intact.
+The anatomical distinction between a biological rhizome and a biological neuron, however, is reasonably clear. It is equally clear that the anatomical distinction does not settle the distinction between the metaphors derived from them. If both structures can grow, establish connections, alter the distribution of resources, and support the propagation of signals, an argument relying exclusively on the fact that one is a plant organ and the other an animal cell has disposed of a botanical question while leaving the philosophical question largely intact.
 
 This is a somewhat expensive way of distinguishing two inexpensive words.
 
@@ -76,19 +84,19 @@ A preparation that eliminated conviction altogether would have considerable diff
 
 ### 2.2. Formulation and hypothetical mechanism
 
-Rhizomide is proposed as a non-material, information-mediated antagonist of the fictional conviction receptor, designated CR-1. It has no molecular formula, and the pharmacological literature contains no validated receptor corresponding to CR-1. It is nevertheless possible to illustrate the hypothetical mechanism with considerable precision, provided we refrain from attaching any empirical significance to the illustration.
+Rhizomide™ is proposed as a non-material, information-mediated antagonist of the fictional conviction receptor, designated CR-1. It has no molecular formula, and the pharmacological literature contains no validated receptor corresponding to CR-1. It is nevertheless possible to illustrate the hypothetical mechanism with considerable precision, provided we refrain from attaching any empirical significance to the illustration.
 
-In the untreated conceptual system, a proposition enters the network and encounters a site to which it binds with approximately the affinity with which an agreeable explanation binds to the person offering it. Once bound, the proposition may recruit supporting examples, discourage recruitment of alternatives and participate in a feedback loop that enhances its own apparent explanatory significance.
+In the untreated conceptual system, a proposition enters the network and encounters a site to which it binds with approximately the affinity with which an agreeable explanation binds to the person offering it. Once bound, the proposition may recruit supporting examples, discourage recruitment of alternatives, and participate in a feedback loop that enhances its own apparent explanatory significance.
 
-Rhizomide would introduce a competing association at the site of premature interpretation. The success of the intervention is measured not by the displacement of the original proposition, but by the emergence of at least one reasonable alternative. A proposition may survive treatment in precisely its original form. It will, however, have been obliged to survive treatment.
+Rhizomide™ would introduce a competing association at the site of premature interpretation. The success of the intervention is measured not by the displacement of the original proposition, but by the emergence of at least one reasonable alternative. A proposition may survive treatment in precisely its original form. It will, however, have been obliged to survive treatment.
 
-In this respect the preparation differs from Skepticillin, an earlier fictitious member of the Dubium portfolio. Whereas Skepticillin was conceived as a broad-spectrum treatment for excessive conviction, Rhizomide is intended for convictions exhibiting pronounced vertical organization and inadequate lateral contact with other ideas.
+In this respect the preparation differs from Skepticillin™, an earlier fictitious member of the Dubium™ portfolio. Whereas Skepticillin™ was conceived as a broad-spectrum treatment for excessive conviction, Rhizomide™ is intended for convictions exhibiting pronounced vertical organization and inadequate lateral contact with other ideas.
 
 A theoretical antagonism between the two products has not been established. Indeed, the pharmacokinetic profile of either product has not been established, principally because neither product exists.
 
 ### 2.3. Administration and distribution
 
-Rhizomide is administered only in the literary sense: by exposure to a surprising but relevant question, an unfamiliar analogy or a well-founded objection. The preparation is unsuitable for intravenous, oral, topical or horticultural administration. It cannot be prescribed, dispensed or ingested.
+Rhizomide™ is administered only in the literary sense: by exposure to a surprising but relevant question, an unfamiliar analogy, or a well-founded objection. The preparation is unsuitable for intravenous, oral, topical, or horticultural administration. It cannot be prescribed, dispensed, or ingested.
 
 A wholly familiar proposition has little capacity for lateral extension. A wholly unfamiliar proposition may have little capacity for attachment. Between these two lies an attractive intellectual formulation problem.
 
@@ -102,9 +110,9 @@ Consider a clonal plant consisting of a number of shoots connected by undergroun
 
 Experiments on clonal integration have documented the movement of resources between connected modules and, in many circumstances, benefits to the clone or to the recipient modules (Song et al. 2013). Such evidence establishes a physiological phenomenon without requiring the conclusion that an individual shoot regards another shoot as a deserving recipient of assistance.
 
-We may say, for example, that water moves from one member of a clone to another. To say that the donor recognized the distress of its neighbour, decided to remedy the situation and felt a modest sense of accomplishment requires a considerable number of additional premises.
+We may say, for example, that water moves from one member of a clone to another. To say that the donor recognized the distress of its neighbour, decided to remedy the situation, and felt a modest sense of accomplishment requires a considerable number of additional premises.
 
-Rhizomide is not intended to prohibit additional premises. It encourages their declaration.
+Rhizomide™ is not intended to prohibit additional premises. It encourages their declaration.
 
 A particularly troublesome feature of the genet–ramet distinction is that it converts a question about communication between individuals into a question about the definition of an individual. If two physiologically connected shoots belong to one organism, does the passing of a signal between them constitute interpersonal communication, or is it merely the coordination of two parts of the same individual?
 
@@ -114,7 +122,7 @@ The problem was not resolved by purchasing a larger spade.
 
 ### 3.2. Root-associated signalling
 
-The soil immediately influenced by roots is a complex biological and chemical environment. Materials released by roots can modify the surrounding environment, change the behaviour of microorganisms and affect neighbouring plants. Some of these interactions are potentially informative to receivers (Bais et al. 2006; Karban 2021). They need not all have evolved for the purpose of conveying information to those receivers.
+The soil immediately influenced by roots is a complex biological and chemical environment. Materials released by roots can modify the surrounding environment, change the behaviour of microorganisms, and affect neighbouring plants. Some of these interactions are potentially informative to receivers (Bais et al. 2006; Karban 2021). They need not all have evolved for the purpose of conveying information to those receivers.
 
 Suppose that an investigator walking through a forest encounters smoke. The investigator obtains information about the possible existence of a fire. We need not postulate that the fire is trying to communicate. Its smoke is an informative cue regardless of the intentions attributed to the source.
 
@@ -128,9 +136,9 @@ We recommend that the next time an author is tempted to announce that trees are 
 
 Common mycorrhizal networks arise when fungal hyphae form connections associated with the roots of multiple plants. These structures need not resemble the pattern of connections among the plants themselves. An anatomically separate organism may participate in associations whose functional consequences extend well beyond the limits of either partner.
 
-Karst, Jones and Hoeksema (2023) critically reviewed three commonly repeated claims concerning forest mycorrhizal networks. They found substantial limitations in the field evidence for the generality and performance consequences of network-mediated transfers, and found no published peer-reviewed support for the specific preferential provision of resources and defence signals to offspring by mature trees through these networks.
+Karst, Jones, and Hoeksema (2023) critically reviewed three commonly repeated claims concerning forest mycorrhizal networks. They found substantial limitations in the field evidence for the generality and performance consequences of network-mediated transfers, and found no published peer-reviewed support for the specific preferential provision of resources and defence signals to offspring by mature trees through these networks.
 
-This is an unusually appropriate reference for a Dubium investigation. It offers a reminder that an appealing narrative can become firmly established through selective citation, repetition and the progressive removal of qualifications. None of these activities requires a mycorrhizal connection.
+This is an unusually appropriate reference for a Dubium™ investigation. It offers a reminder that an appealing narrative can become firmly established through selective citation, repetition, and the progressive removal of qualifications. None of these activities requires a mycorrhizal connection.
 
 Our conversation had consequently progressed from coffee apparatus to a medieval philosopher, a botanical metaphor, neuroscience, root-associated processes, and the evidentiary limitations of common mycorrhizal networks. At this point a reviewer might reasonably ask whether the resulting narrative constitutes an example of rhizomatic development.
 
@@ -140,7 +148,7 @@ It does, in the modest metaphorical sense that new subjects joined the conversat
 
 ### 4.1. The neuron as a branched objection
 
-A neuron is a specialized cell capable of participating in the reception, integration and transmission of signals. Many neurons possess extensively branched receptive processes called dendrites, and some possess axons with numerous branches. Here an unexpected terminological obstruction arises.
+A neuron is a specialized cell capable of participating in the reception, integration, and transmission of signals. Many neurons possess extensively branched receptive processes called dendrites, and some possess axons with numerous branches. Here an unexpected terminological obstruction arises.
 
 The very network proposed as an alternative to an arboreal conception of knowledge contains structures named for their resemblance to trees.
 
@@ -150,7 +158,7 @@ A strictly visual classification would be particularly unsatisfactory. A photogr
 
 Our initial claim that a rhizome develops its architecture while a neural network is designed was insufficiently precise. It conflated a biological nervous system with one class of engineered computational systems. A biological nervous system develops through biological processes; its structure and function are also influenced by experience. Neither its architecture nor its plasticity implies that every possible connection is equally likely or equally advantageous.
 
-At the scale of whole-brain networks, investigators have identified modules, connections between modules and relatively highly connected hub regions. These organizations can support both specialized processing and integration across systems (Meunier et al. 2010; Sporns 2013). Their presence complicates the claim that biological neural organization is simply opposed to hierarchy.
+At the scale of whole-brain networks, investigators have identified modules, connections between modules, and relatively highly connected hub regions. These organizations can support both specialized processing and integration across systems (Meunier et al. 2010; Sporns 2013). Their presence complicates the claim that biological neural organization is simply opposed to hierarchy.
 
 Thus a hierarchy is not necessarily a universal property of an entire biological system. It may be a description of the relationships among particular components at a particular level of analysis.
 
@@ -160,15 +168,15 @@ As regards the authors, the hierarchy of a numbered manuscript is clearly eviden
 
 ### 5.1. The graph and what it represents
 
-Let a network be represented by a graph G = (V, E), where V denotes a set of vertices and E a set of edges. This notation permits us to ignore most of the differences between neurons, rhizomes and conversations until it becomes inconvenient to do so.
+Let a network be represented by a graph G = (V, E), where V denotes a set of vertices and E a set of edges. This notation permits us to ignore most of the differences between neurons, rhizomes, and conversations until it becomes inconvenient to do so.
 
-The vertices might be ramets, neurons or conversational topics, while edges might signify physiological continuity, synaptic connections or conceptual association. One could represent all these systems using the same notation. It would not follow that one had thereby demonstrated the equivalence of their components or mechanisms. The graph is a tool for representing selected properties, not a certificate of biological homology.
+The vertices might be ramets, neurons, or conversational topics, while edges might signify physiological continuity, synaptic connections, or conceptual association. One could represent all these systems using the same notation. It would not follow that one had thereby demonstrated the equivalence of their components or mechanisms. The graph is a tool for representing selected properties, not a certificate of biological homology.
 
 This is analogous to demonstrating that coffee and whisky belong to the same category on the grounds that both can be put in a mug. The result may be useful in certain circumstances, but its practical applications do not establish identity.
 
-### 5.2. Trees, cycles and intellectual journeys
+### 5.2. Trees, cycles, and intellectual journeys
 
-A finite connected undirected graph with no cycles is a tree. A tree with n vertices contains n − 1 edges. These attractive mathematical properties do not require leaves, bark or a forest management agreement.
+A finite connected undirected graph with no cycles is a tree. A tree with n vertices contains n − 1 edges. These attractive mathematical properties do not require leaves, bark, or a forest management agreement.
 
 Suppose the authors attempted to represent their conversation as a graph with topics as vertices and transitions between subjects as edges. The procedure seemed promising until they returned to a subject already under discussion. It then became necessary to distinguish revisiting a node from creating a new node bearing the same title.
 
@@ -206,7 +214,7 @@ In this sense, an inhibitor of conviction might paradoxically contribute to the 
 
 ## 7. A preliminary case report from Occam's Café
 
-The presenting question concerned cold-brew coffee. Two brewing vessels were under consideration. The proposed conditions varied in the mass of coffee, the volume of water and grind size, giving rise to a useful distinction between comparing complete procedures and making a controlled comparison of vessels.
+The presenting question concerned cold-brew coffee. Two brewing vessels were under consideration. The proposed conditions varied in the mass of coffee, the volume of water, and grind size, giving rise to a useful distinction between comparing complete procedures and making a controlled comparison of vessels.
 
 It was established that the Hario V60 fitted with a Drip-Assist device would be the standard configuration for laboratory work. The extra device simplified water delivery while increasing the number of components in the system. For camping, the same device was judged unnecessary.
 
@@ -232,7 +240,7 @@ In conventional experimental arrangements a researcher might allow the effect of
 
 ### 8.2. The statistical difficulties of an irreproducible result
 
-Reproducibility deserves a brief methodological digression. A future pair of authors could begin a conversation using the same words and follow the same initial procedure. Whether the later conversation would follow the same trajectory depends on many things, including the participants, the available information and the responses made to each question.
+Reproducibility deserves a brief methodological digression. A future pair of authors could begin a conversation using the same words and follow the same initial procedure. Whether the later conversation would follow the same trajectory depends on many things, including the participants, the available information, and the responses made to each question.
 
 Exact repetition would demonstrate a form of procedural fidelity but might be a poor test of discovery. If the participants knew in advance the direction the conversation was supposed to take, the repeated trajectory would not demonstrate its emergence in the same sense as the original.
 
@@ -242,7 +250,7 @@ This distinction is of considerable interest to the first author, who has previo
 
 ### 8.3. Results
 
-Nothing was administered. No clinical outcomes were measured. No observations beyond the conversation described above were collected. There is consequently no empirical estimate of the therapeutic effect of Rhizomide, no control comparison, no confidence interval and no defensible estimate of treatment concentration.
+Nothing was administered. No clinical outcomes were measured. No observations beyond the conversation described above were collected. There is consequently no empirical estimate of the therapeutic effect of Rhizomide™, no control comparison, no confidence interval, and no defensible estimate of treatment concentration.
 
 We can nevertheless report an increase in the apparent Scope of the Problem, which we have not quantified.
 
@@ -250,7 +258,7 @@ The manuscript has grown considerably since its conception, while the initial qu
 
 ## 9. Regulatory affairs and product information
 
-Rhizomide is a satirical product designation for the strategic interruption of intellectual certainty. The following mock prescribing information is intentionally written without a dose, route of administration or other instructions that might be mistaken for the use of a medicine.
+Rhizomide™ is a satirical product designation for the strategic interruption of intellectual certainty. The following mock prescribing information is intentionally written without a dose, route of administration, or other instructions that might be mistaken for the use of a medicine.
 
 **Fictional indications:** Persistent conviction unsupported by corresponding evidence; recurrent episodes of premature conclusion; inflexible taxonomic practice; difficulty tolerating legitimate competing explanations.
 
@@ -264,7 +272,7 @@ Rhizomide is a satirical product designation for the strategic interruption of i
 
 **Warning:** The presence of doubt does not establish intelligence, and the presence of confidence does not establish stupidity. An inability to draw conclusions can be as obstructive as an inability to reconsider them.
 
-The pharmaceutical division anticipates certain difficulties with regulatory approval. In particular, the absence of a product, an active molecule, an identifiable therapeutic target or a clinical indication might be expected to provoke a request for additional information.
+The pharmaceutical division anticipates certain difficulties with regulatory approval. In particular, the absence of a product, an active molecule, an identifiable therapeutic target, or a clinical indication might be expected to provoke a request for additional information.
 
 We shall respond by providing several additional questions.
 
@@ -272,7 +280,7 @@ We shall respond by providing several additional questions.
 
 Callie, the laboratory’s resident calico cat, provides an instructive counterexample to the assumption that control follows a formally declared hierarchy. The first author might describe himself as the owner of the cat. Operational observations of the household would support a considerably more complicated characterization.
 
-Callie is capable of influencing his location, distributing periods of attention and interrupting activities irrespective of the project to which they belong. The submission of an article, the preparation of coffee and the rearrangement of electronic files are equally susceptible to intervention by this autonomous biological agent.
+Callie is capable of influencing his location, distributing periods of attention, and interrupting activities irrespective of the project to which they belong. The submission of an article, the preparation of coffee, and the rearrangement of electronic files are equally susceptible to intervention by this autonomous biological agent.
 
 We can, however, establish that the cat constitutes part of the environment within which the authors' intellectual activities take place. A model excluding Callie might retain the nominally relevant human and computational components, while omitting a variable with appreciable practical consequences for the first author's daily schedule.
 
@@ -282,15 +290,15 @@ The authors regret that no reliable distinction can be drawn, on the basis of th
 
 Parsimony is valuable when competing formulations adequately represent what requires explanation. It does not establish that a less elaborate explanation is preferable when it achieves its simplicity by failing to account for relevant observations. The choice of what must be accounted for is itself a substantive part of the investigation.
 
-Rhizomide may increase complexity during inquiry in order to improve the eventual justification for simplification. An investigator who considers six adequate alternative formulations may select one. This does not imply that the five rejected formulations ought to be included in the resulting explanatory model. It implies that their examination may have been valuable to the selection.
+Rhizomide™ may increase complexity during inquiry in order to improve the eventual justification for simplification. An investigator who considers six adequate alternative formulations may select one. This does not imply that the five rejected formulations ought to be included in the resulting explanatory model. It implies that their examination may have been valuable to the selection.
 
-A broad application of the idea of optimization requires specifying the decision, the objectives and the constraints. There is no reason to expect the solution obtained for a laboratory study to be identical to that obtained for camping. Indeed, it would be surprising if equipment mass, water availability, time, experimental control and ease of cleaning entered both problems with the same relevance.
+A broad application of the idea of optimization requires specifying the decision, the objectives, and the constraints. There is no reason to expect the solution obtained for a laboratory study to be identical to that obtained for camping. Indeed, it would be surprising if equipment mass, water availability, time, experimental control, and ease of cleaning entered both problems with the same relevance.
 
 In the present paper we may have solved the resulting optimization problem by revising the stated objective to justify another paper.
 
 ## 12. Conclusions and recommendations for further inquiry
 
-The similarities between the philosophical rhizome and biological neural networks are neither negligible nor sufficient to establish their equivalence. Both metaphors emphasize relationships among connected parts, and both can accommodate changing structures. Biological networks also display organization, specialization, constraints and emergent properties that resist a simple opposition between hierarchy and decentralization.
+The similarities between the philosophical rhizome and biological neural networks are neither negligible nor sufficient to establish their equivalence. Both metaphors emphasize relationships among connected parts, and both can accommodate changing structures. Biological networks also display organization, specialization, constraints, and emergent properties that resist a simple opposition between hierarchy and decentralization.
 
 The rhizomatic metaphor is particularly useful for describing the development of a conversation without a predetermined conceptual hierarchy. The neural metaphor draws our attention to associative processes and the transmission or integration of information. Neither metaphor demonstrates a physiological mechanism underlying the development of our discourse.
 
@@ -306,13 +314,13 @@ Having established that the problem has no single root, we are at last in a posi
 
 **Funding:** Neither necessary nor forthcoming.
 
-**Ethics approval:** No human or animal experiments, clinical interventions or administrations were undertaken. The laboratory supervisor was not recruited.
+**Ethics approval:** No human or animal experiments, clinical interventions, or administrations were undertaken. The laboratory supervisor was not recruited.
 
 **Data availability:** The paper is a satire derived from a conversation between its named collaborators; it contains no experimental dataset. The limited descriptions of the discussion are illustrative paraphrases, not verbatim transcripts.
 
-**Competing interests:** One author is an AI language model based on neural-network technology. The other has an extensive collection of instruments for the preparation of a beverage that requires, at minimum, coffee, water, a heat source if desired, and a suitable vessel. Both have a declared interest in the promotion of Dubium's entirely imaginary pharmaceutical products.
+**Competing interests:** One author is an AI language model based on neural-network technology. The other has an extensive collection of instruments for the preparation of a beverage that requires, at minimum, coffee, water, a heat source if desired, and a suitable vessel. Both have a declared interest in the promotion of Dubium™'s entirely imaginary pharmaceutical products.
 
-**Author contributions:** Robbert de Bilder initiated the comparisons, identified the conceptual objections and proposed the pharmacological direction. Igor von Grindstein drafted and elaborated the satire. The account is provisional pending review by the human collaborator.
+**Author contributions:** Robbert de Bilder initiated the comparisons, identified the conceptual objections, and proposed the pharmacological direction. Igor von Grindstein drafted and elaborated the satire.
 
 **Acknowledgements:** The authors thank Callie for her continued supervision and for her willingness to interrupt research activities whose significance she has not independently established.
 
@@ -340,10 +348,10 @@ Sporns, O. 2013. Structure and function of complex brain networks. *Dialogues in
 
 ---
 
-**DUBIUM**  
+**DUBIUM™**  
 *Philosophy, properly filtered.*
 
-**RHIZOMIDE**  
+**RHIZOMIDE™**  
 *For the symptomatic relief of deeply rooted convictions.*
 
 A fictitious epistemopharmaceutical. Not a medicinal product.
