@@ -50,13 +50,15 @@ Edmonton, Alberta, Canada *(fictional institutional address)*
 
 ## 5. Evidence, citations, and illustrations
 
-Cite genuine literature accurately. Give sufficient bibliographic information to identify and retrieve sources. Verify quotations and citations; invented literature must be clearly identified as fictional and separated from genuine references.
+Cite genuine literature accurately. Any recognized citation style is acceptable, provided it is used consistently throughout the manuscript. Give sufficient bibliographic information to identify and retrieve sources. Verify quotations and citations; invented literature must be clearly identified as fictional and separated from genuine references.
 
 Where appropriate, distinguish an observation from an inference, a hypothesis from a finding, and a simulation from an actual experiment. Label simulated or invented results clearly, including in tables and figures.
 
 Use restrained, legible, preferably grayscale illustrations. Identify quantities, units, and assumptions; use proportions rather than percentages where practical. Figures and tables should illuminate the argument rather than merely decorate it.
 
 ## 6. Editorial decisions
+
+Each manuscript receives a permanent sequential identifier (for example, Dubium-0001). Draft identifiers carry a lowercase Greek beta (Dubium-0001β); the suffix is removed upon acceptance. Published articles display the manuscript identifier and dates of submission and acceptance.
 
 Acceptance by Dubium signifies editorial approval of a satirical publication, not validation of its invented claims or a representation that it has undergone independent scientific peer review.
 

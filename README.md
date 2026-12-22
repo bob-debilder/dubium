@@ -68,3 +68,26 @@ Edmonton, Alberta, Canada (fictional institutional address).
 Correspondence aliases are proposed; configure forwarding separately.
 
 The journal name is Dubium, without a trademark symbol. Callie Katt is Editor-in-Chief (callie@dubiumrx.ca). Corporate and product trademarks retain their marks.
+
+## Manuscript identifiers and dates
+
+Assign each manuscript a permanent, sequential identifier of the form
+`Dubium-0001`, starting at 0001 and never reusing a number. Append a lowercase
+Greek beta (β) directly to the identifier for a draft (e.g. `Dubium-0001β`).
+Remove the beta on acceptance; retain the serial number.
+
+Display the manuscript identifier and dates of submission and acceptance on
+the first page of the PDF and in the HTML article's front matter. Use documented
+dates; do not invent historical submission dates when records are missing.
+Use the following register to avoid duplicate identifiers. The first three
+serial numbers are assigned in order of their original appearance in the journal.
+The acceptance date records the editorial approval on 22 December 2026;
+formal submission dates have not been recorded for these inaugural manuscripts.
+
+| Identifier | Manuscript | Submitted | Accepted |
+| --- | --- | --- | --- |
+| Dubium-0001 | The DUBIOUS-01 trial | Not recorded | 22 December 2026 |
+| Dubium-0002 | Rhizomatic and Neural Networks | Not recorded | 22 December 2026 |
+| Dubium-0003 | Skepticillin | Not recorded | 22 December 2026 |
+
+Next available identifier: `Dubium-0004`.
