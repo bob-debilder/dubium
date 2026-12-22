@@ -2,6 +2,20 @@
 title: "Research papers"
 ---
 
-The publication archive will list mock research papers, working papers and scholarly essays as they are approved for release.
+Mock research, working papers and philosophical investigations.
 
-No papers have been published on this site yet.
+## Working papers
+
+### [Rhizomatic and Neural Networks: Toward a Pharmacological Theory of Unrelated Things](rhizomide.qmd)
+
+Robbert de Bilder and Igor von Grindstein · Draft 0.1 · 22 December 2026
+
+A preliminary investigation of epistemic branching, therapeutic uncertainty, and the treatment of deeply rooted convictions.
+
+## Research bulletins
+
+### [The DUBIOUS-01 trial](dubious-01.qmd)
+
+Robbert de Bilder and Igor von Grindstein · Inaugural research bulletin
+
+A double-blind, double-doubtful and entirely imaginary investigation of Skepticillin.

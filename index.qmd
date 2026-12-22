@@ -14,7 +14,7 @@ An independent publishing project for mock research papers and scholarly satire.
 ::: {}
 ## [Research papers](papers.qmd)
 
-Browse the publication archive as papers are released.
+Read the Rhizomide working paper and the inaugural DUBIOUS-01 research bulletin.
 :::
 ::: {}
 ## [About Dubium](about.qmd)

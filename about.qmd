@@ -9,3 +9,12 @@ This site publishes fictional research papers, not actual experimental findings.
 ## Editorial scope
 
 Research papers, mock scholarly journals, theoretical investigations and academic commentary.
+
+
+## Philosophical foundation
+
+> Dubium is not opposed to belief. It is opposed to the intellectual immunization of belief against evidence.
+
+Evidence should take precedence over conviction. Doubt is an instrument of inquiry, not a substitute for a conclusion. A willingness to change one's mind in response to evidence is a virtue, and scepticism itself must remain subject to scepticism.
+
+Agreement is optional. Disagreement supported by evidence is particularly welcome.

@@ -1,0 +1,40 @@
+---
+title: "The DUBIOUS-01 trial"
+subtitle: "Clinical research bulletin"
+---
+
+**Robbert de Bilder / Igor von Grindstein**  
+Department of Therapeutic Epistemology
+
+::: {.satire-notice}
+**Fictional product / parody / not a medication.** No study or intervention took place. All reported outcomes below are invented and do not represent evidence.
+:::
+
+Double-blind, double-doubtful, entirely imaginary study of 100 volunteers with self-diagnosed intellectual certainty.
+
+## Imaginary outcomes after one week
+
+| Imaginary outcome | Invented proportion |
+|:--|--:|
+| Reduced certainty | 83% |
+| Admitted “I could be wrong” | 71% |
+| Reconsidered a cherished belief | 54% |
+| Read the methodology before commenting | 12% |
+
+## Primary endpoint
+
+A statistically impressive decline in confidence, with an uncertain improvement in accuracy.
+
+## Study limitations
+
+No participants existed. No intervention was administered. No data were collected. The results should not be generalized to any population, including the imaginary one.
+
+## Conflict of interest
+
+The investigators are founders of Dubium Pharmaceuticals and may be biased in favour of doubt.
+
+We reserve the right to change our minds without prior notice.
+
+---
+
+Adapted from page 4 of the [original Skepticillin launch kit](https://dubiumrx.ca/publications/Skepticillin_launch_kit.pdf). The archived launch kit preserves the original presentation.
