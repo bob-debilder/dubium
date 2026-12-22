@@ -14,7 +14,7 @@ Occam’s Café Laboratory, 12 Parsimony Lane, Edmonton, Alberta, Canada *(ficti
 
 ## Editorial scope
 
-Research papers, mock scholarly journals, theoretical investigations, and academic commentary.
+Research papers, mock scholarly journals, theoretical investigations, and academic commentary. See the [Instructions to Authors](instructions-to-authors.qmd) for preparation and submission guidance.
 
 
 ## Philosophical foundation

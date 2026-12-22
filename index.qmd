@@ -23,6 +23,8 @@ Read about the project, its editorial scope, and its relationship to DubiumRx™
 :::
 :::
 
+Planning a contribution? Read the [Instructions to Authors](instructions-to-authors.qmd).
+
 ::: {.satire-notice}
 **Satire.** Publications on this website are fictional scholarly works and are not evidence of real-world scientific findings.
 :::

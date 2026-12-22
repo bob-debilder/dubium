@@ -1,0 +1,75 @@
+---
+title: "Instructions to Authors"
+format:
+  html:
+    toc: true
+---
+
+Dubium publishes scholarly satire, mock research, theoretical investigations, and philosophical commentary. Its aim is to advance doubt without diminishing the pleasure of a well-constructed argument.
+
+## 1. Scope and editorial principles
+
+Contributions should use the conventions of scholarly writing with a clear satirical or philosophical purpose. Submissions may explore imaginary products, hypothetical mechanisms, mock experiments, and the limits of inference.
+
+Readers must be able to distinguish fictional material from genuine scholarship. Identify invented data, fictitious studies, and hypothetical pharmaceutical claims explicitly. Do not present them as actual experimental evidence, established medical knowledge, or medical advice.
+
+Criticism of an argument is welcome; gratuitous criticism of identifiable individuals is not.
+
+## 2. Manuscript preparation
+
+Submit the editable Quarto source (`.qmd`) and a rendered PDF. Include supporting code, data, a bibliography, and figure files where applicable, using relative paths. Markdown may be used for preliminary text.
+
+- Target approximately **10 rendered PDF pages**, including references, tables, and figures. Longer manuscripts may be considered exceptionally.
+- Use Canadian English, Oxford commas, and Oxford *-ize* and *-ization* spellings.
+- Use US Letter paper and readable serif type. For review manuscripts, use 12-point Times New Roman, double spacing, left alignment, a first-line indent of 0.5 inch, 1-inch left, top, and bottom margins, and a 2-inch right margin for editorial notes.
+- Titles, subtitles, and headings must wrap only between words. Where a title contains a colon, retain the colon and start the following phrase on a new line.
+- Use ™ with Dubium Pharmaceuticals™, DubiumRx™, and fictional product names, such as Skepticillin™ and Rhizomide™. The journal name **Dubium** is unmarked.
+
+## 3. Recommended structure
+
+Arrange the manuscript to suit the subject. A research-style article will normally contain:
+
+1. Title and, where appropriate, subtitle.
+2. Author names, institutional affiliations, and corresponding author.
+3. Abstract and, where useful, keywords.
+4. Introduction, methods or theoretical framework, results or conceptual analysis, discussion, and conclusions.
+5. Contributions, funding, competing interests, and other declarations as applicable.
+6. References.
+
+Not every manuscript needs every section. Do not invent a methods section merely to make an essay appear empirical.
+
+## 4. Authorship and correspondence
+
+List contributors who have materially contributed to the work, and describe their roles accurately. Disclose the use of artificial intelligence where it contributes to the text, analysis, or preparation of the manuscript.
+
+For each publication, select one corresponding author at random from the listed authors and retain the selected person across revisions. Dubium correspondence addresses follow the convention `firstname@dubiumrx.ca`, using lower-case first names.
+
+The journal’s fictional institutional affiliation, where appropriate, is:
+
+Occam’s Café Laboratory\
+12 Parsimony Lane\
+Edmonton, Alberta, Canada *(fictional institutional address)*
+
+## 5. Evidence, citations, and illustrations
+
+Cite genuine literature accurately. Give sufficient bibliographic information to identify and retrieve sources. Verify quotations and citations; invented literature must be clearly identified as fictional and separated from genuine references.
+
+Where appropriate, distinguish an observation from an inference, a hypothesis from a finding, and a simulation from an actual experiment. Label simulated or invented results clearly, including in tables and figures.
+
+Use restrained, legible, preferably grayscale illustrations. Identify quantities, units, and assumptions; use proportions rather than percentages where practical. Figures and tables should illuminate the argument rather than merely decorate it.
+
+## 6. Editorial decisions
+
+Acceptance by Dubium signifies editorial approval of a satirical publication, not validation of its invented claims or a representation that it has undergone independent scientific peer review.
+
+Accepted papers are published in HTML and, where available, PDF. Revisions should preserve the publication’s authorship and correspondence information unless a documented correction is necessary. The Editor-in-Chief reserves the right to reconsider a conclusion in light of better evidence.
+
+## 7. Submissions and enquiries
+
+Email manuscripts and accompanying materials to [submissions@dubium.ca](mailto:submissions@dubium.ca). Address the submission to Callie Katt, Editor-in-Chief, and include the manuscript title in the subject line.
+
+For editorial enquiries, contact [callie@dubiumrx.ca](mailto:callie@dubiumrx.ca).
+
+---
+
+*Agreement is optional. Well-supported disagreement is welcome.*

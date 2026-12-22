@@ -13,6 +13,8 @@ website:
         href: index.qmd
       - text: "Papers"
         href: papers.qmd
+      - text: "For authors"
+        href: instructions-to-authors.qmd
       - text: "About"
         href: about.qmd
     right:
