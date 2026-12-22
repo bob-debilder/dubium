@@ -42,8 +42,6 @@ Not every manuscript needs every section. Do not invent a methods section merely
 
 List contributors who have materially contributed to the work, and describe their roles accurately. Disclose the use of artificial intelligence where it contributes to the text, analysis, or preparation of the manuscript.
 
-For each publication, select one corresponding author at random from the listed authors and retain the selected person across revisions. Dubium correspondence addresses follow the convention `firstname@dubiumrx.ca`, using lower-case first names.
-
 The journal’s fictional institutional affiliation, where appropriate, is:
 
 Occam’s Café Laboratory\
