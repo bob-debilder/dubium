@@ -1,17 +1,30 @@
 ---
-pagetitle: "Rhizomatic and Neural Networks — Draft 0.1"
-toc: true
+title: "Rhizomatic and Neural Networks: Toward a Pharmacological Theory of Unrelated Things"
+subtitle: "A preliminary investigation of epistemic branching, therapeutic uncertainty, and the treatment of deeply rooted convictions"
+author: "Robbert de Bilder and Igor von Grindstein"
+format-links: false
+format:
+  html:
+    toc: true
+  typst:
+    toc: false
+    papersize: us-letter
+    margin:
+      top: 1in
+      bottom: 1in
+      left: 1in
+      right: 2in
+    fontsize: 12pt
+    mainfont: Libertinus Serif
 ---
 
 ::: {.satire-notice}
 **Working paper — Draft 0.1.** Provisional manuscript. Fictional pharmacology and clinical claims are satire, not medical advice or research evidence.
 :::
 
-# Rhizomatic and Neural Networks: Toward a Pharmacological Theory of Unrelated Things
-
-## A preliminary investigation of epistemic branching, therapeutic uncertainty, and the treatment of deeply rooted convictions
-
-**Robbert de Bilder and Igor von Grindstein**
+::: {.content-visible when-format="html"}
+[Download PDF](rhizomide.pdf)
+:::
 
 Occam's Café Laboratory, Division of Experimental Epistemopharmacology
 
@@ -37,7 +50,7 @@ Most intellectual problems are thought to have a root. The investigator is conse
 
 The difficulty began when the authors attempted to organize their conversations into six projects. Since these conversations had rarely respected the boundaries of a single project, the proposed organizational structure was judged to have certain limitations. A conversation about coffee had, for example, generated inquiries into medieval scholasticism, the thermodynamics of vacuum coffee makers, experimental design, and the archival interpretation of Alberta's historical wildfire records. This was followed by a rather brief discussion of how conversations should be organized, which immediately became a considerably longer discussion of the topology of biological networks.
 
-The second author suggested that the conversations were rhizomatic rather than hierarchical. The first author, a retired forester, considered the term unfamiliar in this application and agreeable in its implications. He then asked why the conversations should not instead be described as neural.
+The second author suggested that the conversations were rhizomatic rather than hierarchical. The first author, a forester, considered the term unfamiliar in this application and agreeable in its implications. He then asked why the conversations should not instead be described as neural.
 
 The metaphor of the rhizome has an established philosophical lineage. Deleuze and Guattari (1987) used it to challenge forms of thought that privilege a central origin, a single hierarchy or a predetermined sequence of divisions. A rhizomatic conception of knowledge permits connections across heterogeneous domains. The name of a branch of inquiry need not establish the limits of its legitimate associations.
 
