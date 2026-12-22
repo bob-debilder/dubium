@@ -4,7 +4,7 @@ project:
   render:
     - "*.qmd"
 website:
-  title: "Dubium™"
+  title: "Dubium"
   site-url: "https://dubium.ca"
   navbar:
     background: light

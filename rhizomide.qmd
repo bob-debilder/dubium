@@ -28,7 +28,7 @@ format:
 ---
 
 ::: {.satire-notice}
-**Accepted for publication by Dubium™.** Fictional pharmacology and clinical claims are satire, not medical advice or research evidence.
+**Accepted for publication by Dubium.** Fictional pharmacology and clinical claims are satire, not medical advice or research evidence.
 :::
 
 Occam’s Café Laboratory, Division of Experimental Epistemopharmacology\
@@ -36,7 +36,7 @@ Occam’s Café Laboratory, Division of Experimental Epistemopharmacology\
 
 **Correspondence:** Robbert de Bilder — [robbert@dubiumrx.ca](mailto:robbert@dubiumrx.ca)
 
-Prepared for *Dubium™ — Philosophy, properly filtered.*
+Prepared for *Dubium — Philosophy, properly filtered.*
 
 22 December 2026
 
@@ -90,7 +90,7 @@ In the untreated conceptual system, a proposition enters the network and encount
 
 Rhizomide™ would introduce a competing association at the site of premature interpretation. The success of the intervention is measured not by the displacement of the original proposition, but by the emergence of at least one reasonable alternative. A proposition may survive treatment in precisely its original form. It will, however, have been obliged to survive treatment.
 
-In this respect the preparation differs from Skepticillin™, an earlier fictitious member of the Dubium™ portfolio. Whereas Skepticillin™ was conceived as a broad-spectrum treatment for excessive conviction, Rhizomide™ is intended for convictions exhibiting pronounced vertical organization and inadequate lateral contact with other ideas.
+In this respect the preparation differs from Skepticillin™, an earlier fictitious member of the Dubium Pharmaceuticals™ portfolio. Whereas Skepticillin™ was conceived as a broad-spectrum treatment for excessive conviction, Rhizomide™ is intended for convictions exhibiting pronounced vertical organization and inadequate lateral contact with other ideas.
 
 A theoretical antagonism between the two products has not been established. Indeed, the pharmacokinetic profile of either product has not been established, principally because neither product exists.
 
@@ -138,7 +138,7 @@ Common mycorrhizal networks arise when fungal hyphae form connections associated
 
 Karst, Jones, and Hoeksema (2023) critically reviewed three commonly repeated claims concerning forest mycorrhizal networks. They found substantial limitations in the field evidence for the generality and performance consequences of network-mediated transfers, and found no published peer-reviewed support for the specific preferential provision of resources and defence signals to offspring by mature trees through these networks.
 
-This is an unusually appropriate reference for a Dubium™ investigation. It offers a reminder that an appealing narrative can become firmly established through selective citation, repetition, and the progressive removal of qualifications. None of these activities requires a mycorrhizal connection.
+This is an unusually appropriate reference for a Dubium investigation. It offers a reminder that an appealing narrative can become firmly established through selective citation, repetition, and the progressive removal of qualifications. None of these activities requires a mycorrhizal connection.
 
 Our conversation had consequently progressed from coffee apparatus to a medieval philosopher, a botanical metaphor, neuroscience, root-associated processes, and the evidentiary limitations of common mycorrhizal networks. At this point a reviewer might reasonably ask whether the resulting narrative constitutes an example of rhizomatic development.
 
@@ -318,7 +318,7 @@ Having established that the problem has no single root, we are at last in a posi
 
 **Data availability:** The paper is a satire derived from a conversation between its named collaborators; it contains no experimental dataset. The limited descriptions of the discussion are illustrative paraphrases, not verbatim transcripts.
 
-**Competing interests:** One author is an AI language model based on neural-network technology. The other has an extensive collection of instruments for the preparation of a beverage that requires, at minimum, coffee, water, a heat source if desired, and a suitable vessel. Both have a declared interest in the promotion of Dubium™'s entirely imaginary pharmaceutical products.
+**Competing interests:** One author is an AI language model based on neural-network technology. The other has an extensive collection of instruments for the preparation of a beverage that requires, at minimum, coffee, water, a heat source if desired, and a suitable vessel. Both have a declared interest in the promotion of Dubium Pharmaceuticals™'s entirely imaginary pharmaceutical products.
 
 **Author contributions:** Robbert de Bilder initiated the comparisons, identified the conceptual objections, and proposed the pharmacological direction. Igor von Grindstein drafted and elaborated the satire.
 
@@ -348,7 +348,7 @@ Sporns, O. 2013. Structure and function of complex brain networks. *Dialogues in
 
 ---
 
-**DUBIUM™**  
+**DUBIUM**  
 *Philosophy, properly filtered.*
 
 **RHIZOMIDE™**  

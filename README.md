@@ -66,3 +66,5 @@ contributors to each satirical paper in its author list.
 The institutional affiliation is Occam’s Café Laboratory, 12 Parsimony Lane,
 Edmonton, Alberta, Canada (fictional institutional address).
 Correspondence aliases are proposed; configure forwarding separately.
+
+The journal name is Dubium, without a trademark symbol. Callie Katt is Editor-in-Chief (callie@dubiumrx.ca). Corporate and product trademarks retain their marks.

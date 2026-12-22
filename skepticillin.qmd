@@ -29,7 +29,7 @@ format:
 ---
 
 ::: {.satire-notice}
-**Accepted for publication by Dubium™.** Fictional pharmacology and clinical claims are satire, not medical advice or research evidence.
+**Accepted for publication by Dubium.** Fictional pharmacology and clinical claims are satire, not medical advice or research evidence.
 :::
 
 Occam’s Café Laboratory, Department of Therapeutic Epistemology, Dubium Pharmaceuticals™\
@@ -37,7 +37,7 @@ Occam’s Café Laboratory, Department of Therapeutic Epistemology, Dubium Pharm
 
 **Correspondence:** Robbert de Bilder — [robbert@dubiumrx.ca](mailto:robbert@dubiumrx.ca)
 
-Prepared for *Dubium™ — Philosophy, properly filtered.*
+Prepared for *Dubium — Philosophy, properly filtered.*
 
 22 December 2026
 
@@ -99,7 +99,7 @@ Premature epistemic closure, as used in this paper, is a fictional diagnostic ca
 
 The fact that inquiry has terminated is not itself evidence of pathology. The investigators have, during the preparation of this paper, terminated inquiry into several subjects in order to eat. We believe the decision was justified, but we have not submitted the matter to statistical analysis.
 
-The term *epistemic closure* also has technical meanings in philosophy that concern what follows from knowledge and relations of entailment. The Dubium™ usage should not be confused with these. A request from the relevant working group to discontinue the medication until the terminology had been settled was rejected on the grounds that its consequences for both activities would be indefinite.
+The term *epistemic closure* also has technical meanings in philosophy that concern what follows from knowledge and relations of entailment. The Dubium usage should not be confused with these. A request from the relevant working group to discontinue the medication until the terminology had been settled was rejected on the grounds that its consequences for both activities would be indefinite.
 
 ## 3. The hypothetical pharmacopoeia
 
@@ -159,7 +159,7 @@ Popper's discussion of falsifiability is relevant here. An empirical explanation
 
 ### 4.3. Relationship to Rhizomide™
 
-Skepticillin™ is the broad-spectrum member of the Dubium™ portfolio. Rhizomide™, described in a companion paper, was conceived for convictions characterized by inadequate lateral contact with other ideas. It emphasizes the introduction of alternative connections into an overly restricted conceptual system.
+Skepticillin™ is the broad-spectrum member of the Dubium Pharmaceuticals™ portfolio. Rhizomide™, described in a companion paper, was conceived for convictions characterized by inadequate lateral contact with other ideas. It emphasizes the introduction of alternative connections into an overly restricted conceptual system.
 
 The distinction between the two fictional preparations is primarily rhetorical. A person who has reconsidered a belief after encountering a new analogy could be said to have responded to either intervention. The company has not established an operational boundary permitting unambiguous assignment of conceptual events to one preparation.
 
@@ -218,7 +218,7 @@ The experimental design described in the launch bulletin nevertheless merits con
 
 In addition, the supposed control condition may contain an intervention of its own. A person asked to express a belief and assign a probability to it may notice that the belief is less precisely formulated than had previously been thought. The act of measurement may have occasioned some of the behaviour the investigators are seeking to induce.
 
-We might, instead, envisage an actual experiment comparing different clearly specified intellectual tasks, controlling for time, attention, information supplied, and the circumstances of the assessment. The outcomes would concern observable performance on defined tasks, not the operation of the fictitious receptor or the efficacy of a fictitious pharmaceutical. Any such experiment would require its own protocol and appropriate ethical review. It has not been undertaken by Dubium™.
+We might, instead, envisage an actual experiment comparing different clearly specified intellectual tasks, controlling for time, attention, information supplied, and the circumstances of the assessment. The outcomes would concern observable performance on defined tasks, not the operation of the fictitious receptor or the efficacy of a fictitious pharmaceutical. Any such experiment would require its own protocol and appropriate ethical review. It has not been undertaken by Dubium.
 
 ### 6.2. Archived imaginary outcomes
 
@@ -283,7 +283,7 @@ The intended intellectual lesson is not that fire alarms are beyond question. It
 
 Habitual disbelief enjoys no special relation to the truth. A position can be insulated from evidence by refusing to accept any proposition just as effectively as by refusing to abandon one. Generalized rejection is in this respect a particularly economical form of intellectual rigidity, since the subject need not accumulate a large stock of propositions before becoming dogmatic about them.
 
-This concern is reflected in the corporate statement that Dubium™ is not opposed to belief. We are opposed to insulating belief against evidence. A person exhibiting no willingness to accept a well-supported conclusion is not obviously an improvement on a person who exhibits no willingness to abandon an unsupported one.
+This concern is reflected in the corporate statement that Dubium Pharmaceuticals™ is not opposed to belief. We are opposed to insulating belief against evidence. A person exhibiting no willingness to accept a well-supported conclusion is not obviously an improvement on a person who exhibits no willingness to abandon an unsupported one.
 
 In the course of developing the package insert, the authors considered a warning against excessive scepticism. It was subsequently suggested that the warning was itself a proposition about which the manufacturer might be insufficiently sceptical. We decided to retain the warning provisionally.
 
@@ -343,7 +343,7 @@ No prescription is required to decline.
 
 **Data availability:** There are no experimental data. The four imaginary proportions in Section 6.2 are from the original satirical Skepticillin™ launch kit. The numerical examples in Section 5.2 are constructed demonstrations of arithmetic.
 
-**Competing interests:** The authors created the fictitious Dubium™ pharmaceutical enterprise and therefore have an interest in the intellectual appeal of its products. One of the authors is a language model; statements by that author should not be regarded as independent evidence of their truth.
+**Competing interests:** The authors created the fictitious Dubium Pharmaceuticals™ enterprise and therefore have an interest in the intellectual appeal of its products. One of the authors is a language model; statements by that author should not be regarded as independent evidence of their truth.
 
 **Author contributions:** Robbert de Bilder directed the philosophical and pharmaceutical conceit, the product identity, and the development of the editorial project. Igor von Grindstein elaborated the present manuscript.
 
@@ -371,7 +371,7 @@ Dubium Pharmaceuticals™. 2026. *Skepticillin™: Original launch kit*. Fiction
 
 Dubium Pharmaceuticals™. 2026. *Skepticillin™: Issue 002*. Fictional advertisement, packaging concepts, and patient information leaflet. https://dubiumrx.ca/publications/Skepticillin_issue_002.pdf
 
-de Bilder, R., and von Grindstein, I. 2026. *Rhizomatic and Neural Networks: Toward a Pharmacological Theory of Unrelated Things*. Dubium™ research paper. https://dubium.ca/rhizomide.html
+de Bilder, R., and von Grindstein, I. 2026. *Rhizomatic and Neural Networks: Toward a Pharmacological Theory of Unrelated Things*. Dubium research paper. https://dubium.ca/rhizomide.html
 
 ---
 
