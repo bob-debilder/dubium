@@ -7,7 +7,7 @@ subtitle: "Clinical research bulletin"
 Occam’s Café Laboratory, Department of Therapeutic Epistemology\
 12 Parsimony Lane, Edmonton, Alberta, Canada *(fictional institutional address)*
 
-**Correspondence:** Robbert de Bilder — [robbert@dubium.ca](mailto:robbert@dubium.ca)
+**Correspondence:** Robbert de Bilder — [robbert@dubiumrx.ca](mailto:robbert@dubiumrx.ca)
 
 ::: {.satire-notice}
 **Accepted for publication by Dubium™. Fictional product / parody / not a medication.** No study or intervention took place. All reported outcomes below are invented and do not represent evidence.

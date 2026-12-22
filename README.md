@@ -57,7 +57,7 @@ actual author list with R:
 corresponding_author <- sample(authors, size = 1)
 ```
 
-Record the selected name and its agreed firstname@dubium.ca address in the
+Record the selected name and its agreed firstname@dubiumrx.ca address in the
 paper's source. Do not repeat the draw when revising or rendering that paper.
 The author roster is Robbert de Bilder, Igor von Grindstein, Gerald Peck,
 Ella Longley, Desmond Doubleday, and Callie Katt. Include only actual
