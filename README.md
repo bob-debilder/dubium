@@ -100,3 +100,23 @@ HTML and PDF basename, e.g. `Dubium-0002.qmd`,
 `https://dubium.ca/Dubium-0002.pdf`. Earlier descriptive HTML URLs redirect
 to serial-number URLs, and earlier PDF names point to identical copies of
 the generated serial-number PDFs.
+
+## Internet Archive preservation
+
+After successful GitHub Pages deployment, the archive job reads the accepted
+manuscripts in `manuscript-register.csv` and retrieves the public serial-number
+HTML and PDF. Add a register row when a new paper is accepted. Drafts and
+entries without an acceptance date are excluded. The archive item uses the
+manuscript ID and records title, authors, acceptance date, and canonical source.
+Existing archive files are not overwritten. A changed file requires an explicit
+revision decision. The Wayback Machine receives the two public URLs.
+
+Obtain Internet Archive S3-like keys from https://archive.org/account/s3.php
+and set the repository secrets `IA_ACCESS_KEY` and `IA_SECRET_KEY`. Never put
+credentials in a file or a commit. With either key absent, the archive job
+reports a skip. Deposit and capture links are recorded in the GitHub Actions
+run summary, not committed automatically. A failed archive job does not undo
+the successful website deployment. Rerun the workflow to retry.
+
+The deposited HTML is the published HTML; external styling and scripts may
+require the associated website or the Wayback capture.

@@ -3,6 +3,28 @@ title: "The DUBIOUS-01 trial"
 subtitle: "Clinical research bulletin"
 aliases:
   - dubious-01.html
+format-links:
+  - html
+  - text: PDF
+    href: Dubium-0001.pdf
+    icon: file-pdf
+    attr:
+      download: "Dubium-0001.pdf"
+      title: "Download PDF"
+format:
+  html: default
+  typst:
+    template-partials:
+      - typst-template.typ
+    toc: false
+    papersize: us-letter
+    margin:
+      top: 1in
+      bottom: 1in
+      left: 1in
+      right: 2in
+    fontsize: 12pt
+    mainfont: Libertinus Serif
 ---
 
 **Robbert de Bilder / Igor von Grindstein**  
