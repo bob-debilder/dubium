@@ -91,3 +91,12 @@ assigned as 22 December 2026 by editorial decision.
 | Dubium-0003 | Skepticillin | 22 December 2026 | 22 December 2026 |
 
 Next available identifier: `Dubium-0004`.
+
+## Permanent document URLs
+
+Use the exact manuscript identifier as the Quarto source filename and as the
+HTML and PDF basename, e.g. `Dubium-0002.qmd`,
+`https://dubium.ca/Dubium-0002.html`, and
+`https://dubium.ca/Dubium-0002.pdf`. Earlier descriptive HTML URLs redirect
+to serial-number URLs, and earlier PDF names point to identical copies of
+the generated serial-number PDFs.

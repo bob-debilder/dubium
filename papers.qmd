@@ -6,13 +6,13 @@ Mock research and philosophical investigations.
 
 ## Research papers
 
-### [Rhizomatic and Neural Networks: Toward a Pharmacological Theory of Unrelated Things](rhizomide.qmd)
+### [Rhizomatic and Neural Networks: Toward a Pharmacological Theory of Unrelated Things](Dubium-0002.qmd)
 
 Robbert de Bilder and Igor von Grindstein · Dubium-0002 · 22 December 2026
 
 A preliminary investigation of epistemic branching, therapeutic uncertainty, and the treatment of deeply rooted convictions.
 
-### [Skepticillin™: A Broad-Spectrum Epistemopharmaceutical for the Relief of Premature Epistemic Closure](skepticillin.qmd)
+### [Skepticillin™: A Broad-Spectrum Epistemopharmaceutical for the Relief of Premature Epistemic Closure](Dubium-0003.qmd)
 
 Robbert de Bilder and Igor von Grindstein · Dubium-0003 · 22 December 2026
 
@@ -20,7 +20,7 @@ A preliminary investigation of conviction, the pharmacodynamics of methodologica
 
 ## Research bulletins
 
-### [The DUBIOUS-01 trial](dubious-01.qmd)
+### [The DUBIOUS-01 trial](Dubium-0001.qmd)
 
 Robbert de Bilder and Igor von Grindstein · Dubium-0001 · 22 December 2026
 

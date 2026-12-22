@@ -1,6 +1,8 @@
 ---
 title: "The DUBIOUS-01 trial"
 subtitle: "Clinical research bulletin"
+aliases:
+  - dubious-01.html
 ---
 
 **Robbert de Bilder / Igor von Grindstein**  

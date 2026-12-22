@@ -14,7 +14,7 @@ An independent publishing project for mock research papers and scholarly satire.
 ::: {}
 ## [Research papers](papers.qmd)
 
-Read the [Rhizomide™](rhizomide.qmd) and [Skepticillin™](skepticillin.qmd) research papers, and the inaugural [DUBIOUS-01 research bulletin](dubious-01.qmd).
+Read the [Rhizomide™](Dubium-0002.qmd) and [Skepticillin™](Dubium-0003.qmd) research papers, and the inaugural [DUBIOUS-01 research bulletin](Dubium-0001.qmd).
 :::
 ::: {}
 ## [About Dubium](about.qmd)

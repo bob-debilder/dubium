@@ -5,10 +5,10 @@ author: "Robbert de Bilder and Igor von Grindstein"
 format-links:
   - html
   - text: PDF
-    href: rhizomide.pdf
+    href: Dubium-0002.pdf
     icon: file-pdf
     attr:
-      download: "rhizomide.pdf"
+      download: "Dubium-0002.pdf"
       title: "Download PDF"
 format:
   html:
@@ -25,6 +25,8 @@ format:
       right: 2in
     fontsize: 12pt
     mainfont: Libertinus Serif
+aliases:
+  - rhizomide.html
 ---
 
 ::: {.satire-notice}

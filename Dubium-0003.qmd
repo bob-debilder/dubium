@@ -5,10 +5,10 @@ author: "Robbert de Bilder and Igor von Grindstein"
 format-links:
   - html
   - text: PDF
-    href: skepticillin.pdf
+    href: Dubium-0003.pdf
     icon: file-pdf
     attr:
-      download: "skepticillin.pdf"
+      download: "Dubium-0003.pdf"
       title: "Download PDF"
 format:
   html:
@@ -26,6 +26,8 @@ format:
     fontsize: 12pt
     linestretch: 0.98
     mainfont: Libertinus Serif
+aliases:
+  - skepticillin.html
 ---
 
 ::: {.satire-notice}
@@ -373,7 +375,7 @@ Dubium Pharmaceuticals™. 2026. *Skepticillin™: Original launch kit*. Fiction
 
 Dubium Pharmaceuticals™. 2026. *Skepticillin™: Issue 002*. Fictional advertisement, packaging concepts, and patient information leaflet. https://dubiumrx.ca/publications/Skepticillin_issue_002.pdf
 
-de Bilder, R., and von Grindstein, I. 2026. *Rhizomatic and Neural Networks: Toward a Pharmacological Theory of Unrelated Things*. Dubium research paper. https://dubium.ca/rhizomide.html
+de Bilder, R., and von Grindstein, I. 2026. *Rhizomatic and Neural Networks: Toward a Pharmacological Theory of Unrelated Things*. Dubium research paper. https://dubium.ca/Dubium-0002.html
 
 ---
 
