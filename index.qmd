@@ -19,7 +19,7 @@ Read the [Rhizomide™](rhizomide.qmd) and [Skepticillin™](skepticillin.qmd) r
 ::: {}
 ## [About Dubium](about.qmd)
 
-Read about the project, its editorial scope, and its relationship to Dubium Rx™.
+Read about the project, its editorial scope, and its relationship to DubiumRx™.
 :::
 :::
 

@@ -16,7 +16,7 @@ website:
       - text: "About"
         href: about.qmd
     right:
-      - text: "Dubium Rx™"
+      - text: "DubiumRx™"
         href: "https://dubiumrx.ca"
   page-footer:
     left: "Satirical research • No findings are presented as genuine scientific evidence."
