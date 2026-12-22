@@ -21,7 +21,7 @@ Submit the editable Quarto source (`.qmd`) and a rendered PDF. Include supportin
 
 - Target approximately **10 rendered PDF pages**, including references, tables, and figures. Longer manuscripts may be considered exceptionally.
 - Use Canadian English, Oxford commas, and Oxford *-ize* and *-ization* spellings.
-- Use US Letter paper and readable serif type. For review manuscripts, use 12-point Times New Roman, double spacing, left alignment, a first-line indent of 0.5 inch, 1-inch left, top, and bottom margins, and a 2-inch right margin for editorial notes.
+- Use US Letter or A4 paper and readable serif type. For review manuscripts, use 12-point Times New Roman, double spacing, left alignment, a first-line indent of 0.5 inch, 1-inch left, top, and bottom margins, and a 2-inch right margin for editorial notes.
 - Titles, subtitles, and headings must wrap only between words. Where a title contains a colon, retain the colon and start the following phrase on a new line.
 - Use ™ with Dubium Pharmaceuticals™, DubiumRx™, and fictional product names, such as Skepticillin™ and Rhizomide™. The journal name **Dubium** is unmarked.
 
