@@ -1,0 +1,30 @@
+:root {
+  --ink: #222d36;
+  --muted: #556575;
+  --rule: #dce2e7;
+  --paper: #fcfcfb;
+  --accent: #254d73;
+}
+body { background: var(--paper); color: var(--ink); }
+.navbar { border-bottom: 1px solid var(--rule); }
+.navbar-brand { font-weight: 700; letter-spacing: .035em; }
+main.content { max-width: 860px; }
+#title-block-header { margin-bottom: 1.8rem; }
+h1,h2,h3 { letter-spacing: -.025em; line-height: 1.16; }
+h2 { font-size: 1.6rem; margin-top: 2.6rem; }
+a { text-underline-offset: .18em; }
+.masthead { padding: 2.5rem 0 2.4rem; border-top: 3px solid var(--accent); border-bottom: 1px solid var(--rule); margin-bottom: 2rem; }
+.masthead h1 { font-size: clamp(2.65rem, 7vw, 5.4rem); margin: 0 0 .65rem; line-height: 1; }
+.masthead p { max-width: 43rem; font-size: 1.25rem; color: var(--muted); margin-bottom: 0; }
+.link-panel { display: grid; grid-template-columns: repeat(auto-fit,minmax(245px,1fr)); gap: 1.1rem; margin: 1.5rem 0; }
+.link-panel > div { border-top: 2px solid var(--accent); padding: 1rem 0 .5rem; }
+.link-panel h2 { margin: 0 0 .6rem; font-size: 1.4rem; }
+.link-panel p { color: var(--muted); }
+.satire-notice { font-size: .9rem; line-height: 1.5; margin-top: 3rem; padding: .85rem 1rem; border-left: 3px solid var(--accent); background: #eef2f5; color: #334454; }
+.nav-footer { border-top: 1px solid var(--rule); }
+@media (max-width: 600px) { .masthead {padding: 1.8rem 0;} }
+
+body { font-family: Georgia, "Times New Roman", serif; font-size: 1.12rem; }
+.navbar, .nav-footer { font-family: system-ui, sans-serif; font-size: .9rem; }
+h1,h2,h3 { font-family: Georgia, "Times New Roman", serif; font-weight: 600; }
+:root { --paper: #fffefa; --accent: #353d45; }

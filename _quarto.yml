@@ -1,0 +1,33 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+website:
+  title: "Dubium"
+  site-url: "https://dubium.ca"
+  navbar:
+    background: light
+    left:
+      - text: Home
+        href: index.qmd
+      - text: "Papers"
+        href: papers.qmd
+      - text: "About"
+        href: about.qmd
+    right:
+      - text: "Dubium Rx"
+        href: "https://dubiumrx.ca"
+  page-footer:
+    left: "Satirical research • No findings are presented as genuine scientific evidence."
+    right: "dubium.ca"
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    link-external-newwindow: false
+    grid:
+      body-width: 900px
+execute:
+  freeze: auto

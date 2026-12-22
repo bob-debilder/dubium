@@ -1,0 +1,11 @@
+---
+title: "About Dubium"
+---
+
+Dubium is a satirical publishing project concerned with doubt, certainty, and the curious things that happen when scholarly conventions are taken a little too seriously.
+
+This site publishes fictional research papers, not actual experimental findings. Its companion site, [Dubium Rx](https://dubiumrx.ca), is reserved for fictional corporate communications and pharmaceutical monographs.
+
+## Editorial scope
+
+Research papers, mock scholarly journals, theoretical investigations and academic commentary.

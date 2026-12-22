@@ -1,0 +1,10 @@
+_site/
+.quarto/
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+*_files/
+
+/.quarto/
+**/*.quarto_ipynb
