@@ -56,6 +56,28 @@ Where appropriate, distinguish an observation from an inference, a hypothesis fr
 
 Use restrained, legible, preferably grayscale illustrations. Identify quantities, units, and assumptions; use proportions rather than percentages where practical. Figures and tables should illuminate the argument rather than merely decorate it.
 
+### Citing an article in Dubium
+
+Use the permanent manuscript identifier and canonical article URL rather than inventing a volume, issue, page range, or DOI. The following examples use the registered article title of [Dubium-0002](Dubium-0002.qmd), published on 22 December 2026. They adapt three recognized styles to the journal's serial-number system.
+
+**Canadian Journal of Forest Research (CJFR)**
+
+de Bilder, R., and von Grindstein, I. 2026. Rhizomatic and neural networks: toward a pharmacological theory of unrelated things. Dubium: Dubium-0002. Available from [https://dubium.ca/Dubium-0002.html](https://dubium.ca/Dubium-0002.html).
+
+*In-text citation:* (de Bilder and von Grindstein 2026).
+
+**Modern Language Association (MLA, 9th edition)**
+
+de Bilder, Robbert, and Igor von Grindstein. “Rhizomatic and Neural Networks: Toward a Pharmacological Theory of Unrelated Things.” *Dubium*, article Dubium-0002, 22 Dec. 2026, [dubium.ca/Dubium-0002.html](https://dubium.ca/Dubium-0002.html).
+
+*In-text citation (unpaginated HTML):* (de Bilder and von Grindstein).
+
+**American Psychological Association (APA, 7th edition)**
+
+de Bilder, R., & von Grindstein, I. (2026). Rhizomatic and neural networks: Toward a pharmacological theory of unrelated things. *Dubium*, Article Dubium-0002. [https://dubium.ca/Dubium-0002.html](https://dubium.ca/Dubium-0002.html)
+
+*In-text citation:* (de Bilder & von Grindstein, 2026).
+
 ## 6. Editorial decisions
 
 Each manuscript receives a permanent sequential identifier (for example, Dubium-0001). Draft identifiers carry a lowercase Greek beta (Dubium-0001β); the suffix is removed upon acceptance. Published articles display the manuscript identifier and dates of submission and acceptance.
