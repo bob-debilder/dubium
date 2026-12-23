@@ -1,26 +1,21 @@
 ---
 title: "Instrument-Specific Chromatic Induction of Dietary Preference in an Elderly Scandinavian Male"
-author: "Einar T. Eggesen, MD, PhD (fictional)"
+author: "Harald Ø. Eggesen, MD, PhD (fictional)"
 bibliography: Dubium-0005-references.bib
 link-citations: true
 lang: en-CA
-format:
-  html: default
+format: html
 execute:
   enabled: false
-resources:
-  - Dubium-0005β.pdf
-  - Dubium-0005β.zip
 ---
 
+[PDF](Dubium-0005β.pdf) · [Source files and R code](Dubium-0005β.zip)
 
 Department of Clinical Neuroacoustics, Institute for Circumpolar Nutritional Neuroscience, Tromsø, Norway (fictional).
 
-**Dubium-0005β | Public beta | 22 December 2026**
+**Dubium-0005β | Public beta | Revised 23 December 2026**
 
-[PDF version](Dubium-0005β.pdf) · [Reproducible source package](Dubium-0005β.zip)
-
-**Editorial declaration.** Einar T. Eggesen (ETE), Lars and the other individuals described herein are fictional creations of Robbert de Bilder and Igor von Grindstein. The institutions, experimental observations and clinical findings are likewise fictional. The scientific literature cited herein is genuine. Responsibility for its extrapolation into pharmacochromatics rests entirely with the fictional author. This is scientific satire, not clinical or nutritional guidance.
+**Editorial declaration.** Harald Ø. Eggesen (HØE), Lars and the other individuals described herein are fictional creations of Robbert de Bilder and Igor von Grindstein. The institutions, experimental observations and clinical findings are likewise fictional. The scientific literature cited herein is genuine. Responsibility for its extrapolation into pharmacochromatics rests entirely with the fictional author. This is scientific satire, not clinical or nutritional guidance.
 
 ## Abstract
 
@@ -137,10 +132,14 @@ Blindfolding did not eliminate the tactile distinction between a double bass and
 Six doses (0, 1, 2, 4, 8 and 16 notes) were repeated four times. The 24 sessions involved one participant. Following conventional pharmacodynamic approaches [@holford1981; @holford2017], the response was described by
 
 $$
-Y_i=\frac{R_{\max}n_{\mathrm{E}^{\flat},i}}{D_{50}+n_{\mathrm{E}^{\flat},i}}+\varepsilon_i,
+Y_i=\frac{R_{\max}n_{\mathrm{E}^{\flat},i}}{Q_{50}+n_{\mathrm{E}^{\flat},i}}+\varepsilon_i,
 $$ {#eq-response}
 
-where $R_{\max}$ is the asymptotic response in EEU, $D_{50}$ is the dose producing half that response, and $n_{\mathrm{E}^{\flat},i}$ is the number of $\mathrm{E}^{\flat}\mathrm{s}$ administered in session $i$. A fractional estimate of $D_{50}$ represents interpolation rather than a recommendation to play a fractional note. Exploratory analysis follows @tukey1977. No population-level inference is justified.
+where $R_{\max}$ is the asymptotic response in EEU, $Q_{50}$ is the dose producing half that response, and $n_{\mathrm{E}^{\flat},i}$ is the number of $\mathrm{E}^{\flat}\mathrm{s}$ administered in session $i$. A fractional estimate of $Q_{50}$ represents interpolation rather than a recommendation to play a fractional note. Exploratory analysis follows @tukey1977. No population-level inference is justified.
+
+The relationship between the constructed session-level observations and the fitted dose-response model is illustrated in @fig-dose-response.
+
+![Constructed ovophagic responses to acoustic stimulation. Open circles represent individual sessions, horizontally displaced for clarity; filled diamonds represent dose means. The solid curve represents the fitted nonlinear model. Broken lines indicate the estimated asymptote and half-maximal dose.](Dubium-0005-dose-response.png){#fig-dose-response fig-alt="Grayscale scatterplot of egg consumption versus administered E-flat notes, showing a saturating fitted curve, an estimated asymptote of 3.80 EEU, and an estimated half-maximal dose of 5.87 notes." width="100%"}
 
 ## Results
 
@@ -170,6 +169,8 @@ The participant was aware of the physical equivalence of the stimuli. No discern
 | 16 | 2.5 | 2.5 | 3.0 | 3.0 | 2.75 |
 
 : Constructed observations of egg consumption. {#tbl-dose}
+
+Fitting the model to the 24 constructed observations yielded an estimated asymptotic response of 3.80 EEU and an estimated half-maximal dose of 5.87 notes (@fig-dose-response).
 
 Doubling the dose from eight to sixteen notes increased mean consumption by only 0.5 EEU. The possibility that the participant simply became full cannot be excluded. The lowest nonzero dose produced a response in three of four constructed sessions. Minimum effective frequency could not be estimated. The participant did not report progressive loss of responsiveness across sessions, although willingness to consume eggs declined within high-dose sessions.
 
@@ -212,7 +213,7 @@ Consumption of an egg during observation would modify the response being measure
 Consumption can reduce the perceived pleasantness of a particular food relative to foods not consumed [@rolls1981]. The apparent asymptote may reflect a limitation of the nutritional response system rather than of the acoustic stimulus. We distinguish maximum ovophagic response $R_{\max}$ from maximum gastrointestinal accommodation $G_{\max}$. A conceptual bound is
 
 $$
-Y_{\mathrm{obs}}(d)\leq\min\left\{\frac{R_{\max}d}{D_{50}+d},G_{\max}\right\}.
+Y_{\mathrm{obs}}(d)\leq\min\left\{\frac{R_{\max}d}{Q_{50}+d},G_{\max}\right\}.
 $$ {#eq-capacity}
 
 Independent estimation would require distinguishing the desire to consume an additional egg from physical willingness to accommodate it. The participant declined preliminary investigations of $G_{\max}$. The bound is conceptual, not a fitted stochastic model.
@@ -239,7 +240,7 @@ $$
 P(C_{j+1}\mid C_j)\ne P(C_{j+1})
 $$ {#eq-dependence}
 
-is a possibility, not an established result. The investigator proposed that independence might be restored by obtaining successive eggs from different chickens. The Canadian statistician indicated that the relevant dependence arose within the participant rather than the poultry population.
+is a possibility, not an established result. The investigator proposed that independence might be restored by obtaining successive eggs from different chickens. The consulting statistician indicated that the relevant dependence arose within the participant rather than the poultry population.
 
 The investigator considered combining the number of participants, sessions and egg-equivalent units into an effective sample size:
 
@@ -271,9 +272,9 @@ The fictional observations describe an apparent instrument-specific association 
 
 **Funding:** Fictional institutional support; additional funding is being sought.
 
-**Competing interests:** ETE declares no interest in manufacturers of double basses, eggs or therapeutic musical instruments.
+**Competing interests:** HØE declares no interest in manufacturers of double basses, eggs or therapeutic musical instruments.
 
-**Acknowledgements:** ETE thanks Lars for his participation, Ingrid for her patience and the Canadian statistician for his numerous observations. ETE and Lars are fictional creations of Robbert de Bilder and Igor von Grindstein.
+**Acknowledgements:** HØE thanks Lars for his participation, Ingrid for her patience and the consulting statistician for his numerous observations. HØE and Lars are fictional creations of Robbert de Bilder and Igor von Grindstein.
 
 **Editorial authorship:** Robbert de Bilder and Igor von Grindstein.
 
@@ -293,8 +294,8 @@ stopifnot(nrow(dat) == 24,
 means <- aggregate(eeu ~ dose, dat, mean)
 print(means)
 print(sum(dat$eeu))
-fit <- nls(eeu ~ Rmax * dose / (D50 + dose),
-           data = dat, start = list(Rmax = 3.5, D50 = 4))
+fit <- nls(eeu ~ Rmax * dose / (Q50 + dose),
+           data = dat, start = list(Rmax = 3.5, Q50 = 4))
 print(coef(fit))
 pred <- data.frame(dose = seq(0, 16, length.out = 201))
 pred$eeu <- predict(fit, newdata = pred)

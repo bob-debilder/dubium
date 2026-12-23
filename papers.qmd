@@ -20,7 +20,7 @@ A preliminary investigation of conviction, the pharmacodynamics of methodologica
 
 ### [Instrument-Specific Chromatic Induction of Dietary Preference in an Elderly Scandinavian Male](Dubium-0005β.qmd)
 
-Einar T. Eggesen (fictional) · Dubium-0005β · Public beta · 22 December 2026
+Harald Ø. Eggesen (fictional) · Dubium-0005β · Public beta · Revised 23 December 2026
 
 An investigation of instrument-specific ovophagic responses, pharmacochromatics, and the statistical independence of consecutive eggs.
 
