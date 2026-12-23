@@ -5,8 +5,11 @@ bibliography: Dubium-0005-references.bib
 link-citations: true
 lang: en-CA
 format: html
+engine: knitr
 execute:
-  enabled: false
+  enabled: true
+  freeze: false
+  cache: false
 ---
 
 [PDF](Dubium-0005β.pdf) · [Source files and R code](Dubium-0005β.zip)
@@ -139,7 +142,21 @@ where $R_{\max}$ is the asymptotic response in EEU, $Q_{50}$ is the dose produci
 
 The relationship between the constructed session-level observations and the fitted dose-response model is illustrated in @fig-dose-response.
 
-![Constructed ovophagic responses to acoustic stimulation. Open circles represent individual sessions, horizontally displaced for clarity; filled diamonds represent dose means. The solid curve represents the fitted nonlinear model. Broken lines indicate the estimated asymptote and half-maximal dose.](Dubium-0005-dose-response.png){#fig-dose-response fig-alt="Grayscale scatterplot of egg consumption versus administered E-flat notes, showing a saturating fitted curve, an estimated asymptote of 3.80 EEU, and an estimated half-maximal dose of 5.87 notes." width="100%"}
+```{r}
+#| label: fig-dose-response
+#| fig-cap: "Constructed ovophagic responses to acoustic stimulation. Open circles represent individual sessions, horizontally displaced for clarity; filled diamonds represent dose means. The solid curve represents the fitted nonlinear model. Broken lines indicate the estimated asymptote and half-maximal dose."
+#| fig-alt: "Grayscale scatterplot of constructed egg consumption versus administered E♭ notes, with fitted saturating response and estimated asymptote and half-maximal dose."
+#| echo: false
+#| warning: false
+#| message: false
+#| cache: false
+#| fig-width: 6.5
+#| fig-height: 4.3
+#| out-width: "100%"
+source("Dubium-0005-analysis.R")
+result <- fit_ovophagia("Dubium-0005-data.csv")
+plot_ovophagia(result)
+```
 
 ## Results
 
@@ -170,7 +187,7 @@ The participant was aware of the physical equivalence of the stimuli. No discern
 
 : Constructed observations of egg consumption. {#tbl-dose}
 
-Fitting the model to the 24 constructed observations yielded an estimated asymptotic response of 3.80 EEU and an estimated half-maximal dose of 5.87 notes (@fig-dose-response).
+Fitting the model to the 24 constructed observations yielded an estimated asymptotic response of `r sprintf("%.2f", coef(result$fit)["Rmax"])` EEU and an estimated half-maximal dose of `r sprintf("%.2f", coef(result$fit)["Q50"])` notes (@fig-dose-response).
 
 Doubling the dose from eight to sixteen notes increased mean consumption by only 0.5 EEU. The possibility that the participant simply became full cannot be excluded. The lowest nonzero dose produced a response in three of four constructed sessions. Minimum effective frequency could not be estimated. The participant did not report progressive loss of responsiveness across sessions, although willingness to consume eggs declined within high-dose sessions.
 
@@ -287,26 +304,11 @@ The fictional observations describe an apparent instrument-specific association 
 
 The complete analysis is printed below. All observations are constructed, not collected from a real participant.
 
-```r
-dat <- read.csv('data/ovophagia.csv')
-stopifnot(nrow(dat) == 24,
-          length(unique(dat$participant)) == 1)
-means <- aggregate(eeu ~ dose, dat, mean)
-print(means)
-print(sum(dat$eeu))
-fit <- nls(eeu ~ Rmax * dose / (Q50 + dose),
-           data = dat, start = list(Rmax = 3.5, Q50 = 4))
-print(coef(fit))
-pred <- data.frame(dose = seq(0, 16, length.out = 201))
-pred$eeu <- predict(fit, newdata = pred)
-dir.create('figures', showWarnings = FALSE)
-pdf('figures/dose-response.pdf', width = 5.5, height = 4, family = 'Times')
-par(mar = c(4.2,4.2,.5,.5), las = 1, bty = 'l')
-plot(eeu ~ dose, dat, type = 'n', ylim = c(0,3.5),
-     xlab = expression('Administered '*E^{flat}*' notes'), ylab = 'Egg consumption (EEU)')
-points(pmax(0, dat$dose + rep(c(-.12,-.04,.04,.12),6)), dat$eeu, pch = 1, col = 'gray40')
-lines(pred$dose, pred$eeu)
-points(means$dose, means$eeu, pch = 19)
-dev.off()
-sessionInfo()
+```{r}
+#| label: analysis-source
+#| echo: false
+#| results: asis
+#| cache: false
+cat("\n```r\n", paste(readLines("Dubium-0005-analysis.R"), collapse = "\n"),
+    "\n```\n", sep = "")
 ```
