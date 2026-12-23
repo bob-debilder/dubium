@@ -23,9 +23,10 @@ website:
         href: "https://dubiumrx.ca"
   page-footer:
     left: "Satirical research • No findings are presented as genuine scientific evidence."
-    right: "dubium.ca"
+    right: 'dubium.ca · <span class="visitor-count" title="Cumulative page visits">Page visits: <span id="site-visits">—</span></span>'
 format:
   html:
+    include-after-body: visitor-counter.html
     theme: cosmo
     css: styles.css
     toc: false

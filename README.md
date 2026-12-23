@@ -120,3 +120,11 @@ the successful website deployment. Rerun the workflow to retry.
 
 The deposited HTML is the published HTML; external styling and scripts may
 require the associated website or the Wayback capture.
+
+## Visitor counter
+
+The public footer displays the cumulative GoatCounter page-visit total for
+dubium.ca. The dashboard at https://dubium.goatcounter.com/ is restricted
+to logged-in account users. Visits are counted only on the live domain; local
+previews and archived copies do not contribute. The total is not a count of
+distinct people and can omit visits blocked by browsers or ad blockers.

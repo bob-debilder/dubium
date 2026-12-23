@@ -1,0 +1,30 @@
+<script>
+(function () {
+ function initialize() {
+  // Do not count local previews, archived copies, or other mirror domains.
+  if (!["dubium.ca", "www.dubium.ca"].includes(window.location.hostname)) return;
+  const base = "https://dubium.goatcounter.com";
+  const tracker = document.createElement("script");
+  tracker.async = true;
+  tracker.src = "https://gc.zgo.at/count.js";
+  tracker.setAttribute("data-goatcounter", base + "/count");
+  document.head.appendChild(tracker);
+  const counter = document.getElementById("site-visits");
+  if (!counter) return;
+  fetch(base + "/counter/TOTAL.json", {credentials: "omit"})
+    .then(response => {
+      if (!response.ok) throw new Error("Counter unavailable");
+      return response.json();
+    })
+    .then(data => {
+      if (typeof data.count === "string") counter.textContent = data.count;
+    })
+    .catch(() => { counter.textContent = "—"; });
+ }
+ if (document.readyState === "loading") {
+   document.addEventListener("DOMContentLoaded", initialize, {once: true});
+ } else {
+   initialize();
+ }
+})();
+</script>
