@@ -18,9 +18,9 @@ Robbert de Bilder and Igor von Grindstein · Dubium-0003 · 22 December 2026
 
 A preliminary investigation of conviction, the pharmacodynamics of methodological doubt, and the therapeutic value of being wrong.
 
-### [Instrument-Specific Chromatic Induction of Dietary Preference in an Elderly Scandinavian Male](Dubium-0005β.qmd)
+### [Instrument-Specific Chromatic Induction of Dietary Preference in an Elderly Scandinavian Male](Dubium-0005.qmd)
 
-Harald Ø. Eggesen (fictional) · Dubium-0005β · Public beta · Revised 23 December 2026
+Harald Ø. Eggesen (fictional) · Dubium-0005 · 23 December 2026
 
 An investigation of instrument-specific ovophagic responses, pharmacochromatics, and the statistical independence of consecutive eggs.
 

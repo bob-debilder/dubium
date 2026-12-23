@@ -43,9 +43,10 @@ records. Do not publish drafts, private source material, or sensitive data.
 
 ## Computational papers
 
-The starter build renders static Quarto Markdown. Before adding executable
-R or Python analysis, configure its runtime and dependencies in the workflow,
-or use appropriately verified frozen results.
+The build supports static Quarto Markdown and R analysis using R, knitr and
+rmarkdown. Dubium-0005 regenerates its computational figure and fitted estimates
+on every render. Before adding other executable analysis, configure any additional
+runtime and dependencies in the workflow, or use appropriately verified frozen results.
 
 
 ## Corresponding authors
@@ -89,8 +90,9 @@ assigned as 22 December 2026 by editorial decision.
 | Dubium-0001 | The DUBIOUS-01 trial | 22 December 2026 | 22 December 2026 |
 | Dubium-0002 | Rhizomatic and Neural Networks | 22 December 2026 | 22 December 2026 |
 | Dubium-0003 | Skepticillin | 22 December 2026 | 22 December 2026 |
+| Dubium-0005 | Instrument-Specific Chromatic Induction of Dietary Preference in an Elderly Scandinavian Male | 22 December 2026 | 23 December 2026 |
 
-Next available identifier: `Dubium-0004`.
+Identifier `Dubium-0004` remains unassigned in this register; new identifiers must not reuse `Dubium-0005`.
 
 ## Permanent document URLs
 
