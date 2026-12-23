@@ -52,6 +52,8 @@ Edmonton, Alberta, Canada *(fictional institutional address)*
 
 Cite genuine literature accurately. Any recognized citation style is acceptable, provided it is used consistently throughout the manuscript. Give sufficient bibliographic information to identify and retrieve sources. Verify quotations and citations; invented literature must be clearly identified as fictional and separated from genuine references.
 
+Where a cited work is accessible on the web, include a clickable link in both the reference list and the corresponding in-text citation, in HTML and PDF versions. Prefer a persistent DOI link (`https://doi.org/…`); otherwise, use a stable publisher, repository, or other authoritative URL. A link to a source’s landing page is acceptable when the full text is not freely available. Verify that links lead to the cited work, and retain complete bibliographic details.
+
 Where appropriate, distinguish an observation from an inference, a hypothesis from a finding, and a simulation from an actual experiment. Label simulated or invented results clearly, including in tables and figures.
 
 Use restrained, legible, preferably grayscale illustrations. Identify quantities, units, and assumptions; use proportions rather than percentages where practical. Figures and tables should illuminate the argument rather than merely decorate it.
@@ -64,19 +66,19 @@ Use the permanent manuscript identifier and canonical article URL rather than in
 
 de Bilder, R., and von Grindstein, I. 2026. Rhizomatic and neural networks: toward a pharmacological theory of unrelated things. Dubium: Dubium-0002. Available from [https://dubium.ca/Dubium-0002.html](https://dubium.ca/Dubium-0002.html).
 
-*In-text citation:* (de Bilder and von Grindstein 2026).
+*In-text citation:* ([de Bilder and von Grindstein 2026](https://dubium.ca/Dubium-0002.html)).
 
 **Modern Language Association (MLA, 9th edition)**
 
 de Bilder, Robbert, and Igor von Grindstein. “Rhizomatic and Neural Networks: Toward a Pharmacological Theory of Unrelated Things.” *Dubium*, article Dubium-0002, 22 Dec. 2026, [dubium.ca/Dubium-0002.html](https://dubium.ca/Dubium-0002.html).
 
-*In-text citation (unpaginated HTML):* (de Bilder and von Grindstein).
+*In-text citation (unpaginated HTML):* ([de Bilder and von Grindstein](https://dubium.ca/Dubium-0002.html)).
 
 **American Psychological Association (APA, 7th edition)**
 
 de Bilder, R., & von Grindstein, I. (2026). Rhizomatic and neural networks: Toward a pharmacological theory of unrelated things. *Dubium*, Article Dubium-0002. [https://dubium.ca/Dubium-0002.html](https://dubium.ca/Dubium-0002.html)
 
-*In-text citation:* (de Bilder & von Grindstein, 2026).
+*In-text citation:* ([de Bilder & von Grindstein, 2026](https://dubium.ca/Dubium-0002.html)).
 
 ## 6. Editorial decisions
 

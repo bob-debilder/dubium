@@ -128,3 +128,12 @@ dubium.ca. The dashboard at https://dubium.goatcounter.com/ is restricted
 to logged-in account users. Visits are counted only on the live domain; local
 previews and archived copies do not contribute. The total is not a count of
 distinct people and can omit visits blocked by browsers or ad blockers.
+
+## Hyperlinked citations and references
+
+For web-accessible sources, link each reference and corresponding in-text
+citation in both HTML and PDF. Prefer DOI URLs, followed by stable authoritative
+landing pages. Retain the chosen citation style and full bibliographic details,
+and verify the destination. For manually formatted references, use Markdown
+links; for citation-processed manuscripts, use linked citations to bibliography
+entries that contain clickable DOI or URL links.

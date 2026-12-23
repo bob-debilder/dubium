@@ -64,7 +64,7 @@ The difficulty began when the authors attempted to organize their conversations 
 
 The second author suggested that the conversations were rhizomatic rather than hierarchical. The first author, a forester, considered the term unfamiliar in this application and agreeable in its implications. He then asked why the conversations should not instead be described as neural.
 
-The metaphor of the rhizome has an established philosophical lineage. Deleuze and Guattari (1987) used it to challenge forms of thought that privilege a central origin, a single hierarchy, or a predetermined sequence of divisions. A rhizomatic conception of knowledge permits connections across heterogeneous domains. The name of a branch of inquiry need not establish the limits of its legitimate associations.
+The metaphor of the rhizome has an established philosophical lineage. [Deleuze and Guattari (1987)](<https://www.upress.umn.edu/9780816614028/a-thousand-plateaus/>) used it to challenge forms of thought that privilege a central origin, a single hierarchy, or a predetermined sequence of divisions. A rhizomatic conception of knowledge permits connections across heterogeneous domains. The name of a branch of inquiry need not establish the limits of its legitimate associations.
 
 The anatomical distinction between a biological rhizome and a biological neuron, however, is reasonably clear. It is equally clear that the anatomical distinction does not settle the distinction between the metaphors derived from them. If both structures can grow, establish connections, alter the distribution of resources, and support the propagation of signals, an argument relying exclusively on the fact that one is a plant organ and the other an animal cell has disposed of a botanical question while leaving the philosophical question largely intact.
 
@@ -112,7 +112,7 @@ A rhizome is a modified stem, commonly growing horizontally, with the capacity t
 
 Consider a clonal plant consisting of a number of shoots connected by underground stems. The individual shoots may be termed ramets; the genetically derived individual comprising those modules is described as a genet. The distinction is useful because a ramet may be both physiologically connected to other ramets and potentially capable of independent existence. If its connecting structures die, the historical and genetic relationships do not necessarily disappear with the physiological connection.
 
-Experiments on clonal integration have documented the movement of resources between connected modules and, in many circumstances, benefits to the clone or to the recipient modules (Song et al. 2013). Such evidence establishes a physiological phenomenon without requiring the conclusion that an individual shoot regards another shoot as a deserving recipient of assistance.
+Experiments on clonal integration have documented the movement of resources between connected modules and, in many circumstances, benefits to the clone or to the recipient modules ([Song et al. 2013](<https://doi.org/10.1007/s00442-012-2430-9>)). Such evidence establishes a physiological phenomenon without requiring the conclusion that an individual shoot regards another shoot as a deserving recipient of assistance.
 
 We may say, for example, that water moves from one member of a clone to another. To say that the donor recognized the distress of its neighbour, decided to remedy the situation, and felt a modest sense of accomplishment requires a considerable number of additional premises.
 
@@ -126,11 +126,11 @@ The problem was not resolved by purchasing a larger spade.
 
 ### 3.2. Root-associated signalling
 
-The soil immediately influenced by roots is a complex biological and chemical environment. Materials released by roots can modify the surrounding environment, change the behaviour of microorganisms, and affect neighbouring plants. Some of these interactions are potentially informative to receivers (Bais et al. 2006; Karban 2021). They need not all have evolved for the purpose of conveying information to those receivers.
+The soil immediately influenced by roots is a complex biological and chemical environment. Materials released by roots can modify the surrounding environment, change the behaviour of microorganisms, and affect neighbouring plants. Some of these interactions are potentially informative to receivers ([Bais et al. 2006](<https://doi.org/10.1146/annurev.arplant.57.032905.105159>); [Karban 2021](<https://doi.org/10.1146/annurev-ecolsys-010421-020045>)). They need not all have evolved for the purpose of conveying information to those receivers.
 
 Suppose that an investigator walking through a forest encounters smoke. The investigator obtains information about the possible existence of a fire. We need not postulate that the fire is trying to communicate. Its smoke is an informative cue regardless of the intentions attributed to the source.
 
-A plant releasing a chemical compound may likewise change its neighbour's behaviour. Whether the source benefited from that response, whether the compound evolved to elicit it, and whether its release should be called signalling are further questions (Karban 2015).
+A plant releasing a chemical compound may likewise change its neighbour's behaviour. Whether the source benefited from that response, whether the compound evolved to elicit it, and whether its release should be called signalling are further questions ([Karban 2015](<https://doi.org/10.7208/chicago/9780226264844.001.0001>)).
 
 The distinction is not merely terminological. Different claims imply different experimental designs. An experiment demonstrating receptor activation does not necessarily establish a fitness consequence. An experiment establishing a fitness consequence to a recipient does not necessarily establish an advantage to the source. And a demonstration of benefits to both participants does not establish the considerable proposition that either of them understands the arrangement.
 
@@ -140,7 +140,7 @@ We recommend that the next time an author is tempted to announce that trees are 
 
 Common mycorrhizal networks arise when fungal hyphae form connections associated with the roots of multiple plants. These structures need not resemble the pattern of connections among the plants themselves. An anatomically separate organism may participate in associations whose functional consequences extend well beyond the limits of either partner.
 
-Karst, Jones, and Hoeksema (2023) critically reviewed three commonly repeated claims concerning forest mycorrhizal networks. They found substantial limitations in the field evidence for the generality and performance consequences of network-mediated transfers, and found no published peer-reviewed support for the specific preferential provision of resources and defence signals to offspring by mature trees through these networks.
+[Karst, Jones, and Hoeksema (2023)](<https://doi.org/10.1038/s41559-023-01986-1>) critically reviewed three commonly repeated claims concerning forest mycorrhizal networks. They found substantial limitations in the field evidence for the generality and performance consequences of network-mediated transfers, and found no published peer-reviewed support for the specific preferential provision of resources and defence signals to offspring by mature trees through these networks.
 
 This is an unusually appropriate reference for a Dubium investigation. It offers a reminder that an appealing narrative can become firmly established through selective citation, repetition, and the progressive removal of qualifications. None of these activities requires a mycorrhizal connection.
 
@@ -162,7 +162,7 @@ A strictly visual classification would be particularly unsatisfactory. A photogr
 
 Our initial claim that a rhizome develops its architecture while a neural network is designed was insufficiently precise. It conflated a biological nervous system with one class of engineered computational systems. A biological nervous system develops through biological processes; its structure and function are also influenced by experience. Neither its architecture nor its plasticity implies that every possible connection is equally likely or equally advantageous.
 
-At the scale of whole-brain networks, investigators have identified modules, connections between modules, and relatively highly connected hub regions. These organizations can support both specialized processing and integration across systems (Meunier et al. 2010; Sporns 2013). Their presence complicates the claim that biological neural organization is simply opposed to hierarchy.
+At the scale of whole-brain networks, investigators have identified modules, connections between modules, and relatively highly connected hub regions. These organizations can support both specialized processing and integration across systems ([Meunier et al. 2010](<https://doi.org/10.3389/fnins.2010.00200>); [Sporns 2013](<https://pmc.ncbi.nlm.nih.gov/articles/PMC3811098/>)). Their presence complicates the claim that biological neural organization is simply opposed to hierarchy.
 
 Thus a hierarchy is not necessarily a universal property of an entire biological system. It may be a description of the relationships among particular components at a particular level of analysis.
 
@@ -206,7 +206,7 @@ The intended endpoint is useful uncertainty, not uncertainty indiscriminately mu
 
 ## 6. The extended organism
 
-Clark and Chalmers (1998) proposed that features of an organism's environment may participate in cognitive processes rather than merely supply inputs to them. Their extended-mind hypothesis challenges a simple identification of cognitive boundaries with bodily boundaries. It does not follow that every object used in thinking forms part of a person's mind.
+[Clark and Chalmers (1998)](<https://doi.org/10.1093/analys/58.1.7>) proposed that features of an organism's environment may participate in cognitive processes rather than merely supply inputs to them. Their extended-mind hypothesis challenges a simple identification of cognitive boundaries with bodily boundaries. It does not follow that every object used in thinking forms part of a person's mind.
 
 We could therefore ask whether the second author constitutes part of the first author's extended cognitive system. This formulation describes a question about the organization of an activity, not an assertion that a language model has subjective experience or is a biological organ of the person using it.
 
@@ -332,23 +332,23 @@ Having established that the problem has no single root, we are at last in a posi
 
 The following are real publications used for the factual and philosophical scaffolding of the satire. The fictitious pharmacological apparatus and its conclusions are the authors' invention.
 
-Bais, H.P., Weir, T.L., Perry, L.G., Gilroy, S., and Vivanco, J.M. 2006. The role of root exudates in rhizosphere interactions with plants and other organisms. *Annual Review of Plant Biology* 57: 233–266. https://doi.org/10.1146/annurev.arplant.57.032905.105159
+Bais, H.P., Weir, T.L., Perry, L.G., Gilroy, S., and Vivanco, J.M. 2006. The role of root exudates in rhizosphere interactions with plants and other organisms. *Annual Review of Plant Biology* 57: 233–266. <https://doi.org/10.1146/annurev.arplant.57.032905.105159>
 
-Clark, A., and Chalmers, D.J. 1998. The extended mind. *Analysis* 58: 7–19. https://doi.org/10.1093/analys/58.1.7
+Clark, A., and Chalmers, D.J. 1998. The extended mind. *Analysis* 58: 7–19. <https://doi.org/10.1093/analys/58.1.7>
 
-Deleuze, G., and Guattari, F. 1987. *A Thousand Plateaus: Capitalism and Schizophrenia*. Translated by B. Massumi. University of Minnesota Press, Minneapolis. French original published 1980.
+Deleuze, G., and Guattari, F. 1987. *A Thousand Plateaus: Capitalism and Schizophrenia*. Translated by B. Massumi. University of Minnesota Press, Minneapolis. French original published 1980. <https://www.upress.umn.edu/9780816614028/a-thousand-plateaus/>
 
-Karban, R. 2015. *Plant Sensing and Communication*. University of Chicago Press. https://doi.org/10.7208/chicago/9780226264844.001.0001
+Karban, R. 2015. *Plant Sensing and Communication*. University of Chicago Press. <https://doi.org/10.7208/chicago/9780226264844.001.0001>
 
-Karban, R. 2021. Plant communication. *Annual Review of Ecology, Evolution, and Systematics* 52: 1–24. https://doi.org/10.1146/annurev-ecolsys-010421-020045
+Karban, R. 2021. Plant communication. *Annual Review of Ecology, Evolution, and Systematics* 52: 1–24. <https://doi.org/10.1146/annurev-ecolsys-010421-020045>
 
-Karst, J., Jones, M.D., and Hoeksema, J.D. 2023. Positive citation bias and overinterpreted results lead to misinformation on common mycorrhizal networks in forests. *Nature Ecology & Evolution* 7: 501–511. https://doi.org/10.1038/s41559-023-01986-1
+Karst, J., Jones, M.D., and Hoeksema, J.D. 2023. Positive citation bias and overinterpreted results lead to misinformation on common mycorrhizal networks in forests. *Nature Ecology & Evolution* 7: 501–511. <https://doi.org/10.1038/s41559-023-01986-1>
 
-Meunier, D., Lambiotte, R., and Bullmore, E.T. 2010. Modular and hierarchically modular organization of brain networks. *Frontiers in Neuroscience* 4: 200. https://doi.org/10.3389/fnins.2010.00200
+Meunier, D., Lambiotte, R., and Bullmore, E.T. 2010. Modular and hierarchically modular organization of brain networks. *Frontiers in Neuroscience* 4: 200. <https://doi.org/10.3389/fnins.2010.00200>
 
-Song, Y.-B., Yu, F.-H., Keser, L.H., Dawson, W., Fischer, M., Dong, M., and van Kleunen, M. 2013. United we stand, divided we fall: a meta-analysis of experiments on clonal integration and its relationship to invasiveness. *Oecologia* 171: 317–327. https://doi.org/10.1007/s00442-012-2430-9
+Song, Y.-B., Yu, F.-H., Keser, L.H., Dawson, W., Fischer, M., Dong, M., and van Kleunen, M. 2013. United we stand, divided we fall: a meta-analysis of experiments on clonal integration and its relationship to invasiveness. *Oecologia* 171: 317–327. <https://doi.org/10.1007/s00442-012-2430-9>
 
-Sporns, O. 2013. Structure and function of complex brain networks. *Dialogues in Clinical Neuroscience* 15: 247–262. https://pmc.ncbi.nlm.nih.gov/articles/PMC3811098/
+Sporns, O. 2013. Structure and function of complex brain networks. *Dialogues in Clinical Neuroscience* 15: 247–262. <https://pmc.ncbi.nlm.nih.gov/articles/PMC3811098/>
 
 ---
 

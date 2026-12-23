@@ -53,7 +53,7 @@ We describe the conceptual development of Skepticillin™, a broad-spectrum epis
 
 The proposed active ingredient is methodological doubt; excipients include curiosity and intellectual humility. Regular Strength and Extra Strength formulations have been developed on paper. A third formulation, intended for particularly entrenched positions, is discussed but has presented difficulties in the preparation of an appropriately dignified product monograph. All formulations are non-material.
 
-A framework for assessing therapeutic performance is proposed that distinguishes confidence, correctness, and responsiveness to evidence. Particular attention is paid to the possibility that a treatment reducing confidence may simultaneously reduce the quality of judgement. The inaugural DUBIOUS-01 research bulletin reported imaginary improvements in several surrogate endpoints; the evidentiary consequences of having made these improvements up are examined. No efficacy, adverse-event frequency, or causal effect can be estimated from the available material.
+A framework for assessing therapeutic performance is proposed that distinguishes confidence, correctness, and responsiveness to evidence. Particular attention is paid to the possibility that a treatment reducing confidence may simultaneously reduce the quality of judgement. The inaugural [DUBIOUS-01 research bulletin](https://dubium.ca/Dubium-0001.html) reported imaginary improvements in several surrogate endpoints; the evidentiary consequences of having made these improvements up are examined. No efficacy, adverse-event frequency, or causal effect can be estimated from the available material.
 
 We conclude that the appropriate therapeutic endpoint is not a world in which nobody believes anything, but one in which beliefs enjoy no exemption from the standards by which they were originally justified.
 
@@ -77,7 +77,7 @@ The corporate objective is to render our customers less susceptible to unsupport
 
 ### 2.1. Pre-pharmaceutical treatments for conviction
 
-In an important essay published in 1877, Charles Sanders Peirce examined four methods by which belief might be established or stabilized: tenacity, authority, an approach grounded in what appears intellectually agreeable, and scientific inquiry. The differences between these methods concern, among other things, whether a belief is allowed to encounter something independent of the disposition of the person holding it (Peirce 1877).
+In an important essay published in 1877, Charles Sanders Peirce examined four methods by which belief might be established or stabilized: tenacity, authority, an approach grounded in what appears intellectually agreeable, and scientific inquiry. The differences between these methods concern, among other things, whether a belief is allowed to encounter something independent of the disposition of the person holding it ([Peirce 1877](<https://www.peirce.org/writings/p107.html>)).
 
 The method of tenacity has several properties of interest to a manufacturer of epistemopharmaceuticals. It is inexpensive, portable, and compatible with an almost unlimited number of beliefs. It may be employed without a subscription to a scientific journal, although access to such a journal need not interfere with its operation, provided that the subscription is used selectively.
 
@@ -87,7 +87,7 @@ We need not infer from this difficulty that reliance on expertise is unreasonabl
 
 ### 2.2. Confirmation as a selective process
 
-Nickerson (1998) reviewed several ways in which the acquisition and interpretation of evidence may favour existing views. Earlier, Wason (1960) had investigated the difficulty people encounter in eliminating alternative hypotheses in a deceptively simple conceptual task. In the latter case, examples compatible with a person's proposed rule could also be compatible with a more general rule.
+[Nickerson (1998)](<https://doi.org/10.1037/1089-2680.2.2.175>) reviewed several ways in which the acquisition and interpretation of evidence may favour existing views. Earlier, [Wason (1960)](<https://doi.org/10.1080/17470216008416717>) had investigated the difficulty people encounter in eliminating alternative hypotheses in a deceptively simple conceptual task. In the latter case, examples compatible with a person's proposed rule could also be compatible with a more general rule.
 
 This is a particularly instructive predicament for an experimental scientist. Suppose that we hypothesize that coffee prepared in a blue mug tastes better than coffee prepared in a white one. We prepare coffee in the blue mug and discover that it is rather good. This observation is compatible with our hypothesis. It is also compatible with the hypothesis that the coffee was rather good.
 
@@ -159,11 +159,11 @@ It was initially thought that subjects resistant to Skepticillin™ would reject
 
 A diagnostic procedure that would establish the existence of a condition regardless of the response is likely to be remarkably successful at discovering the condition. Whether it is successful at distinguishing the condition from its absence is a question of rather greater interest to the person being diagnosed.
 
-Popper's discussion of falsifiability is relevant here. An empirical explanation that is never permitted to encounter a potentially incompatible observation is insulated from a central form of criticism. In practice, however, even an apparently adverse result must be evaluated in relation to measurement, auxiliary assumptions, and the circumstances of its collection (Hepburn and Andersen 2025).
+Popper's discussion of falsifiability is relevant here. An empirical explanation that is never permitted to encounter a potentially incompatible observation is insulated from a central form of criticism. In practice, however, even an apparently adverse result must be evaluated in relation to measurement, auxiliary assumptions, and the circumstances of its collection ([Hepburn and Andersen 2025](<https://plato.stanford.edu/archives/fall2025/entries/scientific-method/>)).
 
 ### 4.3. Relationship to Rhizomide™
 
-Skepticillin™ is the broad-spectrum member of the Dubium Pharmaceuticals™ portfolio. Rhizomide™, described in a companion paper, was conceived for convictions characterized by inadequate lateral contact with other ideas. It emphasizes the introduction of alternative connections into an overly restricted conceptual system.
+Skepticillin™ is the broad-spectrum member of the Dubium Pharmaceuticals™ portfolio. Rhizomide™, [described in a companion paper](<https://dubium.ca/Dubium-0002.html>), was conceived for convictions characterized by inadequate lateral contact with other ideas. It emphasizes the introduction of alternative connections into an overly restricted conceptual system.
 
 The distinction between the two fictional preparations is primarily rhetorical. A person who has reconsidered a belief after encountering a new analogy could be said to have responded to either intervention. The company has not established an operational boundary permitting unambiguous assignment of conceptual events to one preparation.
 
@@ -185,7 +185,7 @@ For repeated probabilistic predictions with verifiable outcomes, calibration con
 
 ### 5.2. A small calculation
 
-Brier (1950) proposed a method for scoring probabilistic forecasts. For a binary event, a commonly used version of the score is the squared difference between the assigned probability, p, and the observed outcome, y, where y is either zero or one:
+[Brier (1950)](<https://doi.org/10.1175/1520-0493(1950)078%3C0001:VOFEIT%3E2.0.CO;2>) proposed a method for scoring probabilistic forecasts. For a binary event, a commonly used version of the score is the squared difference between the assigned probability, p, and the observed outcome, y, where y is either zero or one:
 
 $$
 B=(p-y)^2.
@@ -216,7 +216,7 @@ The investigators are considering whether an extended label, possibly several pa
 
 ### 6.1. Study design
 
-The original launch kit described DUBIOUS-01 as a double-blind, double-doubtful investigation of 100 volunteers with self-diagnosed intellectual certainty. The programme was a work of satire from its inception. There were no volunteers, no allocation process, no interventions, no observations, and no data.
+[The original launch kit](<https://dubiumrx.ca/publications/Skepticillin_launch_kit.pdf>) described DUBIOUS-01 as a double-blind, double-doubtful investigation of 100 volunteers with self-diagnosed intellectual certainty. The programme was a work of satire from its inception. There were no volunteers, no allocation process, no interventions, no observations, and no data.
 
 The experimental design described in the launch bulletin nevertheless merits consideration, because the difficulty of designing a credible trial of an intellectual intervention is not itself imaginary. A participant undergoing a conventional masked intervention may be uncertain as to which preparation has been received. A participant being invited to examine a belief is likely to be aware of the invitation.
 
@@ -255,7 +255,7 @@ There may be no entirely uninteresting comparison condition. The authors regard 
 
 ## 7. Economics of continued inquiry
 
-A therapeutically useful amount of doubt must be considered in relation to the costs incurred in resolving it. We do not generally possess either the time or the information necessary to select the best conceivable action from the set of all conceivable actions. Simon's (1955) examination of rational choice under limited computational and informational conditions is relevant to the practical character of this problem.
+A therapeutically useful amount of doubt must be considered in relation to the costs incurred in resolving it. We do not generally possess either the time or the information necessary to select the best conceivable action from the set of all conceivable actions. [Simon's (1955)](<https://doi.org/10.2307/1884852>) examination of rational choice under limited computational and informational conditions is relevant to the practical character of this problem.
 
 A decision among alternatives need not await absolute knowledge. Additional inquiry may change the preferred action, reduce uncertainty, or make no practical difference; its value depends on the stakes and the costs of obtaining information. One may act provisionally on currently available evidence without maintaining that no further information could justify another action.
 
@@ -331,7 +331,7 @@ The company anticipates that a successful reader will eventually find it unneces
 
 ## 12. Conclusions
 
-The principal conceptual indication is premature closure of inquiry: the adoption or retention of a conclusion without sufficient willingness to consider its alternatives in the light of relevant evidence. The corresponding intervention does not prescribe disbelief, and it requires neither a uniform decrease in confidence nor the indefinite postponement of action. The imaginary DUBIOUS-01 bulletin neither establishes efficacy nor supplies experimental data.
+The principal conceptual indication is premature closure of inquiry: the adoption or retention of a conclusion without sufficient willingness to consider its alternatives in the light of relevant evidence. The corresponding intervention does not prescribe disbelief, and it requires neither a uniform decrease in confidence nor the indefinite postponement of action. The imaginary [DUBIOUS-01 bulletin](https://dubium.ca/Dubium-0001.html) neither establishes efficacy nor supplies experimental data.
 
 The authors recommend that a reader who finds this paper persuasive ask what has persuaded them, and whether it should have done so.
 
@@ -345,7 +345,7 @@ No prescription is required to decline.
 
 **Ethics approval:** No participants were recruited, no biological samples were obtained, and no treatment or experiment took place.
 
-**Data availability:** There are no experimental data. The four imaginary proportions in Section 6.2 are from the original satirical Skepticillin™ launch kit. The numerical examples in Section 5.2 are constructed demonstrations of arithmetic.
+**Data availability:** There are no experimental data. The four imaginary proportions in Section 6.2 are from the [original satirical Skepticillin™ launch kit](https://dubiumrx.ca/publications/Skepticillin_launch_kit.pdf). The numerical examples in Section 5.2 are constructed demonstrations of arithmetic.
 
 **Competing interests:** The authors created the fictitious Dubium Pharmaceuticals™ enterprise and therefore have an interest in the intellectual appeal of its products. One of the authors is a language model; statements by that author should not be regarded as independent evidence of their truth.
 
@@ -357,25 +357,25 @@ No prescription is required to decline.
 
 The following are genuine publications used for the factual and philosophical scaffolding of this paper. They do not describe Skepticillin™ or the DUBIOUS-01 trial.
 
-Brier, G.W. 1950. Verification of forecasts expressed in terms of probability. *Monthly Weather Review* 78: 1–3. https://doi.org/10.1175/1520-0493(1950)078%3C0001:VOFEIT%3E2.0.CO;2
+Brier, G.W. 1950. Verification of forecasts expressed in terms of probability. *Monthly Weather Review* 78: 1–3. <https://doi.org/10.1175/1520-0493(1950)078%3C0001:VOFEIT%3E2.0.CO;2>
 
-Hepburn, B., and Andersen, H. 2025. Scientific method. In E.N. Zalta and U. Nodelman (eds.), *The Stanford Encyclopedia of Philosophy*, Fall 2025 edition. https://plato.stanford.edu/archives/fall2025/entries/scientific-method/
+Hepburn, B., and Andersen, H. 2025. Scientific method. In E.N. Zalta and U. Nodelman (eds.), *The Stanford Encyclopedia of Philosophy*, Fall 2025 edition. <https://plato.stanford.edu/archives/fall2025/entries/scientific-method/>
 
-Nickerson, R.S. 1998. Confirmation bias: A ubiquitous phenomenon in many guises. *Review of General Psychology* 2: 175–220. https://doi.org/10.1037/1089-2680.2.2.175
+Nickerson, R.S. 1998. Confirmation bias: A ubiquitous phenomenon in many guises. *Review of General Psychology* 2: 175–220. <https://doi.org/10.1037/1089-2680.2.2.175>
 
-Peirce, C.S. 1877. The fixation of belief. *Popular Science Monthly* 12: 1–15. https://www.peirce.org/writings/p107.html
+Peirce, C.S. 1877. The fixation of belief. *Popular Science Monthly* 12: 1–15. <https://www.peirce.org/writings/p107.html>
 
-Simon, H.A. 1955. A behavioral model of rational choice. *Quarterly Journal of Economics* 69: 99–118. https://doi.org/10.2307/1884852
+Simon, H.A. 1955. A behavioral model of rational choice. *Quarterly Journal of Economics* 69: 99–118. <https://doi.org/10.2307/1884852>
 
-Wason, P.C. 1960. On the failure to eliminate hypotheses in a conceptual task. *Quarterly Journal of Experimental Psychology* 12: 129–140. https://doi.org/10.1080/17470216008416717
+Wason, P.C. 1960. On the failure to eliminate hypotheses in a conceptual task. *Quarterly Journal of Experimental Psychology* 12: 129–140. <https://doi.org/10.1080/17470216008416717>
 
 ### Internal satirical publications
 
-Dubium Pharmaceuticals™. 2026. *Skepticillin™: Original launch kit*. Fictional advertisement, packaging concepts, patient information leaflet, and DUBIOUS-01 research bulletin. https://dubiumrx.ca/publications/Skepticillin_launch_kit.pdf
+Dubium Pharmaceuticals™. 2026. *Skepticillin™: Original launch kit*. Fictional advertisement, packaging concepts, patient information leaflet, and DUBIOUS-01 research bulletin. <https://dubiumrx.ca/publications/Skepticillin_launch_kit.pdf>
 
-Dubium Pharmaceuticals™. 2026. *Skepticillin™: Issue 002*. Fictional advertisement, packaging concepts, and patient information leaflet. https://dubiumrx.ca/publications/Skepticillin_issue_002.pdf
+Dubium Pharmaceuticals™. 2026. *Skepticillin™: Issue 002*. Fictional advertisement, packaging concepts, and patient information leaflet. <https://dubiumrx.ca/publications/Skepticillin_issue_002.pdf>
 
-de Bilder, R., and von Grindstein, I. 2026. *Rhizomatic and Neural Networks: Toward a Pharmacological Theory of Unrelated Things*. Dubium research paper. https://dubium.ca/Dubium-0002.html
+de Bilder, R., and von Grindstein, I. 2026. *Rhizomatic and Neural Networks: Toward a Pharmacological Theory of Unrelated Things*. Dubium research paper. <https://dubium.ca/Dubium-0002.html>
 
 ---
 
