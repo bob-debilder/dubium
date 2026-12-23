@@ -1,0 +1,21 @@
+dat <- read.csv('data/ovophagia.csv')
+stopifnot(nrow(dat) == 24,
+          length(unique(dat$participant)) == 1)
+means <- aggregate(eeu ~ dose, dat, mean)
+print(means)
+print(sum(dat$eeu))
+fit <- nls(eeu ~ Rmax * dose / (D50 + dose),
+           data = dat, start = list(Rmax = 3.5, D50 = 4))
+print(coef(fit))
+pred <- data.frame(dose = seq(0, 16, length.out = 201))
+pred$eeu <- predict(fit, newdata = pred)
+dir.create('figures', showWarnings = FALSE)
+pdf('figures/dose-response.pdf', width = 5.5, height = 4, family = 'Times')
+par(mar = c(4.2,4.2,.5,.5), las = 1, bty = 'l')
+plot(eeu ~ dose, dat, type = 'n', ylim = c(0,3.5),
+     xlab = expression('Administered '*E^{flat}*' notes'), ylab = 'Egg consumption (EEU)')
+points(pmax(0, dat$dose + rep(c(-.12,-.04,.04,.12),6)), dat$eeu, pch = 1, col = 'gray40')
+lines(pred$dose, pred$eeu)
+points(means$dose, means$eeu, pch = 19)
+dev.off()
+sessionInfo()

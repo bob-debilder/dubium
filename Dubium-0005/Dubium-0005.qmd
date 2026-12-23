@@ -1,0 +1,298 @@
+---
+title: "Instrument-Specific Chromatic Induction of Dietary Preference in an Elderly Scandinavian Male"
+author: "Einar T. Eggesen, MD, PhD (fictional)"
+bibliography: references.bib
+lang: en-CA
+format:
+  pdf:
+    documentclass: article
+    classoption: [leqno]
+    papersize: letter
+    fontsize: 12pt
+    mainfont: Times New Roman
+    geometry: [left=1in, right=2in, top=1in, bottom=1in]
+    include-in-header:
+      text: |
+        \usepackage{setspace}
+        \usepackage{ragged2e}
+        \AtBeginDocument{\RaggedRight\setlength{\parindent}{0.5in}\doublespacing}
+  html: default
+  docx: default
+execute:
+  echo: true
+---
+
+Department of Clinical Neuroacoustics, Institute for Circumpolar Nutritional Neuroscience, Tromsø, Norway (fictional).
+
+**Dubium-0005 | Draft 0.3 | Not approved for publication**
+
+**Editorial declaration.** Einar T. Eggesen (ETE), Lars and the other individuals described herein are fictional creations of Robbert de Bilder and Igor von Grindstein. The institutions, experimental observations and clinical findings are likewise fictional. The scientific literature cited herein is genuine. Responsibility for its extrapolation into pharmacochromatics rests entirely with the fictional author. This is scientific satire, not clinical or nutritional guidance.
+
+## Abstract
+
+The relationship between acoustic stimulation and dietary preference remains incompletely characterized. We investigated a recurrent desire for boiled eggs in a 73-year-old retired Scandinavian fisheries biologist following voluntary production of E-flat on his privately owned double bass. Alternative instruments failed to reproduce the response. Repeated stimulation produced an apparent saturating dose-response relationship, quantified in egg-equivalent units (EEU). Substitution of enharmonically equivalent D-sharp terminology did not appreciably alter the response. We propose chromatically induced ovophagic response (CIOR) and pharmacochromatics as a framework for investigating musical influences on nutritional behaviour. Interpretation is constrained by the availability of a single participant, incomplete instrument characterization and unresolved questions concerning the independence of consecutive eggs. Further investigation is warranted.
+
+**Keywords:** appetite regulation; double bass; neuroacoustics; ovophagia; pharmacochromatics; Scandinavia.
+
+## Introduction
+
+### Acoustic stimulation and nutritional behaviour
+
+Pharmaceutical approaches to appetite regulation have traditionally emphasized biologically active chemical compounds rather than biologically active musical notes. Chemical substances can be packaged and distributed without requiring the participation of musicians. Acoustic interventions involving large stringed instruments present greater logistical difficulties.
+
+Music frequently accompanies meals. Historical observations seldom distinguish food consumed because of musical stimulation from food consumed because it was available. @stroebele2006 reported associations between music, food intake and meal duration. Their investigation did not partition nutritional responses among the constituent pitches of the musical stimuli. The relative nutritional contributions of individual semitones remain unknown. Auditory influences on food perception and consumption have been reviewed by @spence2010. Comparatively little effort has been directed toward establishing a periodic table of nutritionally active musical pitches.
+
+### Specificity of nutritional response
+
+An intervention increasing total consumption may address inadequate energy intake. An intervention selectively increasing consumption of a particular food might modify dietary composition. Rather than administering a nutritional supplement, it might be possible to administer a musical stimulus causing the patient to seek the desired nutrient independently. The present participant did not merely become hungry. He wanted a boiled egg.
+
+### Historical antecedents of pharmacochromatics
+
+The pioneering investigations of @pavlov1927 established the importance of learned associations between environmental stimuli and physiological responses associated with feeding. The musical characteristics of stimuli employed in early conditioning experiments received comparatively little attention. The experimental subjects were not generally competent musicians.
+
+The present participant generated the stimulus to which he responded. This introduces autogenous pharmacochromatic administration, in which the patient simultaneously functions as recipient, prescriber and delivery system.
+
+Pharmacochromatics is proposed as the investigation of relationships between musical pitch and pharmacologically relevant responses. Pharmacologists characterize doses by mass or concentration; acousticians by frequency, pressure and duration; musicians by letters, accidentals and qualitative assessments of whether the sound is acceptable. A physician prescribing ten E-flats cannot necessarily assume that the patient will receive ten E-flats. This uncertainty becomes particularly important when treatment is administered by amateur musicians.
+
+### Enharmonic equivalence
+
+Under twelve-tone equal temperament, E-flat and D-sharp designate the same nominal frequency at a given octave. Their harmonic interpretation may differ. Whether such conceptual differences have physiological consequences remains uncertain. A pharmacist substituting D-sharp for prescribed E-flat might preserve the physical stimulus without necessarily preserving its perceived identity. Therapeutic equivalence is an empirical question.
+
+### Biological and culinary identity
+
+Thermal denaturation of egg-white proteins has been characterized by differential scanning calorimetry [@donovan1975]. A boiled egg differs from a raw egg in texture, appearance and suitability for storage in a musician's jacket pocket. The reported preference appears to encompass both biological identity and preparation history. Whether comparable responses can be induced for other thermally modified proteins remains unknown. Scandinavian methods of fish preparation might provide additional contrasts.
+
+### Objectives
+
+The primary objective was to characterize the relationship between production of E-flat on the participant's double bass and subsequent egg consumption. Secondary objectives included pitch specificity, instrument specificity, enharmonic equivalence and dose-response characterization. A practical objective was to determine whether the response could be reproduced without requiring the investigator to purchase a double bass.
+
+## Materials and methods
+
+### Clinical presentation and recruitment
+
+Lars, a retired fisheries biologist aged 73 years, had approximately four decades of experience playing double bass, including 27 years in a local jazz quartet. Cumulative musical exposure could not be estimated reliably from ticket sales. He initially managed the condition by carrying a boiled egg in his jacket pocket, generally consuming it during the drummer's solos. As the repertoire became harmonically adventurous, the number of eggs required exceeded the carrying capacity of his jacket.
+
+Randomized trials involving individual patients have established clinical precedent [@guyatt1986]. Difficulties with randomization, blinding and placebo development prevented full implementation of these procedures. The resulting design retained the principal numerical characteristic of an N-of-1 trial. Recruitment of additional individuals was unsuccessful. The study population was geographically, occupationally, musically and numerically homogeneous.
+
+### Ethics
+
+Fictional informed consent was obtained. No invasive procedures were undertaken other than removal of eggshells. The participant retained the right to discontinue treatment, particularly when approaching satiety. No real ethics approval is claimed.
+
+### Reference instrument and pitch
+
+The participant's wooden double bass was designated DB-001. Permission to disassemble selected components was refused. A minor vibration associated with certain notes was observed but regarded as characteristic of an instrument of its age. No systematic investigation of this vibration was undertaken.
+
+Under equal temperament, nominal frequency is
+
+$$
+f(k)=440\,2^{k/12},
+$$ {#eq-frequency}
+
+where $k$ is the number of semitones relative to A4. Substitution into @eq-frequency yields
+
+$$
+f_{\mathrm{E}^{\flat}_2}=440\,2^{-30/12}\approx77.78\ \mathrm{Hz}.
+$$ {#eq-reference}
+
+The reference instrument was fretless. Actual frequency depended on finger placement. The participant declined the investigator's proposal to mark the fingerboard.
+
+### Acoustic dosage
+
+A comprehensive measure of acoustic exposure might be
+
+$$
+D_{\mathrm{ac}}=\int_0^T p^2(t)\,dt,
+$$ {#eq-acoustic}
+
+where $p(t)$ is acoustic pressure and $T$ is duration. The necessary instrumentation was unavailable. Counting notes was substantially less expensive. Dose was therefore defined as the number of administered E-flats.
+
+### Nutritional material
+
+Commercial chicken eggs were boiled for nine minutes, cooled and presented without seasoning. Obtaining eggs from a single chicken was considered but would have substantially prolonged the investigation. Salt was excluded despite the participant's reservations.
+
+One EEU represents the edible contents of one reference boiled chicken egg. Consumption was calculated as
+
+$$
+Y=\sum_{j=1}^{m}q_j,
+$$ {#eq-eeu}
+
+where $q_j$ is the proportion of egg $j$ consumed. The shell was excluded. Species-specific conversion coefficients may eventually be necessary; a goose egg and a chicken egg are both one egg but do not contain equivalent quantities of edible material.
+
+### Treatments and blinding
+
+| Treatment | Instrument | Stimulus |
+|---|---|---|
+| T01 | DB-001 | D2 |
+| T02 | DB-001 | E-flat 2 |
+| T03 | DB-001 | E2 |
+| T04 | DB-001 | D-sharp 2 |
+| T05 | Piano | E-flat 2 |
+| T06 | Trumpet | E-flat, available register |
+| T07 | Church organ | E-flat 2 |
+| T08 | Accordion | E-flat, available register |
+| T09 | None | Silence |
+
+: Exploratory acoustic treatments. {#tbl-treatments}
+
+Alternative instruments were not rigorously matched in octave, spectrum or amplitude. A second double bass would have been informative, but the application to purchase one was unsuccessful. Randomization was constrained by instrument availability, the church organist's schedule and the participant's reluctance to remain near an accordion. The design was partially randomized, subject to ecclesiastical and interpersonal constraints.
+
+Blindfolding did not eliminate the tactile distinction between a double bass and a piano. A silent placebo was conspicuous, while an audible placebo necessarily possessed acoustic properties. An adjacent note would constitute an active comparator. The investigation was conducted open-label. The eggs remained unaware of their treatment assignments.
+
+### Dose-response experiment and statistical model
+
+Six doses (0, 1, 2, 4, 8 and 16 notes) were repeated four times. The 24 sessions involved one participant. Following conventional pharmacodynamic approaches [@holford1981; @holford2017], the response was described by
+
+$$
+Y_i=\frac{R_{\max}n_{\mathrm{E}^{\flat},i}}{D_{50}+n_{\mathrm{E}^{\flat},i}}+\varepsilon_i,
+$$ {#eq-response}
+
+where $R_{\max}$ is the asymptotic response in EEU, $D_{50}$ is the dose producing half that response, and $n_{\mathrm{E}^{\flat},i}$ is the number of E-flats administered in session $i$. A fractional estimate of $D_{50}$ represents interpolation rather than a recommendation to play a fractional note. Exploratory analysis follows @tukey1977. No population-level inference is justified.
+
+## Results
+
+### Instrument specificity
+
+The participant reported an ovophagic response following E-flat on DB-001 but not following adjacent pitches or nominally equivalent pitches on other instruments. Accordion exposure produced a desire to terminate the session, classified as an adverse non-ovophagic event. Alternative foods included cheese, bread, apples and a fish product. Occupational familiarity with fish did not imply dietary preference.
+
+### Enharmonic equivalence
+
+The nominal hypothesis was
+
+$$
+H_0:\quad\mu_{\mathrm{E}^{\flat}}=\mu_{\mathrm{D}^{\sharp}}.
+$$ {#eq-enharmonic}
+
+The participant was aware of the physical equivalence of the stimuli. No discernible difference was reported. The investigator regarded this as reassuring; the participant regarded the experiment as unnecessary. No formal equivalence test was performed.
+
+### Dose-response observations
+
+| Dose | Session 1 | Session 2 | Session 3 | Session 4 | Mean EEU |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 0 | 0 | 0 | 0 | 0.00 |
+| 1 | 0 | 0.5 | 0.5 | 1 | 0.50 |
+| 2 | 0.5 | 1 | 1 | 1.5 | 1.00 |
+| 4 | 1 | 1.5 | 1.5 | 2 | 1.50 |
+| 8 | 2 | 2 | 2.5 | 2.5 | 2.25 |
+| 16 | 2.5 | 2.5 | 3 | 3 | 2.75 |
+
+: Constructed observations of egg consumption. {#tbl-dose}
+
+Doubling the dose from eight to sixteen notes increased mean consumption by only 0.5 EEU. The possibility that the participant simply became full cannot be excluded. The lowest nonzero dose produced a response in three of four constructed sessions. Minimum effective frequency could not be estimated. The participant did not report progressive loss of responsiveness across sessions, although willingness to consume eggs declined within high-dose sessions.
+
+## Discussion
+
+### Acoustic versus pharmacological identity
+
+Musical timbres differ along multiple perceptual dimensions [@mcadams1995]. A simplified acoustic waveform is
+
+$$
+p(t)=\sum_{h=1}^{H}A_h\sin(2\pi hf_0t+\phi_h),
+$$ {#eq-waveform}
+
+where $f_0$ is fundamental frequency, $A_h$ harmonic amplitude and $\phi_h$ phase. Nominal pitch equivalence does not imply acoustic equivalence. A generic formulation might reproduce the fundamental frequency without reproducing therapeutic properties. Pharmacochromatic bioequivalence cannot be assumed solely on the basis of enharmonic or frequency equivalence. Future research should investigate the possibility of an active ovophagic harmonic.
+
+### Distributed neural representation and culinary specificity
+
+A double bass does not ordinarily transmit information concerning egg preparation. The neurological system must contribute information not explicitly present in the administered note. The response may involve interactions among auditory processing, memory, reward and appetite regulation. Previous associations involving music, food or domestic activities may be relevant. A detailed domestic history was not obtained.
+
+Boiled eggs are portable and can be consumed without cutlery. These properties make them suitable for musical performances. A fried egg possesses fewer of these advantages. Practical adaptation might explain the preference without requiring a dedicated boiled-egg receptor.
+
+### Pharmacokinetics and pharmacodynamics
+
+An E-flat is not absorbed through the gastrointestinal tract in the conventional pharmacological sense. Nor is there an obvious mechanism by which it could be recovered from blood or urine. A pharmacochromatic analogue of elimination half-life might characterize decay of the induced response:
+
+$$
+R(t)=R_0e^{-\lambda t}.
+$$ {#eq-decay}
+
+The half-life implied by @eq-decay is
+
+$$
+t_{1/2}=\frac{\ln 2}{\lambda}.
+$$ {#eq-half-life}
+
+Consumption of an egg during observation would modify the response being measured. Preventing consumption would improve experimental control but conflict with the participant's principal reason for cooperating. No half-life was estimated.
+
+### Sensory-specific satiety
+
+Consumption can reduce the perceived pleasantness of a particular food relative to foods not consumed [@rolls1981]. The apparent asymptote may reflect a limitation of the nutritional response system rather than of the acoustic stimulus. We distinguish maximum ovophagic response $R_{\max}$ from maximum gastrointestinal accommodation $G_{\max}$. A conceptual bound is
+
+$$
+Y_{\mathrm{obs}}(d)\leq\min\left\{\frac{R_{\max}d}{D_{50}+d},G_{\max}\right\}.
+$$ {#eq-capacity}
+
+Independent estimation would require distinguishing the desire to consume an additional egg from physical willingness to accommodate it. The participant declined preliminary investigations of $G_{\max}$. The bound is conceptual, not a fitted stochastic model.
+
+### Delivery systems and prescribing
+
+Double basses are difficult to transport and poorly suited to pharmaceutical packaging. A portable electronic formulation might reproduce spectral and temporal characteristics of DB-001. If mechanical vibration transmitted through physical contact is important, exclusively acoustic reproduction might prove ineffective. Development could require pharmaceutical scientists, electrical engineers and luthiers.
+
+A prescription specifying E-flat without an octave designation would be ambiguous. Note duration, articulation and amplitude might also require specification. Whether treatment should be administered pizzicato or arco would depend on formulation studies. A patient prescribed four E-flats might inadvertently attend a jazz performance and receive a substantially larger dose. Conversely, a musician might substitute a neighbouring note without recognizing the potential clinical consequences.
+
+### Drug interactions
+
+An appetite suppressant might attenuate CIOR, or acoustic stimulation might modify behavioural response to the compound. Neither possibility has been tested. Simultaneous administration of E-flat, G and B-flat produces an E-flat major triad. Whether the resulting response equals the sum of its constituent responses is unknown. This introduces pharmacochromatic polytherapy. Initial clinical investigations should avoid extended chords until simpler harmonic structures have been characterized.
+
+### The Scandinavian paradox
+
+All participants were Scandinavian, male, retired fisheries biologists and double bass players. All exhibited the condition under investigation. The Scandinavian proportion and the proportion exhibiting CIOR were both 1.00. Numerical equivalence does not establish causality. The absence of demographic variation prevents estimation of individual effects. The geographical specificity of the phenomenon nevertheless has potential relevance to funding applications.
+
+### Independence of consecutive eggs
+
+Pseudoreplication arises when observations are incorrectly regarded as independent experimental replicates [@hurlbert1984]. Consumption of one egg may influence consumption of the next:
+
+$$
+P(C_{j+1}\mid C_j)\ne P(C_{j+1})
+$$ {#eq-dependence}
+
+is a possibility, not an established result. The investigator proposed that independence might be restored by obtaining successive eggs from different chickens. The Canadian statistician indicated that the relevant dependence arose within the participant rather than the poultry population.
+
+The investigator considered combining the number of participants, sessions and egg-equivalent units into an effective sample size:
+
+$$
+N_{\mathrm{eff}}\overset{?}{=}N_p+N_s+N_{\mathrm{EEU}}.
+$$ {#eq-invalid}
+
+The proposal was rejected because the quantities have different units and different relationships to the design. A separate methodological contribution is anticipated.
+
+### Economic implications
+
+The active stimulus can be produced repeatedly without depletion of the instrument. Production requires equipment, energy and labour, and consumption imposes additional egg-related costs. A preliminary cost-effectiveness measure might be
+
+$$
+CE=\frac{C_I+C_M+C_E}{Y},\qquad Y>0,
+$$ {#eq-cost}
+
+where costs refer to instruments, musicians and eggs. Amortization across patients might reduce instrument costs, provided comparable responses could be obtained. The present investigation provides no evidence that they could.
+
+## Limitations
+
+The population comprised one individual. Repeated observations do not provide independent replication across individuals. The study was not blinded. Instrument characterization was incomplete and alternative instruments were not rigorously matched. Egg consumption was measured in behavioural units rather than standardized mass. Satiety and response persistence were not independently quantified. No systematic investigation of the participant's domestic acoustic environment was undertaken.
+
+## Conclusions
+
+The fictional observations describe an apparent instrument-specific association between E-flat and boiled-egg consumption. The proposed discipline of pharmacochromatics remains speculative. Further investigation should emphasize acoustic characterization, independent replication and appropriate experimental controls. The investigator recommends that substantial additional funding be made available before definitive conclusions are drawn.
+
+## Declarations
+
+**Funding:** Fictional institutional support; additional funding is being sought.
+
+**Competing interests:** ETE declares no interest in manufacturers of double basses, eggs or therapeutic musical instruments.
+
+**Acknowledgements:** ETE thanks Lars for his participation, Ingrid for her patience and the Canadian statistician for his numerous observations. ETE and Lars are fictional creations of Robbert de Bilder and Igor von Grindstein.
+
+**Editorial authorship:** Robbert de Bilder and Igor von Grindstein.
+
+## References
+
+::: {#refs}
+:::
+
+## Appendix A. Computational analysis
+
+The complete analysis is printed below. All observations are constructed, not collected from a real participant.
+
+```{r}
+#| label: analysis
+#| file: R/analysis.R
+```
