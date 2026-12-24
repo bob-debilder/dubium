@@ -64,7 +64,7 @@ The author roster is Robbert de Bilder, Igor von Grindstein, Gerald Peck,
 Ella Longley, Desmond Doubleday, and Callie Katt. Include only actual
 contributors to each satirical paper in its author list.
 
-The institutional affiliation is Occam’s Café Laboratory, 12 Parsimony Lane,
+The institutional affiliation is Occam Café Laboratory, 12 Parsimony Lane,
 Edmonton, Alberta, Canada (fictional institutional address).
 Correspondence aliases are proposed; configure forwarding separately.
 

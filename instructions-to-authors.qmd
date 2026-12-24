@@ -44,7 +44,7 @@ List contributors who have materially contributed to the work, and describe thei
 
 The journal’s fictional institutional affiliation, where appropriate, is:
 
-Occam’s Café Laboratory\
+Occam Café Laboratory\
 12 Parsimony Lane\
 Edmonton, Alberta, Canada *(fictional institutional address)*
 

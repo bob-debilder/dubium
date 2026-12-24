@@ -33,7 +33,7 @@ aliases:
 **Accepted for publication by Dubium.** Fictional pharmacology and clinical claims are satire, not medical advice or research evidence.
 :::
 
-Occam’s Café Laboratory, Division of Experimental Epistemopharmacology\
+Occam Café Laboratory, Division of Experimental Epistemopharmacology\
 12 Parsimony Lane, Edmonton, Alberta, Canada *(fictional institutional address)*
 
 **Correspondence:** Robbert de Bilder — [robbert@dubiumrx.ca](mailto:robbert@dubiumrx.ca)
@@ -216,7 +216,7 @@ The point of an epistemopharmaceutical intervention is partly to preserve disagr
 
 In this sense, an inhibitor of conviction might paradoxically contribute to the integration of the authors' activity by preventing the integration of all their opinions.
 
-## 7. A preliminary case report from Occam's Café
+## 7. A preliminary case report from Occam Café
 
 The presenting question concerned cold-brew coffee. Two brewing vessels were under consideration. The proposed conditions varied in the mass of coffee, the volume of water, and grind size, giving rise to a useful distinction between comparing complete procedures and making a controlled comparison of vessels.
 

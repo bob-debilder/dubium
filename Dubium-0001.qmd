@@ -28,7 +28,7 @@ format:
 ---
 
 **Robbert de Bilder / Igor von Grindstein**  
-Occam’s Café Laboratory, Department of Therapeutic Epistemology\
+Occam Café Laboratory, Department of Therapeutic Epistemology\
 12 Parsimony Lane, Edmonton, Alberta, Canada *(fictional institutional address)*
 
 **Correspondence:** Robbert de Bilder — [robbert@dubiumrx.ca](mailto:robbert@dubiumrx.ca)
