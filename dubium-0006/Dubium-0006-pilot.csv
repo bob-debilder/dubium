@@ -1,0 +1,13 @@
+"recording_id","composition_id","title","artist","candidate_stratum","alcohol","amphetamine","cocaine","opioid","cannabis","caffeine","other_drug","driver_use","trafficking","dysfunction","verified","notes","songwriter","album","recording_year","composition_year","source_reference","composition_notes","road_travel","rail_travel","air_travel","pedestrian_travel","animal_transport","space_travel","occupational_travel","drug_consumption","drug_as_cargo","medication_noncompliance","law_enforcement","collision","pharma_ambiguity"
+"R001","C001","Trucker Speed","Fred Eaglesmith","focal",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,"Candidate; verify recording and lyrics",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"R002","C002","Water in the Fuel","Fred Eaglesmith","focal",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,"Candidate; verify recording and lyrics",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"R006","C006","Six Days on the Road","Dave Dudley","road",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,"Candidate; verify recording and lyrics",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"R007","C007","Willin'","Little Feat","road",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,"Candidate; verify recording and lyrics",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"R010","C010","Me and Bobby McGee","Kris Kristofferson","road",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,"Candidate; verify recording and lyrics",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"R012","C011","The Crawl","Spirit of the West","road",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,"Candidate; verify recording and lyrics",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"R013","C012","Grandma Got Run Over by a Reindeer","Elmo & Patsy","road",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,"Candidate; verify recording and lyrics",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"R016","C015","East Bound and Down","Jerry Reed","road",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,"Candidate; verify recording and lyrics",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"R017","C016","Convoy","CW McCall","road",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,"Candidate; verify recording and lyrics",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"R018","C017","Bible on the Dash","Corb Lund featuring Hayes Carll","road",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,"Candidate; verify recording and lyrics",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"R019","C018","Alright Guy","Todd Snider","road",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,"Candidate; verify recording and lyrics",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"R020","C019","Radar Love","Golden Earring","road",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,"Ambiguous speed reference",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
