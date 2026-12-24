@@ -1,0 +1,105 @@
+---
+title: "Compartmental divergence in North American trucking songs: evidence for a common melodic ancestor in two compositions by Fred Eaglesmith"
+author:
+  - name: Harald Ø Eggesen
+    affiliation: Department of Statistical Interference and Quantitative Doubt
+  - name: Gerald Peck
+    affiliation: Department of Transportation Ecology and Culinary Biology
+  - name: Igor von Grindstein
+    affiliation: Department of Applied Memetics and Comparative Pharmacology
+  - name: Robbert de Bilder
+    affiliation: Occam Café Laboratory
+bibliography: Dubium-0006.bib
+format:
+  html:
+    toc: true
+  pdf:
+    geometry: [margin=1in]
+execute:
+  echo: true
+---
+
+All authors are affiliated with the Dubium Institute for Unnecessary Research. Corresponding author: Gerald Peck.
+
+**Author order.** Author order was determined on evolutionary rather than intellectual grounds. The egg preceded the chicken; the remaining authors were unable to establish their relative evolutionary significance.
+
+**Status:** β working manuscript, 24 December 2026. No empirical results yet. The title expresses the research hypothesis rather than an established finding.
+
+# Abstract
+
+Two compositions by Fred Eaglesmith, *Trucker Speed* and *Water in the Fuel*, exhibit apparent melodic similarities according to an initial listening observation, despite differences in the physiological and mechanical compartments affected by chemical disturbance. We propose a comparative analysis of melodic sequences and lyrical characteristics using transportation-associated songs and pharmacological outgroups. Sequence alignment, dissimilarity measures and exploratory phylogenetic methods will be used to evaluate common melodic ancestry against alternative explanations including authorial constraint, convergent evolution and chance resemblance. Particular attention is given to highway-mediated memetic transmission and the potential confounding of vehicular velocity with amphetamine consumption. No results are reported at this stage.
+
+# Introduction
+
+The road song is a cultural vehicle whose cargo may include melodies, narratives, pharmaceuticals and considerable dissatisfaction. Musical evolution provides a legitimate framework for examining tune families and melodic variation [@savage2019; @savage2022]. The occupational context is also real: psychoactive substance use among truck drivers has been examined in systematic reviews [@girotto2014]. Neither body of scholarship establishes a causal relationship between musical similarity and pharmacological exposure.
+
+Our investigation originated in a perceived resemblance between two Eaglesmith compositions. The central question is whether their melodies are unusually similar relative to other songs by the same songwriter and comparable songs by other writers. The chemical disturbance in one song concerns the driver; in the other it concerns the vehicle. We propose the term *compartmental divergence* for this narrative contrast.
+
+The prophylactic consumption of alcohol prior to transportation is not restricted to terrestrial environments. Adams (1979) documents its application to interstellar hitchhiking, with peanuts administered concurrently as a nutritional adjunct [@adams1979]. This fictional account is a literary outgroup, not empirical pharmacological evidence.
+
+# Theoretical framework
+
+## Compartmental divergence and conservation of dysfunction
+
+Let $D_p$, $D_m$ and $D_r$ denote hypothetical physiological, mechanical and relational dysfunction. The satirical conservation hypothesis is
+
+$$D(t)=D_p(t)+D_m(t)+D_r(t),\qquad \frac{dD}{dt}=0.$$
+
+No common measurement scale has been established, and the equation is not a physical law. Desmond's competing hypothesis is that total dysfunction increases monotonically. Neither hypothesis will be fitted without operational definitions.
+
+## Memetic hitchhiking
+
+Cultural transmission theory [@dawkins1976; @boyd1985] motivates a distinction between transmission of melodies and transmission of lyrics. By analogy with genetic hitchhiking [@maynard1974], an otherwise unremarkable lyric might spread through association with a memorable melody. This analogy is not evidence of a genetic mechanism. Truck stops and radio networks may provide opportunities for horizontal cultural transmission; the proposed highway-mediated dispersal mechanism remains untested.
+
+## Competing hypotheses
+
+1. Common melodic ancestry: a shared melodic precursor accounts for the resemblance.
+2. Authorial constraint: the resemblance reflects the composer's usual melodic vocabulary.
+3. Convergent evolution: genre conventions produce independently similar melodies.
+4. Chance resemblance: the observed similarity is ordinary within a relevant comparison set.
+5. Memetic introgression: borrowing among song traditions contributes to similarity; historical evidence would be needed to distinguish this from other explanations.
+
+# Methods
+
+Although direct consultation with the songwriter might have resolved the question of common melodic ancestry, this approach was rejected because it would have substantially reduced the need for statistical analysis.
+
+## Corpus
+
+Highway Pharmacology is a purposively assembled candidate corpus, not an exhaustive or probability sample of road songs. Include motorized, animal-powered and pedestrian transportation, touring and hitchhiking. Maintain separate strata for same-songwriter controls, other road songs, pharmacological outgroups and non-pharmacological controls. Record composition and recording identifiers separately. Multiple recordings of one composition are not independent compositions.
+
+## Lyrical coding
+
+Code each substance and narrative feature as 1 (present), 0 (verified absent), or NA (unverified or ambiguous). Record explicitness separately. Distinguish driver consumption, passenger consumption, cargo and anticipated consumption at the destination. Caffeine is retained as a separate category. The word speed may denote velocity or pharmacology, notably in *Radar Love*; ambiguous references will be examined in sensitivity analyses rather than silently classified.
+
+## Melodic transcription
+
+Transcribe comparable verse and chorus phrases from identified recordings. Retain note onset, duration, pitch and phrase boundaries. Compare transposition-invariant semitone intervals and rhythm normalized within phrases. Freeze transcription and alignment rules before calculating the focal pair's distance. Sequence alignment has precedent in music research [@mongeau1990; @savage2022].
+
+## Statistical interference
+
+Calculate normalized edit distances between melodic interval sequences and Jaccard dissimilarities for verified binary lyrical traits. Report the number of jointly observed traits for each comparison. Compare the focal pair with other Eaglesmith pairs and genre-matched pairs. Do not interpret dependent pairwise distances as independent observations. Any randomization procedure must respect composition and songwriter structure. Exploratory trees or networks may summarize relationships [@huson2006; @schliep2011], but do not demonstrate ancestry. Assess sensitivity to phrase selection, rhythm weighting and ambiguous substance coding.
+
+```{r}
+#| eval: false
+source("Dubium-0006-analysis.R")
+```
+
+# Results
+
+Pending transcription, verification and analysis. No fabricated distances, significance tests or cladograms will be reported.
+
+# Discussion
+
+A small melodic distance would establish resemblance under the selected metric, not a historical ancestor. Common authorship and genre conventions are plausible alternatives. The purposive corpus limits population-level inference. The satirical terminology is deliberately distinguished from empirical observations.
+
+Potential secondary investigations include pharmacologically accelerated homeward dispersal (*Six Days on the Road*), alcohol-associated pedestrian dispersal (*The Crawl*), cargo-mediated alcohol dispersal (*East Bound and Down*), and the protective effect of dashboard theology (*Bible on the Dash*). These are candidate interpretations pending source verification.
+
+# Conclusions
+
+Pending results. Further research may be required to determine whether the evolutionary success of North American trucking songs is attributable to natural selection or inadequate preventive maintenance.
+
+# Supplementary materials
+
+The final PDF will comply with the journal page limit. The unrestricted β manuscript, corpus, codebook, R code and additional grayscale figures are intended for the Dubium website. Publication and links remain pending.
+
+# References
