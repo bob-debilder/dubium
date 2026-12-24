@@ -1,0 +1,25 @@
+recording_id,composition_id,title,artist,candidate_stratum,alcohol,amphetamine,cocaine,opioid,cannabis,caffeine,other_drug,driver_use,trafficking,dysfunction,verified,notes
+R001,NA,Trucker Speed,Fred Eaglesmith,focal,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,Candidate; verify recording and lyrics
+R002,NA,Water in the Fuel,Fred Eaglesmith,focal,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,Candidate; verify recording and lyrics
+R003,NA,105,Fred Eaglesmith,same-songwriter,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,Candidate; verify recording and lyrics
+R004,NA,White Trash,Fred Eaglesmith,same-songwriter,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,Candidate; verify recording and lyrics
+R005,NA,Hillbilly Highway,Steve Earle,road,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,Candidate; verify recording and lyrics
+R006,NA,Six Days on the Road,Dave Dudley,road,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,Candidate; verify recording and lyrics
+R007,NA,Willin',Little Feat,road,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,Candidate; verify recording and lyrics
+R008,NA,Rollin',Marley’s Ghost,road,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,Candidate; verify recording and lyrics
+R009,NA,Hurtin' Albertan,Corb Lund,road,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,Candidate; verify recording and lyrics
+R010,NA,Me and Bobby McGee,Kris Kristofferson,road,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,Candidate; verify recording and lyrics
+R011,NA,Me and Bobby McGee,Janis Joplin,road,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,Candidate; verify recording and lyrics
+R012,NA,The Crawl,Spirit of the West,road,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,Candidate; verify recording and lyrics
+R013,NA,Grandma Got Run Over by a Reindeer,Elmo & Patsy,road,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,Candidate; verify recording and lyrics
+R014,NA,Me and Paul,Willie Nelson,road,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,Candidate; verify recording and lyrics
+R015,NA,Pancho and Lefty,Townes Van Zandt,road,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,Candidate; verify recording and lyrics
+R016,NA,East Bound and Down,Jerry Reed,road,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,Candidate; verify recording and lyrics
+R017,NA,Convoy,CW McCall,road,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,Candidate; verify recording and lyrics
+R018,NA,Bible on the Dash,Corb Lund featuring Hayes Carll,road,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,Candidate; verify recording and lyrics
+R019,NA,Alright Guy,Todd Snider,road,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,Candidate; verify recording and lyrics
+R020,NA,Radar Love,Golden Earring,road,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,Ambiguous speed reference
+R021,NA,Who Put the Benzedrine in Mrs. Murphy’s Ovaltine?,Harry Gibson,outgroup,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,Candidate; verify recording and lyrics
+R022,NA,"One Bourbon, One Scotch, One Beer",John Lee Hooker,outgroup,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,Candidate; verify recording and lyrics
+R023,NA,"One Scotch, One Bourbon, One Beer",Amos Milburn,outgroup,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,Candidate; verify recording and lyrics
+R024,NA,"One Bourbon, One Scotch, One Beer",George Thorogood and the Destroyers,outgroup,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,Candidate; verify recording and lyrics
