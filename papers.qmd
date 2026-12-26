@@ -5,7 +5,10 @@ title: "Publication archive"
 All accepted papers and research bulletins, grouped by acceptance year.
 
 ```{=html}
-<label for="archive-year">Acceptance year</label> <select id="archive-year"><option value="">All years</option><option value="2026">2026</option></select>
+<div class="row g-3 align-items-end mb-3">
+<div class="col-md-8"><label for="archive-search" class="form-label">Search publications</label><input type="search" class="form-control" id="archive-search" placeholder="Title, author, or manuscript ID" autocomplete="off"></div>
+<div class="col-md-4"><label for="archive-year" class="form-label">Acceptance year</label><select id="archive-year" class="form-select"><option value="">All years</option><option value="2026">2026</option></select></div></div>
+<p id="archive-count" class="text-muted" role="status" aria-live="polite"></p>
 <section class="publication-year" data-year="2026"><h2>2026</h2>
 <article class="publication-entry" data-date="2026-12-23" data-title="Instrument-Specific Chromatic Induction of Dietary Preference in an Elderly Scandinavian Male">
 <h3><a href="Dubium-0005.html">Instrument-Specific Chromatic Induction of Dietary Preference in an Elderly Scandinavian Male</a></h3>
@@ -25,8 +28,34 @@ All accepted papers and research bulletins, grouped by acceptance year.
 </article>
 </section>
 <script>
-document.getElementById('archive-year').addEventListener('change', function () {
-  document.querySelectorAll('.publication-year').forEach(s => s.hidden = Boolean(this.value && s.dataset.year !== this.value));
-});
+(() => {
+  const search = document.getElementById('archive-search');
+  const year = document.getElementById('archive-year');
+  const count = document.getElementById('archive-count');
+  const sections = [...document.querySelectorAll('.publication-year')];
+  const normalise = value => value.toLowerCase().normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '').replace(/ø/g, 'o');
+  function filterPublications() {
+    const terms = normalise(search.value.trim()).split(/\s+/).filter(Boolean);
+    let visibleCount = 0;
+    for (const section of sections) {
+      let sectionCount = 0;
+      const matchesYear = !year.value || section.dataset.year === year.value;
+      for (const paper of section.querySelectorAll('.publication-entry')) {
+        const text = normalise(paper.textContent);
+        const matches = matchesYear && terms.every(term => text.includes(term));
+        paper.hidden = !matches;
+        if (matches) sectionCount++;
+      }
+      section.hidden = sectionCount === 0;
+      visibleCount += sectionCount;
+    }
+    count.textContent = visibleCount === 0 ? 'No matching publications.'
+      : visibleCount + (visibleCount === 1 ? ' publication' : ' publications');
+  }
+  search.addEventListener('input', filterPublications);
+  year.addEventListener('change', filterPublications);
+  filterPublications();
+})();
 </script>
 ```

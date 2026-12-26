@@ -31,13 +31,48 @@ def write(name, text): (ROOT / name).write_text(text, encoding="utf-8")
 notice = "\n::: {.satire-notice}\n**Satire.** Publications on this website are fictional scholarly works and are not evidence of real-world scientific findings.\n:::\n"
 write("index.qmd", '---\npagetitle: "Dubium | Satirical research"\n---\n\n::: {.masthead}\n# Dubium\n\nResearch in the advancement of doubt.\n:::\n\nAn independent publishing project for mock research papers and scholarly satire.\n\n## Recently accepted publications\n' + raw("".join(article(r) for r in rows[:10])) + "\n[Complete publication archive](papers.qmd) · [Instructions to Authors](instructions-to-authors.qmd)\n" + notice)
 years = sorted({r["accepted"][:4] for r in rows}, reverse=True)
-archive = '<label for="archive-year">Acceptance year</label> <select id="archive-year"><option value="">All years</option>' + "".join(f'<option value="{y}">{y}</option>' for y in years) + '</select>\n'
+archive = (
+    '<div class="row g-3 align-items-end mb-3">\n'
+    '<div class="col-md-8"><label for="archive-search" class="form-label">Search publications</label>'
+    '<input type="search" class="form-control" id="archive-search" placeholder="Title, author, or manuscript ID" autocomplete="off"></div>\n'
+    '<div class="col-md-4"><label for="archive-year" class="form-label">Acceptance year</label>'
+    '<select id="archive-year" class="form-select"><option value="">All years</option>'
+    + "".join(f'<option value="{y}">{y}</option>' for y in years)
+    + '</select></div></div>\n'
+    '<p id="archive-count" class="text-muted" role="status" aria-live="polite"></p>\n'
+)
 for y in years:
     archive += f'<section class="publication-year" data-year="{y}"><h2>{y}</h2>\n' + "".join(article(r) for r in rows if r["accepted"].startswith(y)) + "</section>\n"
 archive += """<script>
-document.getElementById('archive-year').addEventListener('change', function () {
-  document.querySelectorAll('.publication-year').forEach(s => s.hidden = Boolean(this.value && s.dataset.year !== this.value));
-});
+(() => {
+  const search = document.getElementById('archive-search');
+  const year = document.getElementById('archive-year');
+  const count = document.getElementById('archive-count');
+  const sections = [...document.querySelectorAll('.publication-year')];
+  const normalise = value => value.toLowerCase().normalize('NFD')
+    .replace(/[\\u0300-\\u036f]/g, '').replace(/ø/g, 'o');
+  function filterPublications() {
+    const terms = normalise(search.value.trim()).split(/\\s+/).filter(Boolean);
+    let visibleCount = 0;
+    for (const section of sections) {
+      let sectionCount = 0;
+      const matchesYear = !year.value || section.dataset.year === year.value;
+      for (const paper of section.querySelectorAll('.publication-entry')) {
+        const text = normalise(paper.textContent);
+        const matches = matchesYear && terms.every(term => text.includes(term));
+        paper.hidden = !matches;
+        if (matches) sectionCount++;
+      }
+      section.hidden = sectionCount === 0;
+      visibleCount += sectionCount;
+    }
+    count.textContent = visibleCount === 0 ? 'No matching publications.'
+      : visibleCount + (visibleCount === 1 ? ' publication' : ' publications');
+  }
+  search.addEventListener('input', filterPublications);
+  year.addEventListener('change', filterPublications);
+  filterPublications();
+})();
 </script>"""
 write("papers.qmd", '---\ntitle: "Publication archive"\n---\n\nAll accepted papers and research bulletins, grouped by acceptance year.\n' + raw(archive))
 authors = sorted({a for r in rows for a in r["names"]})
