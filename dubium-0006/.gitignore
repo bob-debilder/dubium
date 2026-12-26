@@ -1,0 +1,6 @@
+
+# Copyrighted source audio and derivatives
+audio/
+
+# Local Python environment
+.venv/

@@ -1,0 +1,62 @@
+
+R001 T001: C2 to C5
+Voiced proportion: 0.6001
+Lower boundary: 0.0909
+Upper boundary: 0.0033
+
+R001 T002: E2 to C5
+Voiced proportion: 0.5735
+Lower boundary: 0.0456
+Upper boundary: 0.0044
+
+R001 T003: C3 to C5
+Voiced proportion: 0.5758
+Lower boundary: 0.0663
+Upper boundary: 0.0011
+
+R001 T004: C2 to C6
+Voiced proportion: 0.6168
+Lower boundary: 0.0936
+Upper boundary: 0.0000
+
+R001 T005: E2 to C6
+Voiced proportion: 0.5968
+Lower boundary: 0.0459
+Upper boundary: 0.0000
+
+R001 T006: C3 to C6
+Voiced proportion: 0.6330
+Lower boundary: 0.0695
+Upper boundary: 0.0000
+
+R002 T001: C2 to C5
+Voiced proportion: 0.5939
+Lower boundary: 0.0032
+Upper boundary: 0.0047
+
+R002 T002: E2 to C5
+Voiced proportion: 0.5847
+Lower boundary: 0.0090
+Upper boundary: 0.0054
+
+R002 T003: C3 to C5
+Voiced proportion: 0.5547
+Lower boundary: 0.0205
+Upper boundary: 0.0035
+
+R002 T004: C2 to C6
+Voiced proportion: 0.6374
+Lower boundary: 0.0029
+Upper boundary: 0.0003
+
+R002 T005: E2 to C6
+Voiced proportion: 0.6199
+Lower boundary: 0.0101
+Upper boundary: 0.0006
+
+R002 T006: C3 to C6
+Voiced proportion: 0.6200
+Lower boundary: 0.0208
+Upper boundary: 0.0002
+
+PQA-002 complete.
