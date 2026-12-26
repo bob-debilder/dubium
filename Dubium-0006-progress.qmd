@@ -1,0 +1,20 @@
+---
+title: "Highway Pharmacology"
+subtitle: "Dubium-0006 — working research"
+---
+
+**Status (26 December 2026):** Research in progress; not submitted for acceptance. No conclusion about the melodic ancestry of the focal songs has been established.
+
+## Research progress
+
+- The candidate corpus contains 124 recordings representing 119 provisional compositions.
+- Simulation S001 checks melodic-distance invariance using synthetic examples.
+- S002 evaluates discrimination between related and independent synthetic melodies across mutation treatments.
+- S003 extends the simulation to structural conformity and melodic ancestry. The simulation results inform the method; they do not establish the history of actual songs.
+- Pitch-quality assurance (PQA-001–006) investigates extraction ranges, treatment agreement, octave errors, false-positive voicing, and confidence thresholds. The focal melody register contains no validated note rows yet.
+
+## Research materials
+
+The [working research repository](https://github.com/bob-debilder/dubium/tree/main/dubium-0006) contains simulation code, results, and aggregate quality-control metrics. Source recordings and individual pitch tracks are intentionally not distributed.
+
+This progress note is outside Dubium's accepted-paper archive.

@@ -4,6 +4,7 @@ project:
   post-render: preserve-pdf-links.py
   render:
     - "*.qmd"
+    - "!*β.qmd"
 website:
   title: "Dubium"
   site-url: "https://dubium.ca"

@@ -1,0 +1,26 @@
+---
+title: "Harald Ø. Eggesen (fictional)"
+---
+
+Accepted publications.
+
+```{=html}
+<label for="author-sort">Sort by</label> <select id="author-sort"><option value="date">Acceptance date (newest first)</option><option value="title">Title (A–Z)</option></select>
+<div id="author-publications">
+<article class="publication-entry" data-date="2026-12-23" data-title="Instrument-Specific Chromatic Induction of Dietary Preference in an Elderly Scandinavian Male">
+<h3><a href="Dubium-0005.html">Instrument-Specific Chromatic Induction of Dietary Preference in an Elderly Scandinavian Male</a></h3>
+<p><a href="author-harald-o-eggesen-fictional.html">Harald Ø. Eggesen (fictional)</a><br><small>Dubium-0005 · Accepted 23 December 2026</small></p>
+</article>
+</div>
+<script>
+document.getElementById('author-sort').addEventListener('change', function () {
+  const list = document.getElementById('author-publications');
+  Array.from(list.children).sort((a,b) => this.value === 'title'
+    ? a.dataset.title.localeCompare(b.dataset.title)
+    : b.dataset.date.localeCompare(a.dataset.date) || b.dataset.title.localeCompare(a.dataset.title))
+    .forEach(article => list.appendChild(article));
+});
+</script>
+```
+
+[Complete publication archive](papers.qmd)

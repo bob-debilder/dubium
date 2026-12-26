@@ -9,13 +9,17 @@ This site publishes fictional research papers, not actual experimental findings.
 ## Editorial board
 
 **Callie Katt — Editor-in-Chief**\
-Occam Café Laboratory, 12 Parsimony Lane, Edmonton, Alberta, Canada *(fictional institutional address)*\
+Occam Café Laboratory, Peachland, British Columbia, Canada *(fictional institutional location)*\
 [callie@dubiumrx.ca](mailto:callie@dubiumrx.ca)
 
 ## Editorial scope
 
 Research papers, mock scholarly journals, theoretical investigations, and academic commentary. See the [Instructions to Authors](instructions-to-authors.qmd) for preparation and submission guidance.
 
+
+## Working research
+
+[Highway Pharmacology (Dubium-0006): research progress](Dubium-0006-progress.qmd) — methods and quality assurance; not an accepted paper.
 
 ## Philosophical foundation
 
