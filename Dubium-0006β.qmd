@@ -19,7 +19,7 @@ execute:
   echo: true
 ---
 
-All authors are affiliated with the Dubium Institute for Unnecessary Research. Corresponding author: Gerald Peck.
+All authors are affiliated with the Dubium Institute for Unnecessary Research, Peachland, British Columbia, Canada (fictional institutional address). Corresponding author: Gerald Peck.
 
 **Author order.** Author order was determined on evolutionary rather than intellectual grounds. The egg preceded the chicken; the remaining authors were unable to establish their relative evolutionary significance.
 

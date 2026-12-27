@@ -53,8 +53,9 @@ List contributors who have materially contributed to the work, and describe thei
 The journal’s fictional institutional affiliation, where appropriate, is:
 
 Occam Café Laboratory\
-12 Parsimony Lane\
-Edmonton, Alberta, Canada *(fictional institutional address)*
+Peachland, British Columbia, Canada *(fictional institutional address)*
+
+Use this location for all publications authored by Robbert de Bilder or Igor von Grindstein.
 
 ## 5. Evidence, citations, and illustrations
 

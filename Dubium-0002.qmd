@@ -34,7 +34,7 @@ aliases:
 :::
 
 Occam Café Laboratory, Division of Experimental Epistemopharmacology\
-12 Parsimony Lane, Edmonton, Alberta, Canada *(fictional institutional address)*
+Peachland, British Columbia, Canada *(fictional institutional address)*
 
 **Correspondence:** Robbert de Bilder — [robbert@dubiumrx.ca](mailto:robbert@dubiumrx.ca)
 
