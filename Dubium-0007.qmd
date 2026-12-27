@@ -1,0 +1,165 @@
+---
+title: "Preemptive Whining Mitigation:"
+subtitle: "A Randomized Controlled Trial of Antewhinol™ in Anticipatorily Querulous Adults"
+author: "Robbert de Bilder and Igor von Grindstein"
+lang: en-CA
+format-links:
+  - html
+  - text: PDF
+    href: Dubium-0007.pdf
+    icon: file-pdf
+    attr:
+      download: "Dubium-0007.pdf"
+      title: "Download PDF"
+format:
+  html:
+    toc: true
+  typst:
+    template-partials:
+      - inhouse/typst-template.typ
+    include-in-header:
+      text: |
+        #set page(footer: context [
+          #set par(first-line-indent: 0pt)
+          #set text(size: 9pt, fill: rgb("#444444"))
+          #grid(columns: (1fr, auto),
+            link("https://dubium.ca/Dubium-0007.html")[#underline[https://dubium.ca/Dubium-0007.html]],
+            counter(page).display("1"),
+          )
+        ])
+    mainfont: Libertinus Serif
+    toc: false
+    papersize: us-letter
+    fontsize: 12pt
+    margin:
+      top: 1in
+      bottom: 1in
+      left: 1in
+      right: 2in
+---
+
+**Manuscript:** Dubium-0007  
+**Submitted:** 26 December 2026  
+**Accepted:** 26 December 2026
+
+Department of Preemptive Therapeutics, Dubium Institute for Unnecessary Research, Peachland, British Columbia, Canada *(fictional institution)*
+
+**Correspondence:** Robbert de Bilder — [robbert@dubiumrx.ca](mailto:robbert@dubiumrx.ca)
+
+::: {.satire-notice}
+**Accepted for publication by Dubium. Scientific satire.** Antewhinol™, prequerulamide, the proposed clinical syndrome, and the pharmacological mechanism are fictional. The trial is a computer simulation, not a human experiment. All apparent participants, outcomes, and clinical observations are synthetic. No actual drug, diagnosis, regulatory approval, or medical recommendation is implied.
+:::
+
+## Abstract
+
+Conventional management of whining has relied predominantly on interventions initiated after the onset of whining, often by individuals who have already been exposed to it. We propose preemptive whining mitigation (PWM), an entirely imaginary pharmacological strategy intended to delay the first manifestation of preventable querulous behaviour without impairing legitimate objection. In a simulated randomized controlled trial, 240 synthetic participants were allocated equally to an Antewhinol™ concept arm and a control arm. At eight fictional observation-hours, the cumulative incidence of whining was 81/120 (0.675) and 100/120 (0.833), respectively. Mean observed whine-free time was 4.94 and 3.87 hours, respectively. The simulated absolute reduction of 0.158 corresponded to a Number Needed to Silence (NNS) of 6.32, although silence was neither necessary nor desirable for successful intervention. Spontaneous adverse-event reports substantially underestimated adverse experiences when the reporting process was itself susceptible to the intervention. A simulation cannot establish the efficacy or safety of a nonexistent substance. The exercise illustrates the importance of distinguishing a reduction in dissatisfaction from a reduction in its observability.
+
+**Keywords:** anticipatory querulousness; complaint ascertainment; preemptive therapeutics; informative reporting; surrogate endpoints; satire.
+
+## Introduction
+
+Whining has conventionally been treated after it has commenced. By that stage, the principal adverse consequence of whining — the exposure of other individuals to whining — has already occurred. Reassurance, explanation, and changes to the circumstances giving rise to the complaint have all been proposed as interventions. The latter approach entails the commercially inconvenient possibility that the problem may be solved without purchasing a pharmaceutical product.
+
+The Department of Preemptive Therapeutics distinguishes anticipatory querulousness from ordinary concern, a justified complaint, and the communication of pain or danger. A complaint about the absence of hot water, for example, may represent a useful contribution to the maintenance of a plumbing system. A complaint about tomorrow's anticipated absence of hot water may represent either a reasonable inference from the current condition of the plumbing or an unnecessarily extended rehearsal of dissatisfaction. Neither can safely be classified by its unpleasantness to the listener.
+
+Antewhinol™ (fictional generic name: prequerulamide) was developed in response to the presumption that whining is more economically prevented than retrospectively endured. Its conceptual mechanism involves interruption of the transition from prospective dissatisfaction to repetitive, non-informative expression. The proposed mechanism has no biochemical implementation. See the [fictional product monograph](https://dubiumrx.ca/antewhinol.html).
+
+We therefore distinguish three competing therapeutic objectives: eliminating causes for dissatisfaction, eliminating dissatisfaction itself, and eliminating audible evidence of dissatisfaction. The third is easiest to measure. It is not necessarily an ethically defensible substitute for either of the first two.
+
+## Materials and methods
+
+### Trial design
+
+PWM-01 was implemented as a wholly synthetic, two-arm simulation in base R. The 240 artificial records were assigned to two equal-sized arms. The label Antewhinol™ denotes a simulated intervention rather than a substance; the control denotes its absence. Time zero represented the beginning of an eight-hour fictional observation period. No real participants were recruited, observed, treated, or assessed.
+
+Potential provocations for a future imaginary protocol include a queue of indeterminate length, a printer requiring an unexpected software update, and the announcement of a committee to study the desirability of forming a committee. The present model does not simulate those individual provocations.
+
+### Endpoint definitions
+
+- **Time to first whine (TTFW):** time in fictional observation-hours until the first synthetic episode, right-censored at eight hours.
+- **Cumulative Whining Burden (CWB):** total synthetic episodes over the observation period, with a repeated episode representing no additional information concerning the underlying grievance.
+- **Number Needed to Silence (NNS):** reciprocal of the absolute difference in cumulative incidence at eight hours. The name was retained for marketing purposes despite objections from the ethics department. It does not measure complete silence.
+- **Legitimate objection:** a distinct binary synthetic outcome excluded from the whining endpoint.
+- **Adverse experience:** a binary synthetic latent outcome, measured both through spontaneous reports and through an idealized independent assessment.
+
+For an event probability $p_C$ in the control arm and $p_A$ in the intervention arm, the proposed NNS is
+
+$$
+\mathrm{NNS}=\frac{1}{p_C-p_A}.
+$$
+
+It is defined here only when the difference is positive. Its value depends on the observation horizon and baseline risk.
+
+### Data-generating assumptions
+
+Waiting time to first whine was generated from exponential distributions with rates of 0.25 and 0.12 per fictional hour in the control and concept arms, respectively. After the first event, additional episodes were generated from Poisson distributions with rates of 0.85 and 0.45 per remaining hour. These were selected to illustrate a hypothetical effect, not estimated from real observations.
+
+The probability of an adverse experience was 0.25 in both arms. Conditional on experiencing one, the probability of spontaneously reporting it was 0.85 in the control arm and 0.30 in the concept arm. Independent ascertainment was assumed perfect solely for this illustration. Legitimate objection was independently generated with probability 0.20 in both arms. This is an assumption, not evidence of selective pharmacology.
+
+All calculations use a fixed random seed (7007). The reported risk-difference interval is the usual approximate Wald interval for two independent proportions. The interval characterizes sampling variation under the chosen simulation, not uncertainty about a real pharmaceutical effect.
+
+## Results
+
+### Prevention and burden
+
+| Endpoint | Antewhinol™ concept | Control |
+|:--|--:|--:|
+| Synthetic records | 120 | 120 |
+| At least one whine | 81 | 100 |
+| Cumulative incidence | 0.675 | 0.833 |
+| Mean observed whine-free time (h) | 4.94 | 3.87 |
+| Mean cumulative episode count | 2.05 | 4.28 |
+| Legitimate objections | 21 | 21 |
+
+: Entirely synthetic PWM-01 outcomes. {#tbl-endpoints}
+
+The simulated absolute risk difference was 0.158 (approximate 95% interval 0.051–0.265), yielding NNS = 6.32. An imaginary individual cannot readily be divided into 0.32 of an individual, although a sufficiently ambitious clinical marketing department might describe the residual as an addressable market.
+
+![Proportion remaining whine-free over eight fictional observation-hours. The two curves represent synthetic outcomes generated from the specified exponential waiting-time model.](Dubium-0007-whine-free.png){#fig-whine-free width=84%}
+
+Mean CWB was reduced by 2.225 episodes per record. No claim is made concerning the duration, acoustic intensity, or epistemic merit of the prevented episodes.
+
+### The adverse-event paradox
+
+| Endpoint | Antewhinol™ concept | Control |
+|:--|--:|--:|
+| Simulated adverse experiences | 26 | 43 |
+| Spontaneous reports | 11 | 39 |
+| Independently ascertained experiences | 26 | 43 |
+| Reporting proportion among those experiencing an event | 0.423 | 0.907 |
+
+: Entirely synthetic adverse-experience and ascertainment outcomes. The unequal numbers of latent experiences are chance variation under equal generating probabilities. {#tbl-safety}
+
+A naive comparison based solely on spontaneous complaints would suggest a large safety advantage. Independent assessment reveals that much of the apparent difference reflects the reporting mechanism; the generating model gives the product no safety effect whatsoever.
+
+More generally, if $E$ denotes an adverse experience and $R$ its spontaneous report, and if reports occur only in the presence of an experience, then
+
+$$
+P(R)=P(E)P(R\mid E).
+$$
+
+A reduction in $P(R)$ cannot identify a reduction in $P(E)$ without information about the conditional reporting probability. A hypothetical treatment designed to change complaint behaviour makes that probability particularly important.
+
+## Discussion
+
+The central methodological difficulty is that the proposed intervention may alter both the outcome of interest and the instrument used to assess safety. Absence of a complaint is not proof of satisfaction. It may indicate satisfaction, failure to recognize dissatisfaction, inability to communicate dissatisfaction, or an entirely reasonable decision not to complain to the individual charged with recording the complaint.
+
+A manufacturer assessing adverse effects through unsolicited customer feedback might consequently mistake an ascertainment failure for an improvement in tolerability. The fictional corporate pharmacovigilance system must therefore obtain information independently of spontaneous whining. Reports of legitimate problems must remain distinguishable from repetitive complaints, and participants must retain the right to object to the intervention itself.
+
+The model does not examine rebound whining. One possible future simulation would distinguish postponed episodes, permanently prevented episodes, and episodes specifically directed at the discontinuation of Antewhinol™. A discontinuation complaint might not be rebound whining at all; it could be the first useful evidence concerning the product.
+
+A further concern is the interpretation of favourable testimonials. The most successful users of a hypothetical complaint-suppressing product might express no opinion about it whatsoever. The least successful might become unusually vocal. This creates a selection problem for the marketing department and a useful opportunity for the statistics department.
+
+## Conclusions
+
+Preemptive whining mitigation offers a conceptual example of the distinction between preventing an adverse circumstance and preventing its expression. PWM-01 is a simulation of explicitly stipulated assumptions, not evidence of pharmaceutical efficacy. Its most useful result is not commercial: fewer complaints are not necessarily evidence of fewer problems.
+
+## Declarations
+
+**Ethics:** No human or animal subjects, medicinal ingredients, or real interventions were involved.
+
+**Funding and competing interests:** The fictional Dubium Pharmaceuticals™ is conceptually interested in the result. The authors acknowledge the conflict between commercial enthusiasm and methodological restraint.
+
+**Data and reproducibility:** Synthetic participant records, a summary table, a grayscale figure, and the base R source accompany this paper: [source files, simulated data, and R code](Dubium-0007.zip). The R script regenerates all synthetic outputs from seed 7007.
+
+**Author contributions:** Product concept and editorial direction, Robbert de Bilder; draft text and simulation, Igor von Grindstein (AI).
