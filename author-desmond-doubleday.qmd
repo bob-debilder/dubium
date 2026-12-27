@@ -1,0 +1,26 @@
+---
+title: "Desmond Doubleday"
+---
+
+Accepted publications.
+
+```{=html}
+<label for="author-sort">Sort by</label> <select id="author-sort"><option value="date">Acceptance date (newest first)</option><option value="title">Title (A–Z)</option></select>
+<div id="author-publications">
+<article class="publication-entry" data-date="2026-12-27" data-title="The Precision of Ignorance: On the Number of Decimal Places Required to Establish Authority">
+<h3><a href="Dubium-0004.html">The Precision of Ignorance: On the Number of Decimal Places Required to Establish Authority</a></h3>
+<p><a href="author-robbert-de-bilder.html">Robbert de Bilder</a>, <a href="author-igor-von-grindstein.html">Igor von Grindstein</a>, <a href="author-desmond-doubleday.html">Desmond Doubleday</a><br><small>Dubium-0004 · Accepted 27 December 2026</small></p>
+</article>
+</div>
+<script>
+document.getElementById('author-sort').addEventListener('change', function () {
+  const list = document.getElementById('author-publications');
+  Array.from(list.children).sort((a,b) => this.value === 'title'
+    ? a.dataset.title.localeCompare(b.dataset.title)
+    : b.dataset.date.localeCompare(a.dataset.date) || b.dataset.title.localeCompare(a.dataset.title))
+    .forEach(article => list.appendChild(article));
+});
+</script>
+```
+
+[Complete publication archive](papers.qmd)

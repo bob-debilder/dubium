@@ -1,0 +1,178 @@
+---
+title: "The Precision of Ignorance:  \nOn the Number of Decimal Places Required to Establish Authority"
+author: "Robbert de Bilder, Igor von Grindstein, and Desmond Doubleday"
+lang: en-CA
+format-links:
+  - html
+  - text: PDF
+    href: Dubium-0004.pdf
+    icon: file-pdf
+    attr:
+      download: "Dubium-0004.pdf"
+      title: "Download PDF"
+format:
+  html:
+    toc: true
+  typst:
+    template-partials:
+      - inhouse/typst-template.typ
+    include-in-header:
+      text: |
+        #set page(footer: context [
+          #set par(first-line-indent: 0pt)
+          #set text(size: 9pt, fill: rgb("#444444"))
+          #grid(columns: (1fr, auto),
+            link("https://dubium.ca/Dubium-0004.html")[#underline[https://dubium.ca/Dubium-0004.html]],
+            counter(page).display("1"),
+          )
+        ])
+    papersize: us-letter
+    margin:
+      top: 1in
+      bottom: 1in
+      left: 1in
+      right: 2in
+    fontsize: 12pt
+    mainfont: Libertinus Serif
+    toc: false
+execute:
+  echo: false
+  warning: false
+  message: false
+fig-format: png
+fig-dpi: 300
+highlight-style: none
+---
+
+```{=typst}
+#set par(first-line-indent: 0pt)
+```
+
+::: {.satire-notice}
+**Accepted for publication by Dubium. Scholarly satire.** The numerical example is constructed, not empirical. No readers were recruited, no authority was measured, and no clinical claims are made.
+:::
+
+Occam Café Laboratory, Division of Quantitative Uncertainty, Peachland, British Columbia, Canada *(fictional institutional affiliation)*
+
+**Correspondence:** Robbert de Bilder — [robbert@dubiumrx.ca](mailto:robbert@dubiumrx.ca)
+
+**Manuscript:** Dubium-0004\
+**Submitted:** 27 December 2026\
+**Accepted:** 27 December 2026
+
+```{=typst}
+#set par(first-line-indent: (amount: 0.5in, all: true), justify: false)
+```
+
+## Abstract
+
+Numerical precision and knowledge are frequently reported together, although the former is considerably easier to produce. We examine the effect of increasing the number of decimal places used to report a hypothetical estimate while holding its standard error constant. Maximum rounding error declines by a factor of ten with each additional decimal place; the underlying statistical uncertainty does not. The cognitive authority conferred by these additional digits remains unmeasured. We recommend distinguishing the mathematical improvement in the representation of an estimate from any improvement in the estimate itself.
+
+**Keywords:** rounding; statistical uncertainty; precision; epistemic authority; satire.
+
+## 1. Introduction
+
+Calculations have become inexpensive, but knowing what the results mean remains inconvenient. An investigator equipped with a computer can now produce more decimal places than were previously available to an entire department. We inquire whether this additional computational capacity constitutes additional knowledge.
+
+Three concepts require separation: the error introduced by rounding a numerical result, the statistical uncertainty associated with an estimator, and the confidence with which an author presents that result. The first two admit mathematical treatment. The third appears to be influenced by a number of factors, possibly including the width of the available column.
+
+## 2. Methods
+
+A hypothetical estimate of 3.14159265 units was assigned a standard error of 0.25 units. The resemblance of the estimate to a well-known mathematical constant is entirely deliberate; its proposed statistical uncertainty is not a property of that constant. No observations were collected to obtain either the estimate or its standard error.
+
+The estimate was rounded to zero through five decimal places. For rounding to the nearest multiple of ten to the power minus the number of decimal places (d), the maximum absolute rounding error is
+
+$$
+E_d = \frac{1}{2} \times 10^{-d}.
+$$
+
+This bound describes rounding error, not sampling error. The standard error was held fixed by construction. All calculations and graphics were generated in R; the source code is printed in the appendix.
+
+```{r}
+#| label: precision-data
+estimate <- 3.14159265
+se <- 0.25
+d <- 0:5
+reported <- sprintf("%.*f", d, estimate)
+bound <- 0.5 * 10^(-d)
+precision <- data.frame(
+  decimals = d, estimate = reported,
+  standard_error = se, rounding_bound = bound)
+```
+
+## 3. Results
+
+The six representations of the estimate are shown in @tbl-precision. The numerical reporting precision increases across the table, while the standard error remains unchanged. The final four digits are readily available, but they have not been accompanied by any new information about the hypothetical population.
+
+```{r}
+#| label: tbl-precision
+#| tbl-cap: "Reported estimates and rounding bounds for a hypothetical estimate with a fixed standard error. All numerical quantities except the decimal-place count are in the same arbitrary units."
+knitr::kable(data.frame(
+    "Decimal places" = precision$decimals,
+    "Reported estimate" = precision$estimate,
+    "Standard error" = sprintf("%.2f", precision$standard_error),
+    "Maximum rounding error" =
+      sprintf("%.6f", precision$rounding_bound),
+    check.names = FALSE), align = "rrrr")
+```
+
+The logarithmic scale in @fig-precision reveals the exact tenfold decrease in the rounding bound for each additional decimal place. For this particular example, the rounding bound first falls below the standard error at one decimal place. This is a comparison of magnitudes, not a general prescription for how many digits an author should report.
+
+```{r}
+#| label: fig-precision
+#| fig-cap: "The maximum absolute rounding error decreases tenfold for each additional decimal place, whereas the assigned standard error remains constant. The vertical axis is logarithmic; the two quantities are distinct sources of uncertainty."
+#| fig-width: 5.4
+#| fig-height: 3.4
+#| out-width: "100%"
+#| fig-align: center
+par(mar = c(4.2, 4.5, 0.8, 0.4), las = 1,
+    family = "serif", bty = "l", mgp = c(2.8, 0.7, 0))
+plot(d, bound, type = "b", pch = 19, lwd = 1.2,
+     log = "y", axes = FALSE, xlim = c(0, 5),
+     ylim = c(3e-6, 1), xlab = "Decimal places",
+     ylab = "Magnitude (arbitrary units)")
+axis(1, at = d)
+axis(2, at = 10^(-5:0), labels = expression(
+  10^-5, 10^-4, 10^-3, 10^-2, 10^-1, 10^0))
+box(bty = "l")
+abline(h = se, lty = 2, lwd = 1.2)
+text(3.7, se, "Standard error", pos = 3, cex = 0.88)
+text(2.4, 0.00012, "Rounding bound", cex = 0.88)
+```
+
+## 4. Discussion
+
+The investigator who reports 3.14159 rather than 3.1 has improved the fidelity of the numerical representation, but has not improved the estimator. Retaining additional digits internally may be entirely sensible to avoid accumulating rounding error in subsequent calculations. Presenting those digits as evidence of greater certainty is a separate matter.
+
+We did not investigate whether readers perceive an estimate with five decimal places as more authoritative than one with two. The putative relationship between authority and decimal precision therefore remains a hypothesis. We briefly considered conducting a perception study, but our proposed principal investigator was distracted by a particularly precise-looking coffee scale.
+
+A reviewer might reasonably ask whether the difference between reporting 3.1 and 3.14159 matters for the purpose at hand. We recommend providing uncertainty or relevant context and choosing reporting precision appropriate to the decision, rather than expecting a procession of digits to perform the work of an argument.
+
+## 5. Conclusions
+
+The number of decimal places required to convince a reader may substantially exceed the number required to inform one. This proposition is deliberately offered as speculation; only the rounding arithmetic has been demonstrated.
+
+The authors have derived their conclusions with considerable precision and rather less certainty.
+
+## Declarations
+
+**Data and code availability:** The data are entirely constructed. Reproducible R code for the table and figure is included below and in the [Quarto source and supplementary materials](Dubium-0004.zip).
+
+**Contributions:** Robbert de Bilder initiated the discussion of numerical precision; Igor von Grindstein prepared the analysis, manuscript, and typesetting. Desmond Doubleday is a fictional contributor to the satire.
+
+**Competing interests:** The authors are affiliated with Dubium Pharmaceuticals™. No fictional product was tested or administered.
+
+```{=typst}
+#pagebreak(weak: true)
+```
+
+## Appendix: Reproducible R code
+
+The following code reproduces the numerical example, the table, and the grayscale figure without empirical data or external data files.
+
+```{=typst}
+#set par(first-line-indent: 0pt, justify: false)
+```
+
+```{r, ref.label=c("precision-data", "tbl-precision", "fig-precision"), eval=FALSE, echo=TRUE}
+```

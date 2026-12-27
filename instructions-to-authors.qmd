@@ -25,6 +25,14 @@ Submit the editable Quarto source (`.qmd`) and a rendered PDF. Include supportin
 - Titles, subtitles, and headings must wrap only between words. Where a title contains a colon, retain the colon and start the following phrase on a new line.
 - Use ™ with Dubium Pharmaceuticals™, DubiumRx™, and fictional product names, such as Skepticillin™ and Rhizomide™. The journal name **Dubium** is unmarked.
 
+### Published exemplars
+
+Consult these accepted articles as examples of Dubium's published formatting and structure:
+
+- [Dubium-0001 — The DUBIOUS-01 trial](Dubium-0001.qmd), a short research bulletin.
+- [Dubium-0002 — Rhizomatic and Neural Networks: Toward a Pharmacological Theory of Unrelated Things](Dubium-0002.qmd), a full research-style article. It predates the ten-page target.
+- [Dubium-0004 — The Precision of Ignorance: On the Number of Decimal Places Required to Establish Authority](Dubium-0004.qmd), a compact example of numbered tables, grayscale figures, clickable cross-references, table captions above tables, figure captions below figures, and printed reproducible R code.
+
 ## 3. Recommended structure
 
 Arrange the manuscript to suit the subject. A research-style article will normally contain:

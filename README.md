@@ -92,7 +92,7 @@ assigned as 22 December 2026 by editorial decision.
 | Dubium-0003 | Skepticillin | 22 December 2026 | 22 December 2026 |
 | Dubium-0005 | Instrument-Specific Chromatic Induction of Dietary Preference in an Elderly Scandinavian Male | 22 December 2026 | 23 December 2026 |
 
-Identifier `Dubium-0004` remains unassigned in this register; new identifiers must not reuse `Dubium-0005`.
+Dubium-0004 is assigned to The Precision of Ignorance (accepted 27 December 2026). Do not reuse any assigned identifier.
 
 ## Permanent document URLs
 
