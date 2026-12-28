@@ -1,4 +1,6 @@
 project:
+  resources:
+    - favicon.ico
   type: website
   output-dir: _site
   post-render: preserve-pdf-links.py
@@ -6,6 +8,7 @@ project:
     - "*.qmd"
     - "!*β.qmd"
 website:
+  favicon: favicon.png
   title: "Dubium"
   site-url: "https://dubium.ca"
   navbar:
